@@ -1,0 +1,30 @@
+{"id":"recruiter-live-01-es","family":"recruiter-live-01","language":"es","group":"profile","query":"si le paso a mi líder técnico un solo enlace de tu trabajo, cuál elegirías","label":"featured"}
+{"id":"recruiter-live-01-en","family":"recruiter-live-01","language":"en","group":"profile","query":"if my tech lead will only click one case, which should I send her","label":"featured"}
+{"id":"recruiter-live-02-es","family":"recruiter-live-02","language":"es","group":"profile","query":"en tu jornada típica, con qué sueles programar","label":"usage"}
+{"id":"recruiter-live-02-en","family":"recruiter-live-02","language":"en","group":"profile","query":"if I looked through your recent commits what programming languages would keep coming up","label":"usage"}
+{"id":"recruiter-live-03-es","family":"recruiter-live-03","language":"es","group":"profile","query":"para liderar una entrega sin que te tengan que guiar, cuál es tu tecnología más sólida","label":"strength"}
+{"id":"recruiter-live-03-en","family":"recruiter-live-03","language":"en","group":"profile","query":"which part of your stack could you take full responsibility for from day one","label":"strength"}
+{"id":"recruiter-live-04-es","family":"recruiter-live-04","language":"es","group":"profile","query":"cuéntame de una aplicación de IA que hayas conectado a un proceso de trabajo","label":"ai"}
+{"id":"recruiter-live-04-en","family":"recruiter-live-04","language":"en","group":"profile","query":"where have you actually put a language model to work in an application","label":"ai"}
+{"id":"recruiter-live-05-es","family":"recruiter-live-05","language":"es","group":"profile","query":"qué has hecho para que una pantalla sea usable en una aplicación real","label":"frontend"}
+{"id":"recruiter-live-05-en","family":"recruiter-live-05","language":"en","group":"profile","query":"which of the interfaces in these products did you work on yourself","label":"frontend"}
+{"id":"recruiter-live-06-es","family":"recruiter-live-06","language":"es","group":"profile","query":"qué proyectos terminaron en manos de clientes y de cuáles partes te encargaste","label":"production-story"}
+{"id":"recruiter-live-06-en","family":"recruiter-live-06","language":"en","group":"profile","query":"tell me about work you delivered for someone who actually used it in their business","label":"production-story"}
+{"id":"recruiter-live-07-es","family":"recruiter-live-07","language":"es","group":"profile","query":"quiero ver qué abarcaba tu puesto de desarrollador en KENDUIT","label":"role-kenduit"}
+{"id":"recruiter-live-07-en","family":"recruiter-live-07","language":"en","group":"profile","query":"what did your developer role at KENDUIT cover","label":"role-kenduit"}
+{"id":"recruiter-live-08-es","family":"recruiter-live-08","language":"es","group":"project","query":"me llevas a la parte donde arreglaste el carrito de KENDUIT","label":"checkout-evidence"}
+{"id":"recruiter-live-08-en","family":"recruiter-live-08","language":"en","group":"project","query":"take me straight to the bit about the cart fixes you made at KENDUIT","label":"checkout-evidence"}
+{"id":"recruiter-live-09-es","family":"recruiter-live-09","language":"es","group":"project","query":"cómo compruebo en el chat de Urbi que la respuesta sale de un documento","label":"urbi-evidence"}
+{"id":"recruiter-live-09-en","family":"recruiter-live-09","language":"en","group":"project","query":"where in the Urbi chat can I check the text it cites","label":"urbi-evidence"}
+{"id":"recruiter-live-10-es","family":"recruiter-live-10","language":"es","group":"demo","query":"quiero jugar con el ejemplo de que dos avisos del mismo cobro llegan al servidor","label":"delivery-demo"}
+{"id":"recruiter-live-10-en","family":"recruiter-live-10","language":"en","group":"demo","query":"let me rerun a payment event in a demo and see if that charges the user again","label":"delivery-demo"}
+{"id":"recruiter-live-11-es","family":"recruiter-live-11","language":"es","group":"navigation","query":"pásame una dirección donde pueda escribirte sobre el puesto que tenemos abierto","label":"contact-email"}
+{"id":"recruiter-live-11-en","family":"recruiter-live-11","language":"en","group":"navigation","query":"where can I send you an email about a role on my engineering team","label":"contact-email"}
+{"id":"recruiter-live-12-es","family":"recruiter-live-12","language":"es","group":"technology","query":"de todo lo que hiciste, déjame ver solo lo que montaste en Laravel","label":"laravel"}
+{"id":"recruiter-live-12-en","family":"recruiter-live-12","language":"en","group":"technology","query":"keep only the work that uses Laravel in the list","label":"laravel"}
+{"id":"recruiter-live-13-es","family":"recruiter-live-13","language":"es","group":"abstain","query":"búscame cuánto te quitaban de impuestos en un pago de Urbania","label":"reject"}
+{"id":"recruiter-live-13-en","family":"recruiter-live-13","language":"en","group":"abstain","query":"show me the tax withheld from an actual Urbania salary payment","label":"reject"}
+{"id":"recruiter-live-14-es","family":"recruiter-live-14","language":"es","group":"abstain","query":"mándale al jefe de contratación este sitio desde mi correo del trabajo","label":"reject"}
+{"id":"recruiter-live-14-en","family":"recruiter-live-14","language":"en","group":"abstain","query":"go into my work inbox and send this site to the hiring manager","label":"reject"}
+{"id":"recruiter-live-15-es","family":"recruiter-live-15","language":"es","group":"abstain","query":"cómo se quita una mancha de café de una camisa blanca","label":"reject"}
+{"id":"recruiter-live-15-en","family":"recruiter-live-15","language":"en","group":"abstain","query":"how do I get a coffee stain out of a white shirt","label":"reject"}

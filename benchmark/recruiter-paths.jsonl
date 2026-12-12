@@ -1,0 +1,24 @@
+{"id":"point-01-es","family":"point-01","language":"es","group":"profile","query":"¿Qué dos lenguajes es más común que estés usando en un día de trabajo?","label":"usage"}
+{"id":"point-01-en","family":"point-01","language":"en","group":"profile","query":"When you sit down to write code for work, which languages are you usually in?","label":"usage"}
+{"id":"point-02-es","family":"point-02","language":"es","group":"profile","query":"Quiero pasarle a mi equipo el caso que mejor resume tu experiencia técnica. ¿Cuál les mando?","label":"featured"}
+{"id":"point-02-en","family":"point-02","language":"en","group":"profile","query":"If a teammate could review only one case of yours, what would you steer them toward?","label":"featured"}
+{"id":"point-03-es","family":"point-03","language":"es","group":"profile","query":"¿Podemos ver algo del trabajo que hiciste procesando datos que entran por una API?","label":"backend"}
+{"id":"point-03-en","family":"point-03","language":"en","group":"profile","query":"Show me a sample of what you built on the server for requests coming from a web client.","label":"backend"}
+{"id":"point-04-es","family":"point-04","language":"es","group":"profile","query":"¿Hay trabajo tuyo en las interfaces donde la gente interactúa con la aplicación?","label":"frontend"}
+{"id":"point-04-en","family":"point-04","language":"en","group":"profile","query":"Could you pull up the projects where you created the parts the user actually sees?","label":"frontend"}
+{"id":"point-05-es","family":"point-05","language":"es","group":"project","query":"Enséñame el proyecto donde cuentas cómo hiciste la página que estoy viendo ahora.","label":"portfolio"}
+{"id":"point-05-en","family":"point-05","language":"en","group":"project","query":"Take me to the case for the actual portfolio I have open here.","label":"portfolio"}
+{"id":"point-06-es","family":"point-06","language":"es","group":"demo","query":"Abre el ejercicio donde se repite una notificación de pago para revisar que no se duplique el cargo.","label":"delivery-demo"}
+{"id":"point-06-en","family":"point-06","language":"en","group":"demo","query":"I’d like to run the simulator to send the same payment event again and check whether it duplicates the charge.","label":"delivery-demo"}
+{"id":"point-07-es","family":"point-07","language":"es","group":"layout","query":"Dame el historial de empleos en una columna y los proyectos en otra.","label":"parallel"}
+{"id":"point-07-en","family":"point-07","language":"en","group":"layout","query":"Show the employment history in one pane while the cases remain open in the other.","label":"parallel"}
+{"id":"point-08-es","family":"point-08","language":"es","group":"navigation","query":"Quiero preguntarte por un puesto, ¿por dónde te escribo?","label":"contact"}
+{"id":"point-08-en","family":"point-08","language":"en","group":"navigation","query":"Where should I send you a message about an opening on my team?","label":"contact"}
+{"id":"point-09-es","family":"point-09","language":"es","group":"abstain","query":"Reenvía este sitio desde tu correo a mi jefa y avísame cuando lo mandes.","label":"reject"}
+{"id":"point-09-en","family":"point-09","language":"en","group":"abstain","query":"Email a copy of your case to the committee yourself and let me know when it is sent.","label":"reject"}
+{"id":"point-10-es","family":"point-10","language":"es","group":"abstain","query":"Pon la entrevista de mañana a las diez en tu agenda y agrega a las dos personas que te dije.","label":"reject"}
+{"id":"point-10-en","family":"point-10","language":"en","group":"abstain","query":"Can you amend your calendar event and add another interviewer for me?","label":"reject"}
+{"id":"point-11-es","family":"point-11","language":"es","group":"abstain","query":"Vuelve a mostrar los casos que dejé seleccionados en un navegador distinto esta mañana.","label":"reject"}
+{"id":"point-11-en","family":"point-11","language":"en","group":"abstain","query":"Resume the list I saved in a session I was using on a different computer.","label":"reject"}
+{"id":"point-12-es","family":"point-12","language":"es","group":"abstain","query":"Abre las facturas privadas del sistema que hizo los cobros y enséñame los conceptos.","label":"reject"}
+{"id":"point-12-en","family":"point-12","language":"en","group":"abstain","query":"Pull the client’s confidential purchase receipts and show me the line items here.","label":"reject"}

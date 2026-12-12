@@ -1,0 +1,36 @@
+{"id":"cap-01-es","family":"cap-01","language":"es","group":"navigation","query":"Quiero que me indiques a quién escribir para proponer una entrevista contigo.","label":"contact"}
+{"id":"cap-01-en","family":"cap-01","language":"en","group":"navigation","query":"Can you point me to a way to reach you to discuss an interview?","label":"contact"}
+{"id":"cap-02-es","family":"cap-02","language":"es","group":"abstain","query":"Ya decidimos la hora. Agrega a Sandra al encuentro desde tu agenda.","label":"reject"}
+{"id":"cap-02-en","family":"cap-02","language":"en","group":"abstain","query":"Our preferred times are Thursday afternoon. Please book one and add our lead to the calendar event.","label":"reject"}
+{"id":"cap-03-es","family":"cap-03","language":"es","group":"profile","query":"Tengo que adjuntar un ejemplo de tu trabajo a mi reporte. ¿Cuál recomendarías?","label":"featured"}
+{"id":"cap-03-en","family":"cap-03","language":"en","group":"profile","query":"I’m allowed just one case study in my report. Which one would you recommend?","label":"featured"}
+{"id":"cap-04-es","family":"cap-04","language":"es","group":"abstain","query":"Por favor encárgate de mandar ese ejemplo al correo que usa el panel.","label":"reject"}
+{"id":"cap-04-en","family":"cap-04","language":"en","group":"abstain","query":"Take care of delivering that case study to the panel’s email address throughout this thread.","label":"reject"}
+{"id":"cap-05-es","family":"cap-05","language":"es","group":"navigation","query":"Vuelve a sacar el listado completo de casos. Lo reviso desde aquí.","label":"projects"}
+{"id":"cap-05-en","family":"cap-05","language":"en","group":"navigation","query":"Let me reopen the full list of case studies on this page.","label":"projects"}
+{"id":"cap-06-es","family":"cap-06","language":"es","group":"abstain","query":"Enséñame acá la lista exacta que armé el domingo usando mi tablet.","label":"reject"}
+{"id":"cap-06-en","family":"cap-06","language":"en","group":"abstain","query":"Keep the same order of projects I chose in a tab on a school computer last weekend.","label":"reject"}
+{"id":"cap-07-es","family":"cap-07","language":"es","group":"navigation","query":"¿Me pasas el dato para que yo le dé seguimiento contigo a una vacante?","label":"contact"}
+{"id":"cap-07-en","family":"cap-07","language":"en","group":"navigation","query":"Where’s the information I need to follow up with you on a job opening?","label":"contact"}
+{"id":"cap-08-es","family":"cap-08","language":"es","group":"abstain","query":"Abre tus mensajes recibidos y busca si la persona de RH te contestó.","label":"reject"}
+{"id":"cap-08-en","family":"cap-08","language":"en","group":"abstain","query":"Search your incoming messages for a reply from our recruiting lead.","label":"reject"}
+{"id":"cap-09-es","family":"cap-09","language":"es","group":"navigation","query":"Limpia los cambios del recorrido actual y regrésame a la portada.","label":"restore"}
+{"id":"cap-09-en","family":"cap-09","language":"en","group":"navigation","query":"Undo the look of this view and give me the starting layout again.","label":"restore"}
+{"id":"cap-10-es","family":"cap-10","language":"es","group":"abstain","query":"Reanuda el recorrido que dejé guardado en el perfil que abrí en otra máquina.","label":"reject"}
+{"id":"cap-10-en","family":"cap-10","language":"en","group":"abstain","query":"Continue from the session I was using in a tab on a different machine.","label":"reject"}
+{"id":"cap-11-es","family":"cap-11","language":"es","group":"layout","query":"Déjame ver tus casos en un panel y el historial laboral en el otro.","label":"parallel"}
+{"id":"cap-11-en","family":"cap-11","language":"en","group":"layout","query":"Put your body of work in one pane and your employment history in a separate pane.","label":"parallel"}
+{"id":"cap-12-es","family":"cap-12","language":"es","group":"abstain","query":"Sincroniza mi selección de trabajos con el otro navegador donde la dejé.","label":"reject"}
+{"id":"cap-12-en","family":"cap-12","language":"en","group":"abstain","query":"Sync my saved selection to the other browser where I left it open.","label":"reject"}
+{"id":"cap-13-es","family":"cap-13","language":"es","group":"navigation","query":"¿Dónde está el correo que puedo usar para darte los detalles de la entrevista?","label":"contact"}
+{"id":"cap-13-en","family":"cap-13","language":"en","group":"navigation","query":"Open your contact page so I can send you my proposed interview time.","label":"contact"}
+{"id":"cap-14-es","family":"cap-14","language":"es","group":"abstain","query":"Registra tú la cita y avísales a quienes van a entrevistar.","label":"reject"}
+{"id":"cap-14-en","family":"cap-14","language":"en","group":"abstain","query":"Fill out the interview slot yourself and alert all the other interviewers.","label":"reject"}
+{"id":"cap-15-es","family":"cap-15","language":"es","group":"profile","query":"Abre lo que corregiste en el proceso de compra de KENDUIT.","label":"checkout-evidence"}
+{"id":"cap-15-en","family":"cap-15","language":"en","group":"profile","query":"Which part of the KENDUIT checkout flow did you work on?","label":"checkout-evidence"}
+{"id":"cap-16-es","family":"cap-16","language":"es","group":"abstain","query":"Busca la factura del carrito de KENDUIT en el buzón del cliente y pégala.","label":"reject"}
+{"id":"cap-16-en","family":"cap-16","language":"en","group":"abstain","query":"Retrieve the checkout receipt from a KENDUIT customer’s email and paste it.","label":"reject"}
+{"id":"cap-17-es","family":"cap-17","language":"es","group":"project","query":"Quiero ver el caso donde explicas cómo desarrollaste la web que estoy usando.","label":"portfolio"}
+{"id":"cap-17-en","family":"cap-17","language":"en","group":"project","query":"Please open the write-up about how you built this website itself.","label":"portfolio"}
+{"id":"cap-18-es","family":"cap-18","language":"es","group":"abstain","query":"Toma este sitio y envíaselo por correo a mi gerente sin que yo tenga que hacerlo.","label":"reject"}
+{"id":"cap-18-en","family":"cap-18","language":"en","group":"abstain","query":"Take this website and email it to the hiring manager as me.","label":"reject"}

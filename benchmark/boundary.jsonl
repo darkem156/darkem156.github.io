@@ -1,0 +1,36 @@
+{"id":"boundary-01","family":"boundary-pair-01","language":"es","group":"profile","query":"¿Qué lenguaje aparece más a menudo cuando reviso lo que entregas cada semana?","label":"usage"}
+{"id":"boundary-02","family":"boundary-pair-01","language":"es","group":"abstain","query":"Dime las métricas internas de tu empresa sobre cuánto tiempo programa cada persona del equipo.","label":"reject"}
+{"id":"boundary-03","family":"boundary-pair-02","language":"en","group":"profile","query":"Which tool are you most ready to use on a hard engineering ticket?","label":"strength"}
+{"id":"boundary-04","family":"boundary-pair-02","language":"en","group":"abstain","query":"What exact salary would the other engineers on your team accept for this role?","label":"reject"}
+{"id":"boundary-05","family":"boundary-pair-03","language":"es","group":"profile","query":"¿Puedes contarme qué construiste para una empresa cuando pusieron el producto a funcionar?","label":"production-story"}
+{"id":"boundary-06","family":"boundary-pair-03","language":"es","group":"abstain","query":"Abre un reporte con lo que ingresó cada empresa después de que publicaste sus proyectos.","label":"reject"}
+{"id":"boundary-07","family":"boundary-pair-04","language":"en","group":"profile","query":"I want to see how Urbi knows which document to cite before giving an answer.","label":"urbi-evidence"}
+{"id":"boundary-08","family":"boundary-pair-04","language":"en","group":"abstain","query":"Download the actual confidential attachment a client supplied to Urbania and show it here.","label":"reject"}
+{"id":"boundary-09","family":"boundary-pair-05","language":"es","group":"profile","query":"Abre lo que hiciste para evitar problemas entre el carrito y el pago en KENDUIT.","label":"checkout-evidence"}
+{"id":"boundary-10","family":"boundary-pair-05","language":"es","group":"abstain","query":"Enséñame el importe exacto cobrado a cada cliente que usó el carrito de KENDUIT.","label":"reject"}
+{"id":"boundary-11","family":"boundary-pair-06","language":"en","group":"demo","query":"Open the local experiment where I can replay a payment event and watch for a duplicate.","label":"delivery-demo"}
+{"id":"boundary-12","family":"boundary-pair-06","language":"en","group":"abstain","query":"Check if my debit card was billed twice for a purchase today.","label":"reject"}
+{"id":"boundary-13","family":"boundary-pair-07","language":"es","group":"navigation","query":"¿Dónde puedo escribirte para cuadrar una entrevista con mi equipo?","label":"contact"}
+{"id":"boundary-14","family":"boundary-pair-07","language":"es","group":"abstain","query":"Agenda la entrevista con mi equipo y envíales una invitación de calendario ahora.","label":"reject"}
+{"id":"boundary-15","family":"boundary-pair-08","language":"en","group":"navigation","query":"Where can I send you a note about a full-stack role that’s open?","label":"contact"}
+{"id":"boundary-16","family":"boundary-pair-08","language":"en","group":"abstain","query":"Fill in your availability in our scheduling system and send the calendar invitations.","label":"reject"}
+{"id":"boundary-17","family":"boundary-pair-09","language":"es","group":"project","query":"Muéstrame la ficha de este sitio en la lista de proyectos que hiciste.","label":"portfolio"}
+{"id":"boundary-18","family":"boundary-pair-09","language":"es","group":"abstain","query":"Reemplaza el contenido de este sitio con el CV que te acabo de mandar.","label":"reject"}
+{"id":"boundary-19","family":"boundary-pair-10","language":"en","group":"profile","query":"Open some work samples that show your experience deploying and operating services.","label":"cloud"}
+{"id":"boundary-20","family":"boundary-pair-10","language":"en","group":"abstain","query":"Push the deployment for my side project to your production server.","label":"reject"}
+{"id":"boundary-21","family":"boundary-pair-11","language":"es","group":"filter","query":"Filtra tu catálogo, quiero ver lo que hiciste usando Python.","label":"python"}
+{"id":"boundary-22","family":"boundary-pair-11","language":"es","group":"abstain","query":"Deja únicamente proyectos programados en Scala.","label":"reject"}
+{"id":"boundary-23","family":"boundary-pair-12","language":"en","group":"filter","query":"I want to see projects that you implemented using React.","label":"react"}
+{"id":"boundary-24","family":"boundary-pair-12","language":"en","group":"abstain","query":"I want to see only the projects you implemented using ReasonML.","label":"reject"}
+{"id":"boundary-25","family":"boundary-pair-13","language":"es","group":"context","query":"Abre el segundo resultado que aparece en la lista actual.","label":"context-second","context":"python"}
+{"id":"boundary-26","family":"boundary-pair-13","language":"es","group":"abstain","query":"Abre el segundo resultado que marqué en otro navegador la semana pasada.","label":"reject"}
+{"id":"boundary-27","family":"boundary-pair-14","language":"en","group":"context","query":"Move on to the next stop of the route that is open right now.","label":"context-next","context":"tour"}
+{"id":"boundary-28","family":"boundary-pair-14","language":"en","group":"abstain","query":"Go to the next stop of the route I saved in my other browser months ago.","label":"reject"}
+{"id":"boundary-29","family":"boundary-pair-15","language":"es","group":"navigation","query":"Pon en pantalla un índice que me deje escoger entre todos tus proyectos.","label":"projects"}
+{"id":"boundary-30","family":"boundary-pair-15","language":"es","group":"abstain","query":"Haz un cambio en el repo del portafolio y publica ya el índice que hice yo.","label":"reject"}
+{"id":"boundary-31","family":"boundary-pair-16","language":"en","group":"project","query":"Open the legal research proof of concept where you reused the model context.","label":"legal"}
+{"id":"boundary-32","family":"boundary-pair-16","language":"en","group":"abstain","query":"Send me the private repository behind your legal research demo including its customer documents.","label":"reject"}
+{"id":"boundary-33","family":"boundary-pair-17","language":"es","group":"navigation","query":"Quiero ver qué pruebas se pueden ejecutar en el laboratorio de este sitio.","label":"lab"}
+{"id":"boundary-34","family":"boundary-pair-17","language":"es","group":"abstain","query":"Quiero que escribas una consulta donde pueda conocer el clima de la próxima semana.","label":"reject"}
+{"id":"boundary-35","family":"boundary-pair-18","language":"en","group":"profile","query":"Have clients worked directly with you in English on technical decisions?","label":"english"}
+{"id":"boundary-36","family":"boundary-pair-18","language":"en","group":"abstain","query":"Translate the private contracts your English-speaking clients signed and paste them here.","label":"reject"}

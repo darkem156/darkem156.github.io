@@ -1,0 +1,162 @@
+.contact-sheet {
+  --contact-accent: #e2d4fb;
+  --contact-line: #cbbad239;
+  container-type: inline-size;
+  border-top: 1px solid var(--contact-line);
+}
+.contact-sheet .contact-heading { margin-bottom: clamp(1.15rem, 3vw, 2.35rem); }
+.contact-sheet .editorial-header h2 {
+  font-size: clamp(3.05rem, 8.25cqw, 7.1rem);
+  line-height: .92;
+  text-wrap: balance;
+}
+.contact-heading p { max-width: 40ch; }
+.contact-main, .contact-side { min-width: 0; }
+.contact-side {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  overflow: clip;
+  margin-top: 1.2rem;
+  padding: clamp(.9rem, 3.5cqw, 1.8rem);
+  border: 1px solid var(--contact-line);
+  border-radius: 1.1rem;
+  background: linear-gradient(145deg, #211b33ed, #111c28e6);
+}
+.contact-side::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 19rem;
+  aspect-ratio: 1;
+  inset: auto -8.5rem -8.5rem auto;
+  border-radius: 50%;
+  background: repeating-radial-gradient(circle, transparent 0 calc(16px - 1px), #c8a8f721 16px), radial-gradient(circle, #8778ce38, transparent 70%);
+  pointer-events: none;
+}
+.contact-address > a, .contact-profiles a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .68rem;
+  min-width: 0;
+  text-decoration: none;
+}
+.contact-address > a {
+  padding: clamp(.85rem, 2.25cqw, 1.4rem);
+  border: 1px solid #f1e4ffa6;
+  border-radius: .92rem;
+  color: #241634;
+  background: linear-gradient(127deg, #eadffd, #c6addf);
+}
+.contact-address > a strong {
+  display: block;
+  font: 750 clamp(1.1rem, 2.35cqw, 1.7rem)/1.14 var(--face);
+}
+.contact-address .contact-email-text {
+  display: block;
+  margin-top: .35rem;
+  color: #453351;
+  font: 530 clamp(.83rem, 1.7cqw, 1.06rem)/1.4 var(--font-mono);
+  overflow-wrap: anywhere;
+}
+.contact-arrow {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 2.3rem;
+  height: 2.3rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 1.18rem;
+  line-height: 1;
+  transition: transform .24s var(--ease-out), color .2s, background .2s;
+}
+.contact-address > a:is(:hover, :focus-visible) .contact-arrow { background: #332142; color: #f1e8fd; border-color: #332142; }
+.contact-sheet a:hover .contact-arrow { transform: translate(.12rem, -.12rem); }
+.contact-sheet :is(a, button):focus-visible { outline-offset: 3px; border-radius: .45rem; }
+.contact-address[data-channel-active='true'] > a { box-shadow: 0 0 0 2px var(--signal), 0 0 22px #d2fa8740; }
+.contact-copy {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 .75rem;
+  padding-top: .25rem;
+}
+.contact-copy button { min-height: 44px; }
+.contact-copy p { margin: 0; color: var(--signal); font-size: .83rem; }
+.contact-copy-icon {
+  position: relative;
+  width: .74rem;
+  height: .85rem;
+  border: 1px solid currentColor;
+  border-radius: .14rem;
+  margin-inline: .23rem .1rem;
+}
+.contact-copy-icon::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: .16rem auto auto -.26rem;
+  border: 1px solid currentColor;
+  border-right: 0;
+  border-top: 0;
+  border-radius: inherit;
+}
+.contact-profiles a { padding: .8rem .3rem; color: var(--paper); }
+.contact-profiles a + a { border-top: 1px solid var(--contact-line); }
+.contact-profiles a strong { display: block; font: 710 1.16rem/1.15 var(--face); }
+.contact-profiles a small { display: block; margin-top: .2rem; color: #c7bbd5; font-size: .83rem; }
+.contact-profiles .contact-arrow { width: 1.8rem; height: 1.8rem; font-size: .9rem; color: var(--contact-accent); border-color: transparent; }
+.contact-profiles a:is(:hover, [data-channel-active='true']) strong { color: var(--signal); }
+.contact-profiles a:is(:hover, [data-channel-active='true']) .contact-arrow { color: var(--signal); border-color: currentColor; }
+.contact-clock { display: flex; align-items: center; gap: .65rem; min-width: 0; padding: .75rem .3rem 0; border-top: 1px solid var(--contact-line); }
+.contact-clock svg { width: 2.9rem; flex: none; }
+.contact-clock p { color: #c7bbd5; font: 500 .7rem/1.5 var(--font-mono); }
+.contact-clock time { color: var(--paper); font: 660 1.25rem/1.12 var(--face); font-variant-numeric: tabular-nums; }
+.clock-seconds { color: #cdb8e7; font: 500 .72em/1 var(--font-mono); }
+.contact-clock :is(.clock-ring, .clock-dial, .clock-ticks, path) { fill: none; }
+.clock-ring { stroke: #75658c; }
+.clock-dial { stroke: #52495f; }
+.clock-ticks { stroke: #bba3cc; stroke-width: 4; stroke-dasharray: .15 .85; }
+.clock-hour, .clock-minute { stroke: var(--paper); stroke-width: 3; stroke-linecap: round; }
+.clock-second { stroke: var(--signal); stroke-width: 2; }
+.clock-pin { fill: var(--signal); }
+@container (width >= 680px) {
+  .contact-main { grid-area: main; }
+  .contact-side { grid-area: side; margin-top: 0; }
+}
+@media (min-width: 780px) {
+  .contact-sheet {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    grid-template-areas: "main side";
+    align-items: end;
+    gap: clamp(1rem, 5cqw, 4.25rem);
+  }
+  .intent-workspace[data-layout='split'] .workspace-module[data-route-index] .contact-sheet { display: block; }
+  .intent-workspace[data-layout='split'] .workspace-module[data-route-index] .contact-side { margin-top: 1.2rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .contact-sheet .contact-arrow { transition: none; }
+  .contact-sheet a:hover .contact-arrow { transform: none; }
+}
+
+.contact-availability {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1rem;
+  list-style: none;
+  margin: .85rem 0 0;
+  padding: 0;
+  color: var(--contact-accent);
+  font: 640 .84rem/1.45 var(--face);
+}
+.contact-availability li:first-child {
+  padding-inline-start: .55rem;
+  border-inline-start: 2px solid var(--signal);
+}

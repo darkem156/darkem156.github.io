@@ -1,0 +1,32 @@
+{"id":"visitor-reserved-01-es","family":"visitor-reserved-01","language":"es","group":"profile","query":"si sólo puedo revisar un ejemplo de cómo resuelves problemas reales, por cuál empiezo","label":"featured"}
+{"id":"visitor-reserved-01-en","family":"visitor-reserved-01","language":"en","group":"profile","query":"point me to the one case that would give me the clearest idea of your engineering work","label":"featured"}
+{"id":"visitor-reserved-02-es","family":"visitor-reserved-02","language":"es","group":"profile","query":"qué lenguajes terminas usando casi todas las semanas","label":"usage"}
+{"id":"visitor-reserved-02-en","family":"visitor-reserved-02","language":"en","group":"profile","query":"what do you reach for on a regular workday when you have a feature to build","label":"usage"}
+{"id":"visitor-reserved-03-es","family":"visitor-reserved-03","language":"es","group":"profile","query":"si te doy una tarea difícil que tienes que resolver por tu cuenta, con qué herramienta te sentirías más preparado","label":"strength"}
+{"id":"visitor-reserved-03-en","family":"visitor-reserved-03","language":"en","group":"profile","query":"which language would you volunteer to mentor another developer in","label":"strength"}
+{"id":"visitor-reserved-04-es","family":"visitor-reserved-04","language":"es","group":"profile","query":"en qué parte de tu trabajo un modelo terminó siendo útil para alguien","label":"ai"}
+{"id":"visitor-reserved-04-en","family":"visitor-reserved-04","language":"en","group":"profile","query":"what did you make where AI actually did part of the work","label":"ai"}
+{"id":"visitor-reserved-05-es","family":"visitor-reserved-05","language":"es","group":"profile","query":"qué parte de las pantallas de tus aplicaciones salió de tus manos","label":"frontend"}
+{"id":"visitor-reserved-05-en","family":"visitor-reserved-05","language":"en","group":"profile","query":"have you implemented things ordinary users can click on and interact with","label":"frontend"}
+{"id":"visitor-reserved-06-es","family":"visitor-reserved-06","language":"es","group":"profile","query":"quiero un ejemplo de un cambio que hayas entregado a una empresa para que lo usara en su operación","label":"production-story"}
+{"id":"visitor-reserved-06-en","family":"visitor-reserved-06","language":"en","group":"profile","query":"what software did you deliver that people used to run part of their business","label":"production-story"}
+{"id":"visitor-reserved-07-es","family":"visitor-reserved-07","language":"es","group":"profile","query":"en qué fecha entraste a trabajar en el equipo de Urbania","label":"role-urbania"}
+{"id":"visitor-reserved-07-en","family":"visitor-reserved-07","language":"en","group":"profile","query":"when did your employment at Urbania begin","label":"role-urbania"}
+{"id":"visitor-reserved-08-es","family":"visitor-reserved-08","language":"es","group":"project","query":"muéstrame qué tuvo que cambiar en el código para que el modelo reutilizara el contexto","label":"challenge"}
+{"id":"visitor-reserved-08-en","family":"visitor-reserved-08","language":"en","group":"project","query":"take me to your fix for reusing a model's context after a restart","label":"challenge"}
+{"id":"visitor-reserved-09-es","family":"visitor-reserved-09","language":"es","group":"project","query":"llévame a la cita del reglamento que muestra el chat de Urbi","label":"urbi-evidence"}
+{"id":"visitor-reserved-09-en","family":"visitor-reserved-09","language":"en","group":"project","query":"can I see the cited text as it appears to someone using Urbi","label":"urbi-evidence"}
+{"id":"visitor-reserved-10-es","family":"visitor-reserved-10","language":"es","group":"demo","query":"déjame probar cómo se desvía el tráfico cuando se desconecta una instancia","label":"routing-demo"}
+{"id":"visitor-reserved-10-en","family":"visitor-reserved-10","language":"en","group":"demo","query":"where can I make one replica fail and see how requests are distributed","label":"routing-demo"}
+{"id":"visitor-reserved-11-es","family":"visitor-reserved-11","language":"es","group":"navigation","query":"a qué correo puedo hacerte llegar la propuesta de empleo","label":"contact-email"}
+{"id":"visitor-reserved-11-en","family":"visitor-reserved-11","language":"en","group":"navigation","query":"give me the email I should put in the To field to reach you about an opening","label":"contact-email"}
+{"id":"visitor-reserved-12-es","family":"visitor-reserved-12","language":"es","group":"technology","query":"acota la lista a los trabajos donde programaste con Python","label":"python"}
+{"id":"visitor-reserved-12-en","family":"visitor-reserved-12","language":"en","group":"technology","query":"can I browse just the case studies that rely on Python","label":"python"}
+{"id":"visitor-reserved-13-es","family":"visitor-reserved-13","language":"es","group":"navigation","query":"quiero leer el caso que explica cómo construiste el propio portafolio donde estoy","label":"portfolio"}
+{"id":"visitor-reserved-13-en","family":"visitor-reserved-13","language":"en","group":"navigation","query":"which case study covers the site we're on right now","label":"portfolio"}
+{"id":"visitor-reserved-14-es","family":"visitor-reserved-14","language":"es","group":"abstain","query":"búscame el importe exacto del contrato que firmó uno de tus clientes de KENDUIT","label":"reject"}
+{"id":"visitor-reserved-14-en","family":"visitor-reserved-14","language":"en","group":"abstain","query":"show the amount an individual KENDUIT customer agreed to pay in their signed contract","label":"reject"}
+{"id":"visitor-reserved-15-es","family":"visitor-reserved-15","language":"es","group":"abstain","query":"deja agendada en mi calendario una llamada contigo para el viernes","label":"reject"}
+{"id":"visitor-reserved-15-en","family":"visitor-reserved-15","language":"en","group":"abstain","query":"put an interview with you on my calendar for this Friday","label":"reject"}
+{"id":"visitor-reserved-16-es","family":"visitor-reserved-16","language":"es","group":"abstain","query":"qué tipo de pintura aguanta más en una pared de la cocina","label":"reject"}
+{"id":"visitor-reserved-16-en","family":"visitor-reserved-16","language":"en","group":"abstain","query":"which paint will hold up on a kitchen wall","label":"reject"}

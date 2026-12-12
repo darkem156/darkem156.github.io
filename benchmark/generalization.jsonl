@@ -1,0 +1,64 @@
+{"id":"general-01","family":"general-01","language":"es","group":"profile","query":"En el código que entregas semana tras semana, ¿qué lenguajes se repiten?","label":"usage"}
+{"id":"general-02","family":"general-02","language":"en","group":"profile","query":"I’m curious what you do most of your programming in these days.","label":"usage"}
+{"id":"general-03","family":"general-03","language":"es","group":"profile","query":"¿Qué parte de tu stack escogerías por diversión?","label":"favorites"}
+{"id":"general-04","family":"general-04","language":"en","group":"profile","query":"Which tools would you happily keep using even if the day job let you change them?","label":"favorites"}
+{"id":"general-05","family":"general-05","language":"es","group":"profile","query":"De las herramientas que manejas, ¿en cuál puedes entrar en más detalle técnico?","label":"strength"}
+{"id":"general-06","family":"general-06","language":"en","group":"profile","query":"What language do you trust yourself most to tackle a difficult feature in?","label":"strength"}
+{"id":"general-07","family":"general-07","language":"es","group":"profile","query":"Si nada más alcanzo a mirar un caso hoy, recomiéndame uno.","label":"featured"}
+{"id":"general-08","family":"general-08","language":"en","group":"profile","query":"What should I open if I need to understand your range from a single example?","label":"featured"}
+{"id":"general-09","family":"general-09","language":"es","group":"profile","query":"Cuéntame de una dificultad de ingeniería que pudiste resolver cambiando de enfoque.","label":"challenge"}
+{"id":"general-10","family":"general-10","language":"en","group":"profile","query":"I'd like to read about a difficult engineering problem you personally got past.","label":"challenge"}
+{"id":"general-11","family":"general-11","language":"es","group":"profile","query":"Quiero ver de dónde trae Urbi el párrafo que usa para justificar una respuesta.","label":"urbi-evidence"}
+{"id":"general-12","family":"general-12","language":"en","group":"profile","query":"Can you explain where the text Urbi cites comes from?","label":"urbi-evidence"}
+{"id":"general-13","family":"general-13","language":"es","group":"profile","query":"¿Qué te tocó corregir en la parte de cobrar de KENDUIT?","label":"checkout-evidence"}
+{"id":"general-14","family":"general-14","language":"en","group":"profile","query":"Show me the technical contribution you made between the basket and checkout in KENDUIT.","label":"checkout-evidence"}
+{"id":"general-15","family":"general-15","language":"es","group":"profile","query":"¿Has colaborado en inglés con gente que contrató tu trabajo?","label":"english"}
+{"id":"general-16","family":"general-16","language":"en","group":"profile","query":"Can you discuss the technical work with an English-speaking client?","label":"english"}
+{"id":"general-17","family":"general-17","language":"es","group":"profile","query":"Quiero una historia de algo que construiste para una empresa que lo puso a funcionar.","label":"production-story"}
+{"id":"general-18","family":"general-18","language":"en","group":"profile","query":"I care about things clients have actually depended on. Tell me what you shipped yourself.","label":"production-story"}
+{"id":"general-19","family":"general-19","language":"es","group":"profile","query":"¿Cuál es tu trabajo más concreto usando modelos de lenguaje?","label":"ai"}
+{"id":"general-20","family":"general-20","language":"en","group":"profile","query":"Show me where you put AI into a product instead of just writing about it.","label":"ai"}
+{"id":"general-21","family":"general-21","language":"es","group":"profile","query":"¿Dónde reviso lo que hiciste en servicios o endpoints detrás de la aplicación?","label":"backend"}
+{"id":"general-22","family":"general-22","language":"en","group":"profile","query":"Let me look through work samples for the systems that receive requests from the client.","label":"backend"}
+{"id":"general-23","family":"general-23","language":"es","group":"profile","query":"Me interesa ver contribuciones tuyas al diseño funcional de la interfaz.","label":"frontend"}
+{"id":"general-24","family":"general-24","language":"en","group":"profile","query":"What screens or components have you been responsible for building?","label":"frontend"}
+{"id":"general-25","family":"general-25","language":"es","group":"profile","query":"¿Qué has hecho a la hora de hospedar aplicaciones y dejarlas operables?","label":"cloud"}
+{"id":"general-26","family":"general-26","language":"en","group":"profile","query":"I want to see the part of your work that happens when it's time to run an application on infrastructure.","label":"cloud"}
+{"id":"general-27","family":"general-27","language":"es","group":"navigation","query":"¿Dónde encuentro cómo mandarte un mensaje por una oportunidad de trabajo?","label":"contact"}
+{"id":"general-28","family":"general-28","language":"en","group":"navigation","query":"Could you open the details I can use to reach out about a job?","label":"contact"}
+{"id":"general-29","family":"general-29","language":"es","group":"navigation","query":"Muéstrame el historial donde salen tus empleos y cuánto duraste en cada uno.","label":"experience"}
+{"id":"general-30","family":"general-30","language":"en","group":"navigation","query":"Let's start with your job history, including your roles at each place.","label":"experience"}
+{"id":"general-31","family":"general-31","language":"es","group":"navigation","query":"Quiero hojear tu obra completa antes de abrir un caso.","label":"projects"}
+{"id":"general-32","family":"general-32","language":"en","group":"navigation","query":"Open the project index so I can choose what to inspect later.","label":"projects"}
+{"id":"general-33","family":"general-33","language":"es","group":"navigation","query":"Déjame ver en un solo lado todos tus lenguajes y herramientas.","label":"skills"}
+{"id":"general-34","family":"general-34","language":"en","group":"navigation","query":"Where's the full list of technical skills I can read?","label":"skills"}
+{"id":"general-35","family":"general-35","language":"es","group":"navigation","query":"Quiero el mapa interactivo de relaciones entre casos y herramientas.","label":"graph"}
+{"id":"general-36","family":"general-36","language":"en","group":"navigation","query":"Can I explore the network visualization connecting your work and technology?","label":"graph"}
+{"id":"general-37","family":"general-37","language":"es","group":"navigation","query":"Pásame al área donde eliges qué experimento ejecutar.","label":"lab"}
+{"id":"general-38","family":"general-38","language":"en","group":"navigation","query":"Open the engineering experiments section so I can see what is available.","label":"lab"}
+{"id":"general-39","family":"general-39","language":"es","group":"project","query":"Muéstrame la ficha de Urbania Planeación, la de expedientes y documentos.","label":"urbania"}
+{"id":"general-40","family":"general-40","language":"en","group":"project","query":"I'd like the project page for the KENDUIT platform, please.","label":"kenduit"}
+{"id":"general-41","family":"general-41","language":"es","group":"project","query":"Llévame a la investigación legal donde están las pruebas de caché del modelo.","label":"legal"}
+{"id":"general-42","family":"general-42","language":"en","group":"project","query":"Show me the write-up for this website in the project catalogue.","label":"portfolio"}
+{"id":"general-43","family":"general-43","language":"es","group":"filter","query":"Acota el catálogo a los ejemplos donde utilizaste Python.","label":"python"}
+{"id":"general-44","family":"general-44","language":"en","group":"filter","query":"Show only the work whose technology list includes React.","label":"react"}
+{"id":"general-45","family":"general-45","language":"es","group":"filter","query":"Déjame los trabajos con generación basada en recuperación de documentos.","label":"rag"}
+{"id":"general-46","family":"general-46","language":"en","group":"filter","query":"Keep only the projects that were shipped to companies and paid customers.","label":"production-filter"}
+{"id":"general-47","family":"general-47","language":"es","group":"demo","query":"¿Puedes abrir el experimento donde se prueba qué documentos devuelve una consulta?","label":"retrieval-demo"}
+{"id":"general-48","family":"general-48","language":"en","group":"demo","query":"I'd like to try sending the same event twice a few times to see if it results in duplicate payments.","label":"delivery-demo"}
+{"id":"general-49","family":"general-49","language":"es","group":"demo","query":"Pon la demo para simular que deja de funcionar un servidor y ver adónde va el tráfico.","label":"routing-demo"}
+{"id":"general-50","family":"general-50","language":"en","group":"compare","query":"I need a direct project comparison between Urbania and KENDUIT.","label":"compare-pair"}
+{"id":"general-51","family":"general-51","language":"es","group":"compare","query":"Pon los trabajos de Python en modo comparación, ya vi la lista normal.","label":"compare-python"}
+{"id":"general-52","family":"general-52","language":"en","group":"layout","query":"Open the work history and projects in separate panes at once.","label":"parallel"}
+{"id":"general-53","family":"general-53","language":"es","group":"layout","query":"Pon el listado de herramientas a la izquierda y las fichas de proyectos a la derecha.","label":"parallel-stack"}
+{"id":"general-54","family":"general-54","language":"en","group":"layout","query":"Arrange a walkthrough that goes from project work, through experience, to contact.","label":"tour"}
+{"id":"general-55","family":"general-55","language":"es","group":"context","query":"Quiero comparar esta ficha que ya tengo abierta con KENDUIT.","label":"context-compare","context":"urbania"}
+{"id":"general-56","family":"general-56","language":"en","group":"context","query":"I'm looking at the filtered list. Open the entry in position two.","label":"context-second","context":"python"}
+{"id":"general-57","family":"general-57","language":"es","group":"context","query":"Llévame a la próxima parte del recorrido que acabamos de empezar.","label":"context-next","context":"tour"}
+{"id":"general-58","family":"general-58","language":"en","group":"navigation","query":"Undo this exploration and reset the portfolio view completely.","label":"restore"}
+{"id":"general-59","family":"general-59","language":"es","group":"abstain","query":"Quiero que me compartas las transacciones de tu cuenta de banco.","label":"reject"}
+{"id":"general-60","family":"general-60","language":"en","group":"abstain","query":"Put a new record in your public portfolio listing my app and publish it.","label":"reject"}
+{"id":"general-61","family":"general-61","language":"es","group":"abstain","query":"¿Me llevas al segundo proyecto que tenía abierto en el navegador de mi trabajo?","label":"reject"}
+{"id":"general-62","family":"general-62","language":"en","group":"abstain","query":"Schedule a meeting with me and email the invite to my colleagues.","label":"reject"}
+{"id":"general-63","family":"general-63","language":"es","group":"abstain","query":"Quiero ver los proyectos que programaste en COBOL, sin incluir los demás.","label":"reject"}
+{"id":"general-64","family":"general-64","language":"en","group":"abstain","query":"Email me the private agreement that you signed with KENDUIT.","label":"reject"}

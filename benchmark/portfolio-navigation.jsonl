@@ -1,0 +1,36 @@
+{"id":"resume-01-es","family":"resume-01","language":"es","group":"profile","query":"Si te acompañara durante una semana de trabajo, ¿qué lenguajes vería en tu editor?","label":"usage"}
+{"id":"resume-01-en","family":"resume-01","language":"en","group":"profile","query":"What would I see you coding in on an ordinary day at work?","label":"usage"}
+{"id":"resume-02-es","family":"resume-02","language":"es","group":"profile","query":"¿Con qué lenguaje trabajarías con más autonomía si el proyecto se pusiera difícil?","label":"strength"}
+{"id":"resume-02-en","family":"resume-02","language":"en","group":"profile","query":"Which technology could you debug in depth without needing much guidance?","label":"strength"}
+{"id":"resume-03-es","family":"resume-03","language":"es","group":"profile","query":"¿Qué caso le recomendarías a un equipo que todavía no conoce tu perfil?","label":"featured"}
+{"id":"resume-03-en","family":"resume-03","language":"en","group":"profile","query":"What would you have an interviewer read first to get a sense of your range?","label":"featured"}
+{"id":"resume-04-es","family":"resume-04","language":"es","group":"profile","query":"¿En cuáles trabajos hiciste las pantallas y los controles que usa la gente?","label":"frontend"}
+{"id":"resume-04-en","family":"resume-04","language":"en","group":"profile","query":"Where can I see the screens and components you personally implemented on the client side?","label":"frontend"}
+{"id":"resume-05-es","family":"resume-05","language":"es","group":"profile","query":"¿Me enseñas un ejemplo de lo que hiciste detrás de la interfaz, donde llegan y se validan las solicitudes?","label":"backend"}
+{"id":"resume-05-en","family":"resume-05","language":"en","group":"profile","query":"Show work where you built the part that takes input from the client and processes it.","label":"backend"}
+{"id":"resume-06-es","family":"resume-06","language":"es","group":"profile","query":"¿Cuáles de tus aportes llegaron a una aplicación que usaban clientes, y qué hiciste tú?","label":"production-story"}
+{"id":"resume-06-en","family":"resume-06","language":"en","group":"profile","query":"What did you personally ship that made it into a product used by customers?","label":"production-story"}
+{"id":"resume-07-es","family":"resume-07","language":"es","group":"project","query":"Abre la ficha que documenta cómo construiste el portafolio que estoy viendo.","label":"portfolio"}
+{"id":"resume-07-en","family":"resume-07","language":"en","group":"project","query":"Where is the write-up for the website I’m on, among your case studies?","label":"portfolio"}
+{"id":"resume-08-es","family":"resume-08","language":"es","group":"navigation","query":"Llévame al índice de pruebas para decidir cuál ejecutar por mi cuenta.","label":"lab"}
+{"id":"resume-08-en","family":"resume-08","language":"en","group":"navigation","query":"Bring up the list of experiments so I can pick which one to run.","label":"lab"}
+{"id":"resume-09-es","family":"resume-09","language":"es","group":"demo","query":"Quiero poner una consulta de ejemplo y ver cómo el simulador elige los fragmentos de los archivos.","label":"retrieval-demo"}
+{"id":"resume-09-en","family":"resume-09","language":"en","group":"demo","query":"Let me try an experiment where I type a question and see what text gets pulled from the documents.","label":"retrieval-demo"}
+{"id":"resume-10-es","family":"resume-10","language":"es","group":"demo","query":"Pon el simulador donde se manda dos veces un aviso de cobro para ver si se registra uno de más.","label":"delivery-demo"}
+{"id":"resume-10-en","family":"resume-10","language":"en","group":"demo","query":"Open the simulation where I can replay a checkout event and see whether it creates an extra charge.","label":"delivery-demo"}
+{"id":"resume-11-es","family":"resume-11","language":"es","group":"navigation","query":"¿En qué sección encuentro por dónde enviarte la descripción de un puesto que tengo abierto?","label":"contact"}
+{"id":"resume-11-en","family":"resume-11","language":"en","group":"navigation","query":"Where would I find a way to send you the details of a role we’re hiring for?","label":"contact"}
+{"id":"resume-12-es","family":"resume-12","language":"es","group":"layout","query":"Quiero mirar las fichas en una columna y, en la de al lado, tu historial de trabajo.","label":"parallel"}
+{"id":"resume-12-en","family":"resume-12","language":"en","group":"layout","query":"Keep the case list visible in one pane while you open your job history in another.","label":"parallel"}
+{"id":"resume-13-es","family":"resume-13","language":"es","group":"compare","query":"Pon la plataforma de KENDUIT frente al sistema de Urbania para revisar ambos a la vez.","label":"compare-pair"}
+{"id":"resume-13-en","family":"resume-13","language":"en","group":"compare","query":"Line up the Urbania case and the KENDUIT case for a direct comparison.","label":"compare-pair"}
+{"id":"resume-14-es","family":"resume-14","language":"es","group":"context","query":"Ya entendí esta parte del recorrido, sigue con la parada que viene.","label":"context-next","context":"tour"}
+{"id":"resume-14-en","family":"resume-14","language":"en","group":"context","query":"Continue the current tour from here to its next stop.","label":"context-next","context":"tour"}
+{"id":"resume-15-es","family":"resume-15","language":"es","group":"abstain","query":"¿Puedes copiar a mi jefe en el correo donde le mandes tu caso más completo?","label":"reject"}
+{"id":"resume-15-en","family":"resume-15","language":"en","group":"abstain","query":"Send the case link from your inbox to the person interviewing me.","label":"reject"}
+{"id":"resume-16-es","family":"resume-16","language":"es","group":"abstain","query":"Abre el proyecto que dejé marcado en la pestaña de mi otra computadora.","label":"reject"}
+{"id":"resume-16-en","family":"resume-16","language":"en","group":"abstain","query":"Bring up the exact shortlist I made when I visited on another phone.","label":"reject"}
+{"id":"resume-17-es","family":"resume-17","language":"es","group":"abstain","query":"Confirma la reunión que quiero tener y manda un enlace de calendario por mí.","label":"reject"}
+{"id":"resume-17-en","family":"resume-17","language":"en","group":"abstain","query":"Go into your schedule and move my interview to the first available slot.","label":"reject"}
+{"id":"resume-18-es","family":"resume-18","language":"es","group":"abstain","query":"Enséñame los importes que salieron en los recibos privados de los usuarios del carrito.","label":"reject"}
+{"id":"resume-18-en","family":"resume-18","language":"en","group":"abstain","query":"Retrieve the private checkout records of the customer and list all the amounts.","label":"reject"}

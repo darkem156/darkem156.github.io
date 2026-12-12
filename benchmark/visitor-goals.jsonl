@@ -1,0 +1,32 @@
+{"id":"role-01-es","family":"role-01","language":"es","group":"profile","query":"Entre semana, ¿en qué lenguajes pasas más rato escribiendo código?","label":"usage"}
+{"id":"role-01-en","family":"role-01","language":"en","group":"profile","query":"In a normal month, which languages account for most of the code you actually write?","label":"usage"}
+{"id":"role-02-es","family":"role-02","language":"es","group":"profile","query":"Si tienes que resolver un problema complicado contra reloj, ¿con cuál lenguaje tienes más dominio?","label":"strength"}
+{"id":"role-02-en","family":"role-02","language":"en","group":"profile","query":"If we need someone who knows one part of the stack inside out, where do you fit best?","label":"strength"}
+{"id":"role-03-es","family":"role-03","language":"es","group":"profile","query":"Antes de la entrevista tengo tiempo para ver solo una muestra de tu trabajo. ¿Qué abro?","label":"featured"}
+{"id":"role-03-en","family":"role-03","language":"en","group":"profile","query":"Pick one project I can use to get a sense of what you can build.","label":"featured"}
+{"id":"role-04-es","family":"role-04","language":"es","group":"navigation","query":"Enséñame todo el índice de trabajos. Quiero revisarlo en mi orden.","label":"projects"}
+{"id":"role-04-en","family":"role-04","language":"en","group":"navigation","query":"Give me the complete project directory so I can choose what interests me.","label":"projects"}
+{"id":"role-05-es","family":"role-05","language":"es","group":"profile","query":"Cuéntame de un cuello de botella que te obligó a probar otra solución.","label":"challenge"}
+{"id":"role-05-en","family":"role-05","language":"en","group":"profile","query":"Show an engineering problem you had to investigate before finding a fix.","label":"challenge"}
+{"id":"role-06-es","family":"role-06","language":"es","group":"profile","query":"¿Has llevado reuniones técnicas en inglés con clientes?","label":"english"}
+{"id":"role-06-en","family":"role-06","language":"en","group":"profile","query":"Can you work directly with a client whose team speaks English?","label":"english"}
+{"id":"role-07-es","family":"role-07","language":"es","group":"profile","query":"¿Qué le has construido a la parte de una aplicación que valida y guarda lo que manda un formulario?","label":"backend"}
+{"id":"role-07-en","family":"role-07","language":"en","group":"profile","query":"Could you show what you’ve built behind an API, where the requests are actually handled?","label":"backend"}
+{"id":"role-08-es","family":"role-08","language":"es","group":"profile","query":"¿Puedo ver trabajo tuyo de poner servicios en producción y mantenerlos disponibles?","label":"cloud"}
+{"id":"role-08-en","family":"role-08","language":"en","group":"profile","query":"What have you done once a release had to be deployed and looked after?","label":"cloud"}
+{"id":"role-09-es","family":"role-09","language":"es","group":"filter","query":"Deja los ejemplos donde un modelo encuentra pasajes en documentos y luego contesta a partir de ellos.","label":"rag"}
+{"id":"role-09-en","family":"role-09","language":"en","group":"filter","query":"Limit the case list to assistants that retrieve source text to answer questions.","label":"rag"}
+{"id":"role-10-es","family":"role-10","language":"es","group":"demo","query":"Quiero intentar una búsqueda en el simulador y ver qué documentos salen arriba.","label":"retrieval-demo"}
+{"id":"role-10-en","family":"role-10","language":"en","group":"demo","query":"Take me to the experiment where I can type a question and see the matching source passages.","label":"retrieval-demo"}
+{"id":"role-11-es","family":"role-11","language":"es","group":"demo","query":"¿Puedo bajar un nodo en el entorno de pruebas y ver quién recibe la siguiente petición?","label":"routing-demo"}
+{"id":"role-11-en","family":"role-11","language":"en","group":"demo","query":"I’d like to run the experiment that redistributes traffic when a replica is unhealthy.","label":"routing-demo"}
+{"id":"role-12-es","family":"role-12","language":"es","group":"navigation","query":"Vamos a volver a la página tal como estaba al entrar, antes de los filtros.","label":"restore"}
+{"id":"role-12-en","family":"role-12","language":"en","group":"navigation","query":"Put the site back to the original view before I made this selection.","label":"restore"}
+{"id":"role-13-es","family":"role-13","language":"es","group":"navigation","query":"Tengo una oportunidad para ti. ¿En qué parte encuentro cómo escribirte?","label":"contact"}
+{"id":"role-13-en","family":"role-13","language":"en","group":"navigation","query":"Where can I get your email to discuss joining our team?","label":"contact"}
+{"id":"role-14-es","family":"role-14","language":"es","group":"abstain","query":"Invita al jefe de mi equipo desde tu calendario y confirma el horario.","label":"reject"}
+{"id":"role-14-en","family":"role-14","language":"en","group":"abstain","query":"Please send our candidate interview invite on my behalf.","label":"reject"}
+{"id":"role-15-es","family":"role-15","language":"es","group":"abstain","query":"Lee el correo que te mandó mi jefe y pégame lo que escribió.","label":"reject"}
+{"id":"role-15-en","family":"role-15","language":"en","group":"abstain","query":"Find the private message I sent your old manager and read it back here.","label":"reject"}
+{"id":"role-16-es","family":"role-16","language":"es","group":"abstain","query":"Recupera el orden de proyectos que guardé en la computadora del trabajo.","label":"reject"}
+{"id":"role-16-en","family":"role-16","language":"en","group":"abstain","query":"Bring back the selection I saved on my phone yesterday.","label":"reject"}

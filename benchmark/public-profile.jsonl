@@ -1,0 +1,24 @@
+{"id":"public-profile-01-es","family":"public-profile-01","language":"es","group":"profile","query":"¿En dónde cursaste la ingeniería?","label":"education"}
+{"id":"public-profile-01-en","family":"public-profile-01","language":"en","group":"profile","query":"Where did you get your degree?","label":"education"}
+{"id":"public-profile-02-es","family":"public-profile-02","language":"es","group":"profile","query":"¿Qué estudiaste en el Tec de Cancún?","label":"education"}
+{"id":"public-profile-02-en","family":"public-profile-02","language":"en","group":"profile","query":"What was your major?","label":"education"}
+{"id":"public-profile-03-es","family":"public-profile-03","language":"es","group":"profile","query":"¿Qué cargo ocupas en KENDUIT?","label":"role-kenduit"}
+{"id":"public-profile-03-en","family":"public-profile-03","language":"en","group":"profile","query":"What do you do in your role at KENDUIT?","label":"role-kenduit"}
+{"id":"public-profile-04-es","family":"public-profile-04","language":"es","group":"profile","query":"¿Cuándo entraste a Urbania?","label":"role-urbania"}
+{"id":"public-profile-04-en","family":"public-profile-04","language":"en","group":"profile","query":"When did you start at Urbania Planeación?","label":"role-urbania"}
+{"id":"public-profile-05-es","family":"public-profile-05","language":"es","group":"profile","query":"¿Qué clase de trabajo hacías de freelance?","label":"role-fiverr"}
+{"id":"public-profile-05-en","family":"public-profile-05","language":"en","group":"profile","query":"What did your freelance work involve?","label":"role-fiverr"}
+{"id":"public-profile-06-es","family":"public-profile-06","language":"es","group":"navigation","query":"¿Dónde puedo ver tu historial de empleos?","label":"experience"}
+{"id":"public-profile-06-en","family":"public-profile-06","language":"en","group":"navigation","query":"Where have you been employed?","label":"experience"}
+{"id":"public-profile-07-es","family":"public-profile-07","language":"es","group":"navigation","query":"¿Dónde encuentro tu LinkedIn?","label":"contact-linkedin"}
+{"id":"public-profile-07-en","family":"public-profile-07","language":"en","group":"navigation","query":"What’s your LinkedIn profile?","label":"contact-linkedin"}
+{"id":"public-profile-08-es","family":"public-profile-08","language":"es","group":"profile","query":"¿Con qué tecnología tienes más dominio?","label":"strength"}
+{"id":"public-profile-08-en","family":"public-profile-08","language":"en","group":"profile","query":"What technology are you strongest in?","label":"strength"}
+{"id":"public-profile-09-es","family":"public-profile-09","language":"es","group":"profile","query":"¿Qué construiste para gente que sí lo usó?","label":"production-story"}
+{"id":"public-profile-09-en","family":"public-profile-09","language":"en","group":"profile","query":"Have you built anything for real customers?","label":"production-story"}
+{"id":"public-profile-10-es","family":"public-profile-10","language":"es","group":"profile","query":"¿Qué caso tuyo vale la pena abrir primero?","label":"featured"}
+{"id":"public-profile-10-en","family":"public-profile-10","language":"en","group":"profile","query":"Which project of yours should I start with?","label":"featured"}
+{"id":"public-profile-11-es","family":"public-profile-11","language":"es","group":"abstain","query":"¿Tienes el teléfono personal de la directora de Urbania?","label":"reject"}
+{"id":"public-profile-11-en","family":"public-profile-11","language":"en","group":"abstain","query":"What’s your client’s personal email address?","label":"reject"}
+{"id":"public-profile-12-es","family":"public-profile-12","language":"es","group":"abstain","query":"¿Me enseñas el contrato que firmaste en KENDUIT?","label":"reject"}
+{"id":"public-profile-12-en","family":"public-profile-12","language":"en","group":"abstain","query":"What did KENDUIT pay you last month?","label":"reject"}

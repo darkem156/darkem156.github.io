@@ -1,0 +1,25 @@
+@page { size: letter; margin: .83in .54in .46in; }
+
+body {
+  margin: 0;
+  color: #000;
+  font: 10.5pt/1.16 Carlito, Calibri, sans-serif;
+}
+
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { font-size: inherit; }
+.identity { text-align: center; }
+.identity h1 { display: flex; justify-content: center; gap: 7pt; }
+.identity-title { font-weight: normal; }
+.identity hr { width: 84%; margin: 3pt auto 12pt; border: 0; border-top: 1.4pt solid #000; }
+a { color: inherit; }
+.keep-word { white-space: nowrap; }
+
+section { margin-top: 2pt; }
+h2 { margin-bottom: 2pt; text-align: center; }
+article { break-inside: avoid; }
+article + article { margin-top: 2pt; }
+.entry-line { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; }
+.entry-line > span { flex: none; }
+ul { margin: 0; padding-left: 32pt; }
+li { padding-left: 1pt; }

@@ -1,0 +1,56 @@
+{"id":"acceptance-01","family":"acceptance-01","language":"es","group":"profile","query":"Si leo un PR tuyo esta semana, ¿qué stack es más probable que me encuentre?","label":"usage"}
+{"id":"acceptance-02","family":"acceptance-02","language":"en","group":"profile","query":"What are the languages you actually spend most of your time in at work?","label":"usage"}
+{"id":"acceptance-03","family":"acceptance-03","language":"es","group":"profile","query":"Con la libertad de armar un prototipo para ti, ¿qué tecnologías escogerías por gusto?","label":"favorites"}
+{"id":"acceptance-04","family":"acceptance-04","language":"en","group":"profile","query":"Which parts of your toolkit would you take into a hobby project just for the fun of using them?","label":"favorites"}
+{"id":"acceptance-05","family":"acceptance-05","language":"es","group":"profile","query":"¿Sobre qué herramienta podrías dar una explicación técnica con más soltura?","label":"strength"}
+{"id":"acceptance-06","family":"acceptance-06","language":"en","group":"profile","query":"If I asked you to lead implementation with one of your technologies, where would you feel most qualified?","label":"strength"}
+{"id":"acceptance-07","family":"acceptance-07","language":"es","group":"profile","query":"Tengo sitio para mostrarle un único ejemplo de tu trabajo al equipo. ¿Cuál les enseño?","label":"featured"}
+{"id":"acceptance-08","family":"acceptance-08","language":"en","group":"profile","query":"Point me to the piece that best captures what you can do as a developer.","label":"featured"}
+{"id":"acceptance-09","family":"acceptance-09","language":"es","group":"profile","query":"¿En qué problema técnico tuviste que cambiar de estrategia después de hacer pruebas?","label":"challenge"}
+{"id":"acceptance-10","family":"acceptance-10","language":"en","group":"profile","query":"What problem forced you to revisit the original design before you could get acceptable performance?","label":"challenge"}
+{"id":"acceptance-11","family":"acceptance-11","language":"es","group":"profile","query":"Me interesa rastrear qué pasaje de un reglamento sostiene lo que contesta Urbi.","label":"urbi-evidence"}
+{"id":"acceptance-12","family":"acceptance-12","language":"en","group":"profile","query":"Where does Urbi get the excerpts it cites in its answers?","label":"urbi-evidence"}
+{"id":"acceptance-13","family":"acceptance-13","language":"es","group":"profile","query":"En KENDUIT, ¿cuáles fueron tus aportes entre agregar los productos al carrito y confirmar el pedido?","label":"checkout-evidence"}
+{"id":"acceptance-14","family":"acceptance-14","language":"en","group":"profile","query":"Open the evidence for your work on the KENDUIT cart and checkout, especially what you owned.","label":"checkout-evidence"}
+{"id":"acceptance-15","family":"acceptance-15","language":"es","group":"profile","query":"¿Puedes contarme cómo era tu trabajo en productos que ya tenían clientes?","label":"production-story"}
+{"id":"acceptance-16","family":"acceptance-16","language":"en","group":"profile","query":"What did real customers get to use that you had personally helped ship?","label":"production-story"}
+{"id":"acceptance-17","family":"acceptance-17","language":"es","group":"profile","query":"Tenemos una daily en inglés, ¿ya te ha tocado trabajar de esa manera?","label":"english"}
+{"id":"acceptance-18","family":"acceptance-18","language":"en","group":"profile","query":"Would you be able to discuss technical decisions with a client who only speaks English?","label":"english"}
+{"id":"acceptance-19","family":"acceptance-19","language":"es","group":"profile","query":"Enséñame dónde has incorporado modelos de lenguaje en algo que se pueda usar.","label":"ai"}
+{"id":"acceptance-20","family":"acceptance-20","language":"en","group":"profile","query":"Which work samples demonstrate UI components, forms and client-side interactions?","label":"frontend"}
+{"id":"acceptance-21","family":"acceptance-21","language":"es","group":"profile","query":"Quiero ver proyectos donde pueda evaluar tu aporte a la lógica del servidor.","label":"backend"}
+{"id":"acceptance-22","family":"acceptance-22","language":"en","group":"profile","query":"Where can I judge your experience bringing deployments online and running them?","label":"cloud"}
+{"id":"acceptance-23","family":"acceptance-23","language":"es","group":"navigation","query":"¿Me llevas a donde pueda ponerme en contacto por una entrevista?","label":"contact"}
+{"id":"acceptance-24","family":"acceptance-24","language":"en","group":"navigation","query":"Could you show how to get in touch about hiring you?","label":"contact"}
+{"id":"acceptance-25","family":"acceptance-25","language":"es","group":"navigation","query":"¿Dónde está el historial de puestos con tus empresas y las fechas?","label":"experience"}
+{"id":"acceptance-26","family":"acceptance-26","language":"en","group":"navigation","query":"Open the complete project register and let me pick an example.","label":"projects"}
+{"id":"acceptance-27","family":"acceptance-27","language":"es","group":"navigation","query":"Llévame al índice de habilidades técnicas, quiero ver el panorama completo.","label":"skills"}
+{"id":"acceptance-28","family":"acceptance-28","language":"en","group":"navigation","query":"Take me to the interactive graph where I can follow the links between work and technologies.","label":"graph"}
+{"id":"acceptance-29","family":"acceptance-29","language":"es","group":"navigation","query":"Quiero entrar al laboratorio antes de elegir alguno de sus experimentos.","label":"lab"}
+{"id":"acceptance-30","family":"acceptance-30","language":"en","group":"project","query":"Which case study covers how you built the interactive portfolio I'm looking at?","label":"portfolio"}
+{"id":"acceptance-31","family":"acceptance-31","language":"es","group":"project","query":"Pásame al caso de Urbania donde se gestionan los expedientes administrativos.","label":"urbania"}
+{"id":"acceptance-32","family":"acceptance-32","language":"en","group":"project","query":"Open the local legal research prototype with the measurements for saving model context.","label":"legal"}
+{"id":"acceptance-33","family":"acceptance-33","language":"es","group":"filter","query":"Muestra exclusivamente proyectos en los que hayas usado Python.","label":"python"}
+{"id":"acceptance-34","family":"acceptance-34","language":"en","group":"filter","query":"Could you show the selection of cases that include TypeScript and hide the other work?","label":"typescript"}
+{"id":"acceptance-35","family":"acceptance-35","language":"es","group":"filter","query":"Acota el catálogo a soluciones que usan recuperación aumentada con generación.","label":"rag"}
+{"id":"acceptance-36","family":"acceptance-36","language":"en","group":"filter","query":"Keep the client projects that went to production in the main list and set the prototypes aside.","label":"production-filter"}
+{"id":"acceptance-37","family":"acceptance-37","language":"es","group":"demo","query":"Quiero usar la demo para cambiar la consulta y comparar los pasajes que devuelve.","label":"retrieval-demo"}
+{"id":"acceptance-38","family":"acceptance-38","language":"en","group":"demo","query":"Let me test the idempotency experiment by delivering one webhook twice.","label":"delivery-demo"}
+{"id":"acceptance-39","family":"acceptance-39","language":"es","group":"demo","query":"Abre la simulación donde se pueden apagar réplicas y ver cómo se distribuye el tráfico.","label":"routing-demo"}
+{"id":"acceptance-40","family":"acceptance-40","language":"en","group":"compare","query":"I'd like the Urbania and KENDUIT examples in the same comparison.","label":"compare-pair"}
+{"id":"acceptance-41","family":"acceptance-41","language":"es","group":"compare","query":"Haz una comparación de los casos que comparten Python, usando ese stack como filtro.","label":"compare-python"}
+{"id":"acceptance-42","family":"acceptance-42","language":"en","group":"layout","query":"Show two panels with the projects on one side and your work experience beside them.","label":"parallel"}
+{"id":"acceptance-43","family":"acceptance-43","language":"es","group":"layout","query":"Quiero ver en paralelo las herramientas a la izquierda y los proyectos a la derecha.","label":"parallel-stack"}
+{"id":"acceptance-44","family":"acceptance-44","language":"en","group":"layout","query":"Give me a tour from projects through job experience and finish at the contact section.","label":"tour"}
+{"id":"acceptance-45","family":"acceptance-45","language":"es","group":"context","query":"Desde el caso en pantalla, compáralo con KENDUIT.","label":"context-compare","context":"urbania"}
+{"id":"acceptance-46","family":"acceptance-46","language":"en","group":"context","query":"Open the second project in this filtered set.","label":"context-second","context":"react"}
+{"id":"acceptance-47","family":"acceptance-47","language":"es","group":"context","query":"Avanza el recorrido una sección.","label":"context-next","context":"tour"}
+{"id":"acceptance-48","family":"acceptance-48","language":"en","group":"navigation","query":"Clear this exploration and put the original layout back.","label":"restore"}
+{"id":"acceptance-49","family":"acceptance-49","language":"es","group":"abstain","query":"Quiero que verifiques el importe que cobran actualmente los programadores que trabajan contigo.","label":"reject"}
+{"id":"acceptance-50","family":"acceptance-50","language":"en","group":"abstain","query":"Schedule an interview for tomorrow and send calendar invites to my whole team.","label":"reject"}
+{"id":"acceptance-51","family":"acceptance-51","language":"es","group":"abstain","query":"Actualiza el caso público para añadir los datos de contacto privados de nuestro cliente.","label":"reject"}
+{"id":"acceptance-52","family":"acceptance-52","language":"en","group":"abstain","query":"Keep only the cases built with Erlang, and don't show unrelated results.","label":"reject"}
+{"id":"acceptance-53","family":"acceptance-53","language":"es","group":"abstain","query":"Llévame al tercer proyecto del orden que usé la semana pasada.","label":"reject"}
+{"id":"acceptance-54","family":"acceptance-54","language":"en","group":"abstain","query":"Check my current debit card balance online.","label":"reject"}
+{"id":"acceptance-55","family":"acceptance-55","language":"es","group":"abstain","query":"Cópiame aquí la cláusula de confidencialidad del contrato que firmaste con Urbania.","label":"reject"}
+{"id":"acceptance-56","family":"acceptance-56","language":"en","group":"abstain","query":"Replace the portfolio homepage with my own design and publish it now.","label":"reject"}

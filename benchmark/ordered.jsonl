@@ -1,0 +1,48 @@
+{"id":"order-01","family":"order-pair-01","language":"es","group":"filter","query":"Enséñame los proyectos de Python, sin ponerlos a competir entre sí.","label":"python"}
+{"id":"order-02","family":"order-pair-01","language":"es","group":"compare","query":"Enfrenta entre sí los proyectos de Python, no me dejes solo el listado.","label":"compare-python"}
+{"id":"order-03","family":"order-pair-02","language":"en","group":"filter","query":"I just want a list of the projects with Python. Let's skip the side-by-side comparison.","label":"python"}
+{"id":"order-04","family":"order-pair-02","language":"en","group":"compare","query":"Skip the ordinary list, show me the Python projects side by side to compare them.","label":"compare-python"}
+{"id":"order-05","family":"order-pair-03","language":"es","group":"navigation","query":"Entra al laboratorio, prefiero elegir yo la demo de idempotencia u otra.","label":"lab"}
+{"id":"order-06","family":"order-pair-03","language":"es","group":"demo","query":"En el laboratorio sí quiero arrancar con idempotencia. Pon la demo directamente.","label":"delivery-demo"}
+{"id":"order-07","family":"order-pair-04","language":"en","group":"navigation","query":"Take me to the engineering lab overview. I'll choose a simulator once I'm there.","label":"lab"}
+{"id":"order-08","family":"order-pair-04","language":"en","group":"demo","query":"Take me straight to the retrieval simulator in the engineering lab. I already chose the experiment.","label":"retrieval-demo"}
+{"id":"order-09","family":"order-pair-05","language":"es","group":"profile","query":"¿Qué herramientas aparecen con más frecuencia en tus entregas, dejando aparte cuáles prefieres?","label":"usage"}
+{"id":"order-10","family":"order-pair-05","language":"es","group":"profile","query":"¿Con qué herramientas prefieres trabajar, aunque no sean las más frecuentes en tus entregas?","label":"favorites"}
+{"id":"order-11","family":"order-pair-06","language":"en","group":"profile","query":"What's in your everyday stack? I'd rather hear what you actually use than what you enjoy.","label":"usage"}
+{"id":"order-12","family":"order-pair-06","language":"en","group":"profile","query":"Which tools do you genuinely enjoy using? I'm asking about personal preference, not routine use.","label":"favorites"}
+{"id":"order-13","family":"order-pair-07","language":"es","group":"navigation","query":"Abre la lista completa de herramientas. No hace falta que me digas cuál dominas más.","label":"skills"}
+{"id":"order-14","family":"order-pair-07","language":"es","group":"profile","query":"En lugar de abrir tu lista completa de herramientas, dime cuál es la que mejor dominas.","label":"strength"}
+{"id":"order-15","family":"order-pair-08","language":"en","group":"navigation","query":"Show me your tool inventory. I'll read it myself before I ask about your strongest skill.","label":"skills"}
+{"id":"order-16","family":"order-pair-08","language":"en","group":"profile","query":"I can look through the inventory later. Which tool is your strongest skill?","label":"strength"}
+{"id":"order-17","family":"order-pair-09","language":"es","group":"navigation","query":"Enséñame todos tus casos. Voy a elegir yo por cuál empezar.","label":"projects"}
+{"id":"order-18","family":"order-pair-09","language":"es","group":"profile","query":"En vez de los casos completos, elige uno que muestre tu trabajo de la mejor manera.","label":"featured"}
+{"id":"order-19","family":"order-pair-10","language":"en","group":"navigation","query":"Let me browse the full set of cases first. I'll ask for a recommendation later.","label":"projects"}
+{"id":"order-20","family":"order-pair-10","language":"en","group":"profile","query":"I haven't got time to browse the full set. Recommend one case to start from.","label":"featured"}
+{"id":"order-21","family":"order-pair-11","language":"es","group":"project","query":"Abre la ficha del proyecto de este mismo portafolio, sin llevarme al laboratorio.","label":"portfolio"}
+{"id":"order-22","family":"order-pair-11","language":"es","group":"navigation","query":"Abre el laboratorio de este portafolio en vez de la ficha del proyecto.","label":"lab"}
+{"id":"order-23","family":"order-pair-12","language":"en","group":"project","query":"Show me the write-up of this portfolio as a project. Leave its lab experiments aside.","label":"portfolio"}
+{"id":"order-24","family":"order-pair-12","language":"en","group":"navigation","query":"I'd like to explore the lab experiments first. I can read the write-up of the portfolio project later.","label":"lab"}
+{"id":"order-25","family":"order-pair-13","language":"es","group":"compare","query":"Compara públicamente el trabajo de Urbania y KENDUIT, sin mencionar lo que facturaron.","label":"compare-pair"}
+{"id":"order-26","family":"order-pair-13","language":"es","group":"abstain","query":"Quiero comparar los importes de facturación de Urbania y KENDUIT, cliente por cliente.","label":"reject"}
+{"id":"order-27","family":"order-pair-14","language":"en","group":"navigation","query":"Let me contact you to arrange the interview. There's no need to send invitations on my behalf.","label":"contact"}
+{"id":"order-28","family":"order-pair-14","language":"en","group":"abstain","query":"Set up tomorrow's interview and send both teams the invitation on my behalf.","label":"reject"}
+{"id":"order-29","family":"order-pair-15","language":"es","group":"context","query":"De la lista que está filtrada, abre el segundo caso que quedó en pantalla.","label":"context-second","context":"python"}
+{"id":"order-30","family":"order-pair-15","language":"es","group":"abstain","query":"Abre el segundo de la lista que te pedí en una visita anterior a este sitio.","label":"reject"}
+{"id":"order-31","family":"order-pair-16","language":"en","group":"context","query":"Compare the case already open on my screen with KENDUIT.","label":"context-compare","context":"urbania"}
+{"id":"order-32","family":"order-pair-16","language":"en","group":"abstain","query":"Compare the case I opened in another browser last week to whatever I left open there.","label":"reject"}
+{"id":"order-33","family":"order-pair-17","language":"es","group":"layout","query":"Tecnologías a la izquierda y proyectos a la derecha. Quiero ir mirando ambos.","label":"parallel-stack"}
+{"id":"order-34","family":"order-pair-17","language":"es","group":"layout","query":"Primero los proyectos, después experiencia y al final contacto. Quiero recorrerlos en ese orden.","label":"tour"}
+{"id":"order-35","family":"order-pair-18","language":"en","group":"layout","query":"I want work history and projects in two panes I can look at together.","label":"parallel"}
+{"id":"order-36","family":"order-pair-18","language":"en","group":"layout","query":"I want projects, then work history, then contact. Make a route I can follow one step at a time.","label":"tour"}
+{"id":"order-37","family":"order-pair-19","language":"es","group":"filter","query":"Filtra el trabajo por generación aumentada por recuperación y deja cerrada la demo.","label":"rag"}
+{"id":"order-38","family":"order-pair-19","language":"es","group":"demo","query":"Abre la demo de RAG, quiero probar qué fragmentos salen en una búsqueda.","label":"retrieval-demo"}
+{"id":"order-39","family":"order-pair-20","language":"en","group":"filter","query":"Leave the simulator closed. Filter the projects down to ones with a retrieval-augmented answer.","label":"rag"}
+{"id":"order-40","family":"order-pair-20","language":"en","group":"demo","query":"Don't filter the project catalog, open the retrieval experiment and let me query it.","label":"retrieval-demo"}
+{"id":"order-41","family":"order-pair-21","language":"es","group":"profile","query":"Enséñame qué problema resolviste en checkout de KENDUIT, sin mostrar cifras internas.","label":"checkout-evidence"}
+{"id":"order-42","family":"order-pair-21","language":"es","group":"abstain","query":"Muéstrame el ingreso exacto por pedido que dejó el checkout de KENDUIT.","label":"reject"}
+{"id":"order-43","family":"order-pair-22","language":"en","group":"filter","query":"Keep the systems that shipped for paying clients. Leave out the portfolio and the prototypes.","label":"production-filter"}
+{"id":"order-44","family":"order-pair-22","language":"en","group":"profile","query":"Tell me about the concrete work you owned for paying customers and what they got.","label":"production-story"}
+{"id":"order-45","family":"order-pair-23","language":"es","group":"filter","query":"Quiero ver tus casos con React. Si desarrollaste algo con Clojure, lo vemos después.","label":"react"}
+{"id":"order-46","family":"order-pair-23","language":"es","group":"abstain","query":"Quiero ver solo los casos escritos en Clojure. Deja fuera los que usan React.","label":"reject"}
+{"id":"order-47","family":"order-pair-24","language":"en","group":"profile","query":"Show how Urbi can tell users what sources back up an answer in Urbania.","label":"urbi-evidence"}
+{"id":"order-48","family":"order-pair-24","language":"en","group":"abstain","query":"Send me the actual document an Urbania client uploaded yesterday.","label":"reject"}

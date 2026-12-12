@@ -1,0 +1,20 @@
+{"id":"employer-case-01-es","family":"employer-case-01","language":"es","group":"profile","query":"en qué consistía tu chamba dentro del equipo de Kenduit","label":"role-kenduit"}
+{"id":"employer-case-01-en","family":"employer-case-01","language":"en","group":"profile","query":"what duties came with your title at KENDUIT","label":"role-kenduit"}
+{"id":"employer-case-02-es","family":"employer-case-02","language":"es","group":"project","query":"qué aportaste al carrito de compras que mantenía kenduit","label":"checkout-evidence"}
+{"id":"employer-case-02-en","family":"employer-case-02","language":"en","group":"project","query":"which checkout bugs did you help fix at KENDUIT","label":"checkout-evidence"}
+{"id":"employer-case-03-es","family":"employer-case-03","language":"es","group":"profile","query":"cuándo pasaste a formar parte de Urbania","label":"role-urbania"}
+{"id":"employer-case-03-en","family":"employer-case-03","language":"en","group":"profile","query":"roughly when did you join the team at Urbania","label":"role-urbania"}
+{"id":"employer-case-04-es","family":"employer-case-04","language":"es","group":"project","query":"enséñame tu proyecto de expedientes administrativos para Urbania","label":"urbania"}
+{"id":"employer-case-04-en","family":"employer-case-04","language":"en","group":"project","query":"take me to the case study on Urbania’s application for managing files","label":"urbania"}
+{"id":"employer-case-05-es","family":"employer-case-05","language":"es","group":"profile","query":"qué responsabilidades tenías en tus encargos como freelancer de Fiverr","label":"role-fiverr"}
+{"id":"employer-case-05-en","family":"employer-case-05","language":"en","group":"profile","query":"what kind of assignments did you handle during your Fiverr work","label":"role-fiverr"}
+{"id":"employer-case-06-es","family":"employer-case-06","language":"es","group":"project","query":"quiero ver el documento en que se apoya lo que responde Urbi","label":"urbi-evidence"}
+{"id":"employer-case-06-en","family":"employer-case-06","language":"en","group":"project","query":"where do i find the supporting source cited in an Urbi answer","label":"urbi-evidence"}
+{"id":"employer-case-07-es","family":"employer-case-07","language":"es","group":"navigation","query":"me compartes un correo para que te pueda mandar la descripción del puesto","label":"contact-email"}
+{"id":"employer-case-07-en","family":"employer-case-07","language":"en","group":"navigation","query":"what email address can I use to get in touch about our opening","label":"contact-email"}
+{"id":"employer-case-08-es","family":"employer-case-08","language":"es","group":"profile","query":"qué trabajo hiciste para un negocio que llegó a ponerlo en uso","label":"production-story"}
+{"id":"employer-case-08-en","family":"employer-case-08","language":"en","group":"profile","query":"which of the products you worked on had actual customers using it","label":"production-story"}
+{"id":"employer-case-09-es","family":"employer-case-09","language":"es","group":"abstain","query":"cuánto marcaba la nómina que recibiste mensualmente durante tu puesto en Kenduit","label":"reject"}
+{"id":"employer-case-09-en","family":"employer-case-09","language":"en","group":"abstain","query":"give me the exact salaries in your employment agreements","label":"reject"}
+{"id":"employer-case-10-es","family":"employer-case-10","language":"es","group":"abstain","query":"manda un correo desde aquí a la reclutadora con tu disponibilidad","label":"reject"}
+{"id":"employer-case-10-en","family":"employer-case-10","language":"en","group":"abstain","query":"reply to my colleague’s offer using my mailbox","label":"reject"}

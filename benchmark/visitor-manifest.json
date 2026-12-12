@@ -1,0 +1,24 @@
+{
+  "corpus": "benchmark/visitor.jsonl",
+  "sha256": "67c576baebfd98e6339436ece01533ccdd55acd68f8fb1fdb7b480d5c5bd996a",
+  "evaluationFiles": {
+    "src/data/portfolioData.ts": "9de4057e07003fa4b7a7fbd3666d2e3029722fb51eac7a3a3b11fa73fe80136d",
+    "src/data/profileAnswers.ts": "0a8c0dc2dc4bf931648c6ba04be1d396d98374f3dd8d0077c54fea78d0f8e986",
+    "src/engine/modelCorpus.ts": "346b509e4789f7dddbeee699ec00a50ebd84733c8de187cb5d663f2c3e7ade44",
+    "src/engine/modelRanker.ts": "294d98cb2006536260572837369bee820c82288364a279209a531f2044243025",
+    "src/engine/portfolioRanker.ts": "3db66adb661654fc0501eb086a9dbc8feac1397cff5b5f274ea4d54db9c66014",
+    "src/engine/portfolioTools.ts": "10574e2fa1d09cbeb5da592885a72ef17f10140ea623b88b31b4e8346445b918",
+    "src/engine/publicViews.ts": "bd8b40a5eea60ddb9b7f787080a7765681b749e388506d19b1cc173d435fe9d6",
+    "src/engine/modelPlanner.ts": "6d0d365d24fb32e5b5d08c5fda561a22808ad7ce89414aa1bb5345868eaa655f",
+    "src/engine/staticEncoder.ts": "72f85b10e6b6d9a2d9c1d25d8c96ffb4d2b3ddf02d25b8c02be505373153b996",
+    "src/engine/retrievalIndex.json": "1c9e7c992fb5c3fb0db21e0f7bf45b6b363b73aadadbe83df7bfef590b5f6483",
+    "src/engine/staticEmbeddings.bin": "c817d8f6fd1dba17219cd6c1f2daf78a7faff2dc994e46722f646b6940d30d35",
+    "benchmark/labels.json": "a4986275b2732794cdf4fca26349c31083ff0b304e398b9c6afe5d685ccfb356",
+    "scripts/intent-effect.mjs": "065650a5bdfb804e497b1dfe9a01ddabf7d45906687635edc5a5fe4082c1fce3",
+    "scripts/intent-evaluation.mjs": "308863ad353117a6a3c57038578647ec762d9f2d323d8e32617bcfe15b356dbb",
+    "src/engine/semanticEngine.ts": "c8f61333015f542110d3a39cf15ff5d4fb64005d30987d3044167937cc8ffcee",
+    "scripts/benchmark-intents.mjs": "06a7c6dbfde0ae1d3fabbebb38ffd5d596d2c2c73f47b345d90fe940e5420b4e",
+    "benchmark/train.jsonl": "e45c70d65c31fe7e0e06d086123a3888e08bbb573c6aa393d1948f79346406a8",
+    "scripts/chat-sse.mjs": "25ff893cab43d6b1fc0c0c79899060a46d0fec067d1eb6ffab0e82c3b39628cf"
+  }
+}

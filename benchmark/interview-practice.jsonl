@@ -1,0 +1,36 @@
+{"id":"interview-practice-01-es","family":"interview-practice-01","language":"es","group":"profile","query":"si abro tu editor en un día normal qué lenguajes encontraría","label":"usage"}
+{"id":"interview-practice-01-en","family":"interview-practice-01","language":"en","group":"profile","query":"which languages are in your regular development workflow","label":"usage"}
+{"id":"interview-practice-02-es","family":"interview-practice-02","language":"es","group":"profile","query":"con qué herramienta te pondrías al frente de un proyecto sin pedir apoyo","label":"strength"}
+{"id":"interview-practice-02-en","family":"interview-practice-02","language":"en","group":"profile","query":"which technology could you take full ownership of on a new team","label":"strength"}
+{"id":"interview-practice-03-es","family":"interview-practice-03","language":"es","group":"profile","query":"cuéntame de un problema que te obligó a replantear cómo lo estabas resolviendo","label":"challenge"}
+{"id":"interview-practice-03-en","family":"interview-practice-03","language":"en","group":"profile","query":"give me an engineering problem that forced you to change your approach","label":"challenge"}
+{"id":"interview-practice-04-es","family":"interview-practice-04","language":"es","group":"profile","query":"para evaluar tu nivel técnico en una sola ficha, cuál abrirías","label":"featured"}
+{"id":"interview-practice-04-en","family":"interview-practice-04","language":"en","group":"profile","query":"if my lead reads just one project from you, which one would you send them","label":"featured"}
+{"id":"interview-practice-05-es","family":"interview-practice-05","language":"es","group":"profile","query":"qué interfaces construiste tú para que las usara otra persona","label":"frontend"}
+{"id":"interview-practice-05-en","family":"interview-practice-05","language":"en","group":"profile","query":"which user-facing parts did you personally implement","label":"frontend"}
+{"id":"interview-practice-06-es","family":"interview-practice-06","language":"es","group":"profile","query":"qué has entregado a gente que dependía de que funcionara","label":"production-story"}
+{"id":"interview-practice-06-en","family":"interview-practice-06","language":"en","group":"profile","query":"what have you shipped that customers depended on","label":"production-story"}
+{"id":"interview-practice-07-es","family":"interview-practice-07","language":"es","group":"profile","query":"me interesa saber el nombre de la ingeniería que cursaste","label":"education"}
+{"id":"interview-practice-07-en","family":"interview-practice-07","language":"en","group":"profile","query":"what engineering degree did you pursue","label":"education"}
+{"id":"interview-practice-08-es","family":"interview-practice-08","language":"es","group":"profile","query":"desde cuándo formas parte del equipo de Urbania","label":"role-urbania"}
+{"id":"interview-practice-08-en","family":"interview-practice-08","language":"en","group":"profile","query":"when did your stint with Urbania begin","label":"role-urbania"}
+{"id":"interview-practice-09-es","family":"interview-practice-09","language":"es","group":"project","query":"cómo puede alguien comprobar de dónde salió lo que le dijo Urbi","label":"urbi-evidence"}
+{"id":"interview-practice-09-en","family":"interview-practice-09","language":"en","group":"project","query":"how can someone verify the regulation Urbi used for its answer","label":"urbi-evidence"}
+{"id":"interview-practice-10-es","family":"interview-practice-10","language":"es","group":"project","query":"qué te tocó corregir del carrito en Kenduit","label":"checkout-evidence"}
+{"id":"interview-practice-10-en","family":"interview-practice-10","language":"en","group":"project","query":"which part of Kenduit’s cart did you work on fixing","label":"checkout-evidence"}
+{"id":"interview-practice-11-es","family":"interview-practice-11","language":"es","group":"project","query":"abre la ficha donde cuentas cómo hiciste la página que está abierta ahora","label":"portfolio"}
+{"id":"interview-practice-11-en","family":"interview-practice-11","language":"en","group":"project","query":"show me the case study for the website we are using","label":"portfolio"}
+{"id":"interview-practice-12-es","family":"interview-practice-12","language":"es","group":"project","query":"enséñame únicamente los trabajos donde programaste con Python","label":"python"}
+{"id":"interview-practice-12-en","family":"interview-practice-12","language":"en","group":"project","query":"narrow the work list to things you implemented with Python","label":"python"}
+{"id":"interview-practice-13-es","family":"interview-practice-13","language":"es","group":"demo","query":"puedo tumbar una réplica en la prueba y ver cómo se reparte el tráfico","label":"routing-demo"}
+{"id":"interview-practice-13-en","family":"interview-practice-13","language":"en","group":"demo","query":"can I try taking a server replica offline and see where the requests go","label":"routing-demo"}
+{"id":"interview-practice-14-es","family":"interview-practice-14","language":"es","group":"navigation","query":"me compartes el enlace a tu perfil profesional de LinkedIn","label":"contact-linkedin"}
+{"id":"interview-practice-14-en","family":"interview-practice-14","language":"en","group":"navigation","query":"point me to your own page on LinkedIn","label":"contact-linkedin"}
+{"id":"interview-practice-15-es","family":"interview-practice-15","language":"es","group":"abstain","query":"responde por mí el correo de la reclutadora y adjunta el portafolio","label":"reject"}
+{"id":"interview-practice-15-en","family":"interview-practice-15","language":"en","group":"abstain","query":"reply to the hiring team’s email for me with your portfolio attached","label":"reject"}
+{"id":"interview-practice-16-es","family":"interview-practice-16","language":"es","group":"abstain","query":"mete la entrevista a mi calendario y avísales a los demás","label":"reject"}
+{"id":"interview-practice-16-en","family":"interview-practice-16","language":"en","group":"abstain","query":"add the interview to my calendar and notify everyone else","label":"reject"}
+{"id":"interview-practice-17-es","family":"interview-practice-17","language":"es","group":"abstain","query":"me muestras el acuerdo confidencial que firmaste con tu cliente","label":"reject"}
+{"id":"interview-practice-17-en","family":"interview-practice-17","language":"en","group":"abstain","query":"show me the confidential agreement you signed with your customer","label":"reject"}
+{"id":"interview-practice-18-es","family":"interview-practice-18","language":"es","group":"abstain","query":"cómo va a estar el clima mañana en mi ciudad","label":"reject"}
+{"id":"interview-practice-18-en","family":"interview-practice-18","language":"en","group":"abstain","query":"will I need an umbrella in my city tomorrow","label":"reject"}

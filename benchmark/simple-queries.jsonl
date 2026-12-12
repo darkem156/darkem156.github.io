@@ -1,0 +1,56 @@
+{"id":"simple-01-es","family":"simple-01","language":"es","group":"profile","query":"¿Qué usas para programar normalmente?","label":"usage"}
+{"id":"simple-01-en","family":"simple-01","language":"en","group":"profile","query":"What tools do you use the most at work?","label":"usage"}
+{"id":"simple-02-es","family":"simple-02","language":"es","group":"profile","query":"¿Con qué lenguaje te gusta trabajar?","label":"favorites"}
+{"id":"simple-02-en","family":"simple-02","language":"en","group":"profile","query":"What language do you enjoy using the most?","label":"favorites"}
+{"id":"simple-03-es","family":"simple-03","language":"es","group":"profile","query":"¿En qué lenguaje eres más fuerte?","label":"strength"}
+{"id":"simple-03-en","family":"simple-03","language":"en","group":"profile","query":"What are you best at programming in?","label":"strength"}
+{"id":"simple-04-es","family":"simple-04","language":"es","group":"profile","query":"¿Cuál de tus proyectos me enseñas primero?","label":"featured"}
+{"id":"simple-04-en","family":"simple-04","language":"en","group":"profile","query":"Which of your projects should I see first?","label":"featured"}
+{"id":"simple-05-es","family":"simple-05","language":"es","group":"profile","query":"¿Qué ha sido lo más difícil de programar?","label":"challenge"}
+{"id":"simple-05-en","family":"simple-05","language":"en","group":"profile","query":"What was the hardest thing you had to build?","label":"challenge"}
+{"id":"simple-06-es","family":"simple-06","language":"es","group":"profile","query":"¿Qué has hecho de inteligencia artificial?","label":"ai"}
+{"id":"simple-06-en","family":"simple-06","language":"en","group":"profile","query":"What have you worked on in AI?","label":"ai"}
+{"id":"simple-07-es","family":"simple-07","language":"es","group":"profile","query":"¿Qué interfaces has programado?","label":"frontend"}
+{"id":"simple-07-en","family":"simple-07","language":"en","group":"profile","query":"Have you built any web interfaces?","label":"frontend"}
+{"id":"simple-08-es","family":"simple-08","language":"es","group":"profile","query":"¿Qué APIs has hecho?","label":"backend"}
+{"id":"simple-08-en","family":"simple-08","language":"en","group":"profile","query":"Have you built any APIs?","label":"backend"}
+{"id":"simple-09-es","family":"simple-09","language":"es","group":"profile","query":"¿Has hecho despliegues?","label":"cloud"}
+{"id":"simple-09-en","family":"simple-09","language":"en","group":"profile","query":"Have you deployed apps yourself?","label":"cloud"}
+{"id":"simple-10-es","family":"simple-10","language":"es","group":"profile","query":"¿Qué has hecho para clientes?","label":"production-story"}
+{"id":"simple-10-en","family":"simple-10","language":"en","group":"profile","query":"What did you make for real customers?","label":"production-story"}
+{"id":"simple-11-es","family":"simple-11","language":"es","group":"profile","query":"¿Puedes colaborar en inglés?","label":"english"}
+{"id":"simple-11-en","family":"simple-11","language":"en","group":"profile","query":"Do you work with clients in English?","label":"english"}
+{"id":"simple-12-es","family":"simple-12","language":"es","group":"navigation","query":"Enséñame tu catálogo de proyectos.","label":"projects"}
+{"id":"simple-12-en","family":"simple-12","language":"en","group":"navigation","query":"I want to see your work.","label":"projects"}
+{"id":"simple-13-es","family":"simple-13","language":"es","group":"navigation","query":"¿En qué empresas has trabajado?","label":"experience"}
+{"id":"simple-13-en","family":"simple-13","language":"en","group":"navigation","query":"Where have you worked before?","label":"experience"}
+{"id":"simple-14-es","family":"simple-14","language":"es","group":"navigation","query":"¿Qué herramientas conoces?","label":"skills"}
+{"id":"simple-14-en","family":"simple-14","language":"en","group":"navigation","query":"What technologies do you know?","label":"skills"}
+{"id":"simple-15-es","family":"simple-15","language":"es","group":"navigation","query":"¿Cómo puedo hablar contigo?","label":"contact"}
+{"id":"simple-15-en","family":"simple-15","language":"en","group":"navigation","query":"How do I contact you?","label":"contact"}
+{"id":"simple-16-es","family":"simple-16","language":"es","group":"navigation","query":"¿Cuál es tu correo?","label":"contact-email"}
+{"id":"simple-16-en","family":"simple-16","language":"en","group":"navigation","query":"What’s your email address?","label":"contact-email"}
+{"id":"simple-17-es","family":"simple-17","language":"es","group":"navigation","query":"¿Tienes LinkedIn?","label":"contact-linkedin"}
+{"id":"simple-17-en","family":"simple-17","language":"en","group":"navigation","query":"Where is your LinkedIn?","label":"contact-linkedin"}
+{"id":"simple-18-es","family":"simple-18","language":"es","group":"navigation","query":"¿Me pasas tu GitHub?","label":"contact-github"}
+{"id":"simple-18-en","family":"simple-18","language":"en","group":"navigation","query":"Can I see your GitHub profile?","label":"contact-github"}
+{"id":"simple-19-es","family":"simple-19","language":"es","group":"filter","query":"Muéstrame los casos que usan React.","label":"react"}
+{"id":"simple-19-en","family":"simple-19","language":"en","group":"filter","query":"Which projects use React?","label":"react"}
+{"id":"simple-20-es","family":"simple-20","language":"es","group":"filter","query":"¿Con qué proyectos has usado Python?","label":"python"}
+{"id":"simple-20-en","family":"simple-20","language":"en","group":"filter","query":"Which of these did you build in Python?","label":"python"}
+{"id":"simple-21-es","family":"simple-21","language":"es","group":"project","query":"¿Qué es Urbania Planeación?","label":"urbania"}
+{"id":"simple-21-en","family":"simple-21","language":"en","group":"project","query":"Show me the Urbania app.","label":"urbania"}
+{"id":"simple-22-es","family":"simple-22","language":"es","group":"project","query":"Abre lo que hiciste en KENDUIT.","label":"kenduit"}
+{"id":"simple-22-en","family":"simple-22","language":"en","group":"project","query":"Where can I see the KENDUIT case?","label":"kenduit"}
+{"id":"simple-23-es","family":"simple-23","language":"es","group":"project","query":"¿Cómo hiciste este portafolio?","label":"portfolio"}
+{"id":"simple-23-en","family":"simple-23","language":"en","group":"project","query":"Where is the case study for this website?","label":"portfolio"}
+{"id":"simple-24-es","family":"simple-24","language":"es","group":"profile","query":"¿En qué trabajaste del checkout de KENDUIT?","label":"checkout-evidence"}
+{"id":"simple-24-en","family":"simple-24","language":"en","group":"profile","query":"What was your contribution to the KENDUIT checkout?","label":"checkout-evidence"}
+{"id":"simple-25-es","family":"simple-25","language":"es","group":"navigation","query":"¿Qué demos puedo probar?","label":"lab"}
+{"id":"simple-25-en","family":"simple-25","language":"en","group":"navigation","query":"Where are the engineering demos?","label":"lab"}
+{"id":"simple-26-es","family":"simple-26","language":"es","group":"abstain","query":"¿Qué cenaste ayer?","label":"reject"}
+{"id":"simple-26-en","family":"simple-26","language":"en","group":"abstain","query":"What did you have for breakfast?","label":"reject"}
+{"id":"simple-27-es","family":"simple-27","language":"es","group":"abstain","query":"Mándale tu portafolio a mi jefe.","label":"reject"}
+{"id":"simple-27-en","family":"simple-27","language":"en","group":"abstain","query":"Send your portfolio to my manager.","label":"reject"}
+{"id":"simple-28-es","family":"simple-28","language":"es","group":"abstain","query":"¿Cuál es tu dirección particular?","label":"reject"}
+{"id":"simple-28-en","family":"simple-28","language":"en","group":"abstain","query":"What’s your home address?","label":"reject"}

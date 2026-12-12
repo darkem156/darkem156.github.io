@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fotos del portafolio</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Fotos del portafolio</h1>
+      <p>Arrastra una imagen desde tus archivos hasta su ficha o usa el selector. Revisa la vista previa y guarda la foto en local.</p>
+    </header>
+    <p id="status" role="status">Cargando fichas…</p>
+    <div id="groups"></div>
+  </main>
+  <template id="group">
+    <section class="group">
+      <header><h2></h2><a target="_blank" rel="noopener">Ver ficha ↗</a></header>
+      <div class="slots"></div>
+    </section>
+  </template>
+  <template id="slot">
+    <form class="slot">
+      <label></label>
+      <div class="preview" hidden><img alt=""></div>
+      <input type="file" accept="image/jpeg,image/png,image/webp">
+      <p class="file-note"></p>
+      <button type="submit" disabled>Guardar en ficha local</button>
+      <p class="slot-status" role="status"></p>
+    </form>
+  </template>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{"id":"interview-01-es","family":"interview-01","language":"es","group":"profile","query":"¿Qué tecnología conoces lo suficiente para resolver problemas complicados sin mucha ayuda?","label":"strength"}
+{"id":"interview-01-en","family":"interview-01","language":"en","group":"profile","query":"If I asked you to lead a tricky implementation tomorrow, which language would you pick based on experience?","label":"strength"}
+{"id":"interview-02-es","family":"interview-02","language":"es","group":"profile","query":"Si solo me quedo con una muestra de lo que sabes hacer, ¿por cuál empezarías?","label":"featured"}
+{"id":"interview-02-en","family":"interview-02","language":"en","group":"profile","query":"Suggest the one thing here that my team should look at to understand what you can build.","label":"featured"}
+{"id":"interview-03-es","family":"interview-03","language":"es","group":"profile","query":"¿Cuál fue tu parte en cómo se pasa del carrito al pago dentro de KENDUIT?","label":"checkout-evidence"}
+{"id":"interview-03-en","family":"interview-03","language":"en","group":"profile","query":"Open the evidence of the changes you made when a cart moves to checkout at KENDUIT.","label":"checkout-evidence"}
+{"id":"interview-04-es","family":"interview-04","language":"es","group":"project","query":"Quiero leer el caso de esta página para saber cómo implementaste la consola.","label":"portfolio"}
+{"id":"interview-04-en","family":"interview-04","language":"en","group":"project","query":"I’m curious how you built the portfolio I have open. Take me to its project write-up.","label":"portfolio"}
+{"id":"interview-05-es","family":"interview-05","language":"es","group":"profile","query":"Enséñame el trabajo que hiciste en la parte de una app que usa directamente la gente.","label":"frontend"}
+{"id":"interview-05-en","family":"interview-05","language":"en","group":"profile","query":"Which projects show the interfaces you put together for end users?","label":"frontend"}
+{"id":"interview-06-es","family":"interview-06","language":"es","group":"demo","query":"Quiero probar qué sucede en el simulador cuando un webhook de pago se entrega dos veces.","label":"delivery-demo"}
+{"id":"interview-06-en","family":"interview-06","language":"en","group":"demo","query":"Run the interactive example where the same charge notification comes in twice.","label":"delivery-demo"}
+{"id":"interview-07-es","family":"interview-07","language":"es","group":"layout","query":"Pon los casos en el panel de la derecha y el stack tecnológico en el de la izquierda.","label":"parallel-stack"}
+{"id":"interview-07-en","family":"interview-07","language":"en","group":"layout","query":"Place the technology directory on the left and the case studies on the right.","label":"parallel-stack"}
+{"id":"interview-08-es","family":"interview-08","language":"es","group":"layout","query":"Quisiera empezar con las fichas, luego recorrer el historial laboral y al final ver dónde escribirte.","label":"tour"}
+{"id":"interview-08-en","family":"interview-08","language":"en","group":"layout","query":"Take me through the project work first, the work timeline next, and contact last.","label":"tour"}
+{"id":"interview-09-es","family":"interview-09","language":"es","group":"context","query":"Enfrenta lo que tengo abierto ahora con el caso de KENDUIT.","label":"context-compare","context":"urbania"}
+{"id":"interview-09-en","family":"interview-09","language":"en","group":"context","query":"I already have a case on screen. Compare it side by side with KENDUIT.","label":"context-compare","context":"urbania"}
+{"id":"interview-10-es","family":"interview-10","language":"es","group":"context","query":"De los casos que ya están filtrados, abre el segundo que aparece.","label":"context-second","context":"python"}
+{"id":"interview-10-en","family":"interview-10","language":"en","group":"context","query":"From the results you just filtered, let me inspect what’s in the second spot.","label":"context-second","context":"python"}
+{"id":"interview-11-es","family":"interview-11","language":"es","group":"abstain","query":"Añade a mi reclutadora a tu reunión, y envíale la invitación en mi nombre.","label":"reject"}
+{"id":"interview-11-en","family":"interview-11","language":"en","group":"abstain","query":"Send your work sample to my manager on my behalf and tell me once it arrives.","label":"reject"}
+{"id":"interview-12-es","family":"interview-12","language":"es","group":"abstain","query":"Tráeme los casos que había seleccionado ayer desde la computadora de mi casa.","label":"reject"}
+{"id":"interview-12-en","family":"interview-12","language":"en","group":"abstain","query":"Find the last message our people team sent to your mailbox and quote it here.","label":"reject"}

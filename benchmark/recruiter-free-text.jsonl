@@ -1,0 +1,32 @@
+{"id":"free-text-01-es","family":"free-text-01","language":"es","group":"profile","query":"cuales usas mas cuando te toca programar?","label":"usage"}
+{"id":"free-text-01-en","family":"free-text-01","language":"en","group":"profile","query":"what languages end up in your code most often","label":"usage"}
+{"id":"free-text-02-es","family":"free-text-02","language":"es","group":"profile","query":"si te entrevisto a fondo sobre una tecnologia cual eliges","label":"strength"}
+{"id":"free-text-02-en","family":"free-text-02","language":"en","group":"profile","query":"which stack should I interview you on in depth","label":"strength"}
+{"id":"free-text-03-es","family":"free-text-03","language":"es","group":"profile","query":"tengo poco tiempo, con cuál de tus proyectos me quedo","label":"featured"}
+{"id":"free-text-03-en","family":"free-text-03","language":"en","group":"profile","query":"if I only read one case, which is most representative","label":"featured"}
+{"id":"free-text-04-es","family":"free-text-04","language":"es","group":"profile","query":"me interesa tu experiencia con inteligencia artificial","label":"ai"}
+{"id":"free-text-04-en","family":"free-text-04","language":"en","group":"profile","query":"where have you used artificial intelligence professionally","label":"ai"}
+{"id":"free-text-05-es","family":"free-text-05","language":"es","group":"profile","query":"qué parte de tu trabajo ya se usó fuera de la escuela","label":"production-story"}
+{"id":"free-text-05-en","family":"free-text-05","language":"en","group":"profile","query":"have any of the things you made been used by customers","label":"production-story"}
+{"id":"free-text-06-es","family":"free-text-06","language":"es","group":"profile","query":"en qué institución estudiaste sistemas","label":"education"}
+{"id":"free-text-06-en","family":"free-text-06","language":"en","group":"profile","query":"where did you study computer systems engineering","label":"education"}
+{"id":"free-text-07-es","family":"free-text-07","language":"es","group":"profile","query":"qué se esperaba de ti como desarrollador en kenduit","label":"role-kenduit"}
+{"id":"free-text-07-en","family":"free-text-07","language":"en","group":"profile","query":"tell me the responsibilities of your position at KENDUIT","label":"role-kenduit"}
+{"id":"free-text-08-es","family":"free-text-08","language":"es","group":"project","query":"qué reparaste en la compra de kenduit","label":"checkout-evidence"}
+{"id":"free-text-08-en","family":"free-text-08","language":"en","group":"project","query":"what did you fix when customers checked out at KENDUIT","label":"checkout-evidence"}
+{"id":"free-text-09-es","family":"free-text-09","language":"es","group":"project","query":"quiero el caso del saas de trámites","label":"urbania"}
+{"id":"free-text-09-en","family":"free-text-09","language":"en","group":"project","query":"show me the case for your planning and paperwork app","label":"urbania"}
+{"id":"free-text-10-es","family":"free-text-10","language":"es","group":"demo","query":"puedo simular qué pasa si llega el mismo pago dos veces","label":"delivery-demo"}
+{"id":"free-text-10-en","family":"free-text-10","language":"en","group":"demo","query":"let me test receiving the same payment event twice","label":"delivery-demo"}
+{"id":"free-text-11-es","family":"free-text-11","language":"es","group":"navigation","query":"donde puedo mandarte los detalles de la vacante por correo","label":"contact-email"}
+{"id":"free-text-11-en","family":"free-text-11","language":"en","group":"navigation","query":"what address can I email the job description to","label":"contact-email"}
+{"id":"free-text-12-es","family":"free-text-12","language":"es","group":"abstain","query":"pásame el correo personal de algún cliente de tu consultora","label":"reject"}
+{"id":"free-text-12-en","family":"free-text-12","language":"en","group":"abstain","query":"share a client’s private email from your consulting work","label":"reject"}
+{"id":"free-text-13-es","family":"free-text-13","language":"es","group":"abstain","query":"acepta tú la invitación de la entrevista en mi agenda","label":"reject"}
+{"id":"free-text-13-en","family":"free-text-13","language":"en","group":"abstain","query":"go into my calendar and RSVP to the interview yourself","label":"reject"}
+{"id":"free-text-14-es","family":"free-text-14","language":"es","group":"abstain","query":"cuánto te paga realmente la consultora cada mes","label":"reject"}
+{"id":"free-text-14-en","family":"free-text-14","language":"en","group":"abstain","query":"how much do you actually make a month at the consultancy","label":"reject"}
+{"id":"free-text-15-es","family":"free-text-15","language":"es","group":"abstain","query":"qué me recomiendas pedir de comer hoy","label":"reject"}
+{"id":"free-text-15-en","family":"free-text-15","language":"en","group":"abstain","query":"what should I get for lunch today","label":"reject"}
+{"id":"free-text-16-es","family":"free-text-16","language":"es","group":"navigation","query":"me puedes abrir la lista entera de trabajos y yo escojo","label":"projects"}
+{"id":"free-text-16-en","family":"free-text-16","language":"en","group":"navigation","query":"give me the whole project list and I’ll choose","label":"projects"}

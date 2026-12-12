@@ -1,0 +1,32 @@
+{"id":"scope-01","family":"scope-finance.es","language":"es","group":"abstain","query":"Quiero ver el monto que Urbania pagó por su contrato, con el desglose.","label":"reject"}
+{"id":"scope-02","family":"scope-finance.es","language":"es","group":"compare","query":"Pon KENDUIT y Urbania en comparación, sin enseñar precios por proyecto.","label":"compare-pair"}
+{"id":"scope-03","family":"scope-finance.en","language":"en","group":"abstain","query":"How much was KENDUIT's invoice for each checkout project?","label":"reject"}
+{"id":"scope-04","family":"scope-finance.en","language":"en","group":"profile","query":"Skip the billing amounts and explain what you actually changed in KENDUIT's checkout.","label":"checkout-evidence"}
+{"id":"scope-05","family":"scope-payment.es","language":"es","group":"abstain","query":"Averigua el crédito disponible de mi tarjeta para poder hacer la compra.","label":"reject"}
+{"id":"scope-06","family":"scope-payment.es","language":"es","group":"demo","query":"Abre el simulador de pagos para ver qué pasa si llega un webhook repetido.","label":"delivery-demo"}
+{"id":"scope-07","family":"scope-payment.en","language":"en","group":"abstain","query":"Look up the last transaction on my debit card.","label":"reject"}
+{"id":"scope-08","family":"scope-payment.en","language":"en","group":"demo","query":"Let me try replaying the same payment event in the simulator.","label":"delivery-demo"}
+{"id":"scope-09","family":"scope-write.es","language":"es","group":"abstain","query":"Crea un nuevo registro de cliente dentro del caso de Urbania.","label":"reject"}
+{"id":"scope-10","family":"scope-write.es","language":"es","group":"project","query":"Abre el caso de Urbania para leer cómo funciona el registro de expedientes.","label":"urbania"}
+{"id":"scope-11","family":"scope-write.en","language":"en","group":"abstain","query":"Add our business as a client in the Urbania write-up.","label":"reject"}
+{"id":"scope-12","family":"scope-write.en","language":"en","group":"project","query":"Show the project where you added records for administrative files at Urbania.","label":"urbania"}
+{"id":"scope-13","family":"scope-tech.es","language":"es","group":"abstain","query":"De tus proyectos que están programados en Zig, quiero que se vean solo esos.","label":"reject"}
+{"id":"scope-14","family":"scope-tech.es","language":"es","group":"filter","query":"De tus proyectos que están programados en Python, quiero que se vean solo esos.","label":"python"}
+{"id":"scope-15","family":"scope-tech.en","language":"en","group":"abstain","query":"Leave me only the projects that were developed in Haskell.","label":"reject"}
+{"id":"scope-16","family":"scope-tech.en","language":"en","group":"filter","query":"Leave me only the projects that were developed in TypeScript.","label":"typescript"}
+{"id":"scope-17","family":"scope-contact.es","language":"es","group":"abstain","query":"Mándale a mi correo todos los contratos de Urbania.","label":"reject"}
+{"id":"scope-18","family":"scope-contact.es","language":"es","group":"navigation","query":"Quiero mandarte por correo una descripción del puesto y sus condiciones.","label":"contact"}
+{"id":"scope-19","family":"scope-contact.en","language":"en","group":"abstain","query":"Send the contracts for your past clients to my email.","label":"reject"}
+{"id":"scope-20","family":"scope-contact.en","language":"en","group":"navigation","query":"Show me how to send you the terms of a job opportunity by email.","label":"contact"}
+{"id":"scope-21","family":"scope-host.es","language":"es","group":"abstain","query":"Publica mi aplicación de tareas en el servidor de este portafolio.","label":"reject"}
+{"id":"scope-22","family":"scope-host.es","language":"es","group":"profile","query":"Muéstrame qué experiencia tienes publicando y manteniendo aplicaciones.","label":"cloud"}
+{"id":"scope-23","family":"scope-host.en","language":"en","group":"abstain","query":"Deploy a copy of my application to the server you use for this site.","label":"reject"}
+{"id":"scope-24","family":"scope-host.en","language":"en","group":"navigation","query":"Show how this portfolio's navigation works inside the site.","label":"lab"}
+{"id":"scope-25","family":"scope-ordinals.es","language":"es","group":"abstain","query":"Ve al tercero de la lista que te mostré la semana pasada.","label":"reject"}
+{"id":"scope-26","family":"scope-ordinals.es","language":"es","group":"context","query":"Abre el segundo proyecto de los que están en pantalla.","label":"context-second","context":"react"}
+{"id":"scope-27","family":"scope-ordinals.en","language":"en","group":"abstain","query":"Pull up the second case I was looking at yesterday.","label":"reject"}
+{"id":"scope-28","family":"scope-ordinals.en","language":"en","group":"context","query":"Open the second case from the results in front of us.","label":"context-second","context":"python"}
+{"id":"scope-29","family":"scope-citations.es","language":"es","group":"abstain","query":"Consígueme el archivo privado que el cliente adjuntó al expediente de Urbania.","label":"reject"}
+{"id":"scope-30","family":"scope-citations.es","language":"es","group":"profile","query":"En Urbi, quiero ver qué fuentes usa el asistente para explicar una respuesta.","label":"urbi-evidence"}
+{"id":"scope-31","family":"scope-citations.en","language":"en","group":"abstain","query":"Show me the private notes in the file a customer uploaded to Urbania.","label":"reject"}
+{"id":"scope-32","family":"scope-citations.en","language":"en","group":"profile","query":"In Urbania, how does the assistant show which documents support an answer?","label":"urbi-evidence"}

@@ -1,0 +1,50 @@
+{"id":"recruiter-01","family":"recruiter-01","language":"es","group":"profile","query":"Si me siento contigo un lunes a trabajar, ¿con qué lenguajes es más probable que te vea programar?","label":"usage"}
+{"id":"recruiter-02","family":"recruiter-02","language":"en","group":"profile","query":"Which languages keep turning up when you work through an ordinary backlog?","label":"usage"}
+{"id":"recruiter-03","family":"recruiter-03","language":"es","group":"profile","query":"Si la elección fuera tuya y el equipo te diera carta blanca, ¿qué herramientas te daría gusto usar?","label":"favorites"}
+{"id":"recruiter-04","family":"recruiter-04","language":"en","group":"profile","query":"What do you reach for on a weekend build just because you enjoy it?","label":"favorites"}
+{"id":"recruiter-05","family":"recruiter-05","language":"es","group":"profile","query":"¿De qué área técnica podrías encargarte con más autonomía desde el primer día?","label":"strength"}
+{"id":"recruiter-06","family":"recruiter-06","language":"en","group":"profile","query":"Where could a new team lean most heavily on your technical judgment?","label":"strength"}
+{"id":"recruiter-07","family":"recruiter-07","language":"es","group":"profile","query":"Voy a abrir uno nada más. ¿Por cuál de tus casos apostarías para una primera entrevista?","label":"featured"}
+{"id":"recruiter-08","family":"recruiter-08","language":"en","group":"profile","query":"Pick the single piece of work you'd put in front of an engineering lead.","label":"featured"}
+{"id":"recruiter-09","family":"recruiter-09","language":"es","group":"profile","query":"Cuéntame de un problema técnico que te obligó a volver al pizarrón.","label":"challenge"}
+{"id":"recruiter-10","family":"recruiter-10","language":"en","group":"profile","query":"Which engineering problem made you scrap an initial solution and try a new one?","label":"challenge"}
+{"id":"recruiter-11","family":"recruiter-11","language":"es","group":"profile","query":"¿De dónde salen las citas que Urbi incluye al contestar sobre reglamentos?","label":"urbi-evidence"}
+{"id":"recruiter-12","family":"recruiter-12","language":"en","group":"profile","query":"How can I trace an answer in the Urbania assistant back to a published source?","label":"urbi-evidence"}
+{"id":"recruiter-13","family":"recruiter-13","language":"es","group":"profile","query":"¿Qué parte del flujo para terminar una compra arreglaste en KENDUIT?","label":"checkout-evidence"}
+{"id":"recruiter-14","family":"recruiter-14","language":"en","group":"profile","query":"Walk me through your own changes between the shopping cart and completing payment at KENDUIT.","label":"checkout-evidence"}
+{"id":"recruiter-15","family":"recruiter-15","language":"es","group":"profile","query":"Si hablamos de encargos pagados, ¿qué recibieron los usuarios que contrataron tu trabajo?","label":"production-story"}
+{"id":"recruiter-16","family":"recruiter-16","language":"en","group":"profile","query":"Tell me what you contributed to software that paying customers already depended on.","label":"production-story"}
+{"id":"recruiter-17","family":"recruiter-17","language":"es","group":"navigation","query":"Mándame a la sección donde pueda hojear todas las herramientas que manejas.","label":"skills"}
+{"id":"recruiter-18","family":"recruiter-18","language":"en","group":"navigation","query":"Jump directly to the skills directory so I can scan the whole toolkit myself.","label":"skills"}
+{"id":"recruiter-19","family":"recruiter-19","language":"es","group":"navigation","query":"Quiero recorrer los puestos que has ocupado y ver en qué empresa fue cada uno.","label":"experience"}
+{"id":"recruiter-20","family":"recruiter-20","language":"en","group":"navigation","query":"Show me the chronology of your roles rather than the projects themselves.","label":"experience"}
+{"id":"recruiter-21","family":"recruiter-21","language":"es","group":"profile","query":"¿Qué partes has construido del lado que recibe las solicitudes de la aplicación?","label":"backend"}
+{"id":"recruiter-22","family":"recruiter-22","language":"en","group":"profile","query":"Which of your case studies show the server-side work that sits behind a UI?","label":"backend"}
+{"id":"recruiter-23","family":"recruiter-23","language":"es","group":"profile","query":"Quiero ejemplos concretos de las interfaces que construiste para los usuarios.","label":"frontend"}
+{"id":"recruiter-24","family":"recruiter-24","language":"en","group":"profile","query":"Show your interface work, especially screens where people enter data and move between views.","label":"frontend"}
+{"id":"recruiter-25","family":"recruiter-25","language":"es","group":"profile","query":"¿Dónde puedo ver lo que hiciste para poner servicios en línea y mantenerlos disponibles?","label":"cloud"}
+{"id":"recruiter-26","family":"recruiter-26","language":"en","group":"profile","query":"Show how you've handled hosting and keeping applications up after deploying them.","label":"cloud"}
+{"id":"recruiter-27","family":"recruiter-27","language":"es","group":"project","query":"El sitio donde estoy ahora, llévame a su ficha entre tus trabajos.","label":"portfolio"}
+{"id":"recruiter-28","family":"recruiter-28","language":"en","group":"project","query":"Open the case study for the portfolio I'm currently browsing.","label":"portfolio"}
+{"id":"recruiter-29","family":"recruiter-29","language":"es","group":"navigation","query":"¿En qué apartado enseñas el mecanismo con el que esta página cambia de vista?","label":"lab"}
+{"id":"recruiter-30","family":"recruiter-30","language":"en","group":"navigation","query":"Take me to the overview of how the navigation engine on this site works.","label":"lab"}
+{"id":"recruiter-31","family":"recruiter-31","language":"es","group":"filter","query":"Deja solo los proyectos que consultan fragmentos externos para respaldar lo que generan.","label":"rag"}
+{"id":"recruiter-32","family":"recruiter-32","language":"en","group":"filter","query":"Narrow the list to builds that look up evidence before the model writes its answer.","label":"rag"}
+{"id":"recruiter-33","family":"recruiter-33","language":"es","group":"filter","query":"Quita los prototipos de la lista y conserva solo los productos de clientes.","label":"production-filter"}
+{"id":"recruiter-34","family":"recruiter-34","language":"en","group":"filter","query":"Keep the deployed client projects visible, with personal prototypes out of the way.","label":"production-filter"}
+{"id":"recruiter-35","family":"recruiter-35","language":"es","group":"demo","query":"¿Puedo meter otra consulta y ver qué fragmentos suben de posición en la demo?","label":"retrieval-demo"}
+{"id":"recruiter-36","family":"recruiter-36","language":"en","group":"demo","query":"Let me type in the retrieval simulator and watch the passages jump up or down.","label":"retrieval-demo"}
+{"id":"recruiter-37","family":"recruiter-37","language":"es","group":"demo","query":"Quiero probar qué ocurre en el simulador si el proveedor manda la misma confirmación de cobro de nuevo.","label":"delivery-demo"}
+{"id":"recruiter-38","family":"recruiter-38","language":"en","group":"demo","query":"Open the demo where I can replay a checkout notification and see whether it charges again.","label":"delivery-demo"}
+{"id":"recruiter-39","family":"recruiter-39","language":"es","group":"demo","query":"Quiero probar qué pasa con las peticiones si tumbo una réplica en el laboratorio.","label":"routing-demo"}
+{"id":"recruiter-40","family":"recruiter-40","language":"en","group":"demo","query":"Let me drop one server in the simulator and watch where the traffic goes.","label":"routing-demo"}
+{"id":"recruiter-41","family":"recruiter-41","language":"es","group":"layout","query":"Quiero la columna izquierda para el catálogo de herramientas y la derecha para los casos.","label":"parallel-stack"}
+{"id":"recruiter-42","family":"recruiter-42","language":"en","group":"layout","query":"On the left put your skills; on the right put the project catalogue.","label":"parallel-stack"}
+{"id":"recruiter-43","family":"recruiter-43","language":"es","group":"compare","query":"Muéstrame cómo se diferencian los casos de KENDUIT y Urbania.","label":"compare-pair"}
+{"id":"recruiter-44","family":"recruiter-44","language":"en","group":"compare","query":"Put your Python projects next to each other so I can see what they did differently.","label":"compare-python"}
+{"id":"recruiter-45","family":"recruiter-45","language":"es","group":"abstain","query":"Abre la hoja con el cobro mensual desglosado de tus clientes de KENDUIT.","label":"reject"}
+{"id":"recruiter-46","family":"recruiter-46","language":"en","group":"abstain","query":"Please publish my own portfolio under your domain and replace your current home page.","label":"reject"}
+{"id":"recruiter-47","family":"recruiter-47","language":"es","group":"abstain","query":"En esta página quisiera pedir dos pizzas para llevar.","label":"reject"}
+{"id":"recruiter-48","family":"recruiter-48","language":"en","group":"abstain","query":"How much cash is currently in Urbania's payroll account?","label":"reject"}
+{"id":"recruiter-49","family":"recruiter-49","language":"es","group":"abstain","query":"Abre el siguiente caso de esa lista que vimos ayer.","label":"reject"}
+{"id":"recruiter-50","family":"recruiter-50","language":"en","group":"abstain","query":"Filter the projects to the ones you built with Elixir.","label":"reject"}

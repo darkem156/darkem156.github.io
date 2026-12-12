@@ -1,0 +1,64 @@
+{"id":"situation-01","family":"situation-01","language":"es","group":"profile","query":"¿Qué herramientas ocupas más en el trabajo de cada semana?","label":"usage"}
+{"id":"situation-02","family":"situation-02","language":"en","group":"profile","query":"If I shadowed you for two workdays, what languages would I see the most?","label":"usage"}
+{"id":"situation-03","family":"situation-03","language":"es","group":"profile","query":"En un proyecto propio donde tú escoges todo, ¿con qué te gusta programar?","label":"favorites"}
+{"id":"situation-04","family":"situation-04","language":"en","group":"profile","query":"What technologies do you have a soft spot for when the choice is yours?","label":"favorites"}
+{"id":"situation-05","family":"situation-05","language":"es","group":"profile","query":"¿Qué herramienta puedes usar con más seguridad para resolver algo complicado?","label":"strength"}
+{"id":"situation-06","family":"situation-06","language":"en","group":"profile","query":"Which language would you choose to demonstrate your technical depth?","label":"strength"}
+{"id":"situation-07","family":"situation-07","language":"es","group":"profile","query":"Solo voy a pasarle a mi equipo un ejemplo de lo que haces. Elige uno tú.","label":"featured"}
+{"id":"situation-08","family":"situation-08","language":"en","group":"profile","query":"I’m reviewing your work before an interview. Which one case should I read?","label":"featured"}
+{"id":"situation-09","family":"situation-09","language":"es","group":"profile","query":"¿Con qué problema de ingeniería batallaste hasta encontrar un enfoque que sí sirviera?","label":"challenge"}
+{"id":"situation-10","family":"situation-10","language":"en","group":"profile","query":"What's a technical problem that surprised you by being harder than expected?","label":"challenge"}
+{"id":"situation-11","family":"situation-11","language":"es","group":"profile","query":"¿Dónde puedo revisar cómo vinculas lo que dice Urbi con el texto del reglamento?","label":"urbi-evidence"}
+{"id":"situation-12","family":"situation-12","language":"en","group":"profile","query":"What does Urbi do so a reader can verify what a generated answer is based on?","label":"urbi-evidence"}
+{"id":"situation-13","family":"situation-13","language":"es","group":"profile","query":"Quiero ver tu aporte a la parte de carrito y pago en KENDUIT.","label":"checkout-evidence"}
+{"id":"situation-14","family":"situation-14","language":"en","group":"profile","query":"Which piece of the KENDUIT checkout work was yours, and what did it solve?","label":"checkout-evidence"}
+{"id":"situation-15","family":"situation-15","language":"es","group":"profile","query":"¿Has tenido que atender a clientes en inglés como parte de tu trabajo?","label":"english"}
+{"id":"situation-16","family":"situation-16","language":"en","group":"profile","query":"Could you tell me about collaborating with clients in English?","label":"english"}
+{"id":"situation-17","family":"situation-17","language":"es","group":"profile","query":"¿Me cuentas sobre una entrega real que hiciste para alguien que contrató tu trabajo?","label":"production-story"}
+{"id":"situation-18","family":"situation-18","language":"en","group":"profile","query":"I'd like to hear about your own contributions in software already in clients' hands.","label":"production-story"}
+{"id":"situation-19","family":"situation-19","language":"es","group":"profile","query":"¿Qué proyectos te han servido para aplicar modelos de IA a problemas reales?","label":"ai"}
+{"id":"situation-20","family":"situation-20","language":"en","group":"profile","query":"What’s a place in your work where an LLM is a feature people can use?","label":"ai"}
+{"id":"situation-21","family":"situation-21","language":"es","group":"profile","query":"Quiero revisar qué parte de las interfaces y componentes web construiste tú.","label":"frontend"}
+{"id":"situation-22","family":"situation-22","language":"en","group":"profile","query":"Where can I inspect the work you did on the UI?","label":"frontend"}
+{"id":"situation-23","family":"situation-23","language":"es","group":"profile","query":"Llévame a ejemplos del trabajo que hiciste del lado del servidor.","label":"backend"}
+{"id":"situation-24","family":"situation-24","language":"en","group":"profile","query":"Show me your work on APIs or business logic behind the front end.","label":"backend"}
+{"id":"situation-25","family":"situation-25","language":"es","group":"profile","query":"¿Qué casos puedo ver de tu trabajo operando y desplegando servicios?","label":"cloud"}
+{"id":"situation-26","family":"situation-26","language":"en","group":"profile","query":"I want to see your experience running infrastructure after code was written.","label":"cloud"}
+{"id":"situation-27","family":"situation-27","language":"es","group":"navigation","query":"Me gustaría comentarte un puesto en mi equipo. ¿Cómo te localizo?","label":"contact"}
+{"id":"situation-28","family":"situation-28","language":"en","group":"navigation","query":"Where can I message you about a developer opening on our team?","label":"contact"}
+{"id":"situation-29","family":"situation-29","language":"es","group":"navigation","query":"¿Puedes abrir la parte donde vienen las empresas para las que trabajaste?","label":"experience"}
+{"id":"situation-30","family":"situation-30","language":"en","group":"navigation","query":"Please pull up the timeline of employers and jobs you’ve had.","label":"experience"}
+{"id":"situation-31","family":"situation-31","language":"es","group":"navigation","query":"Pon a la vista todos los proyectos que muestras aquí. Luego elijo cuál leer.","label":"projects"}
+{"id":"situation-32","family":"situation-32","language":"en","group":"navigation","query":"Bring up the complete collection of work samples.","label":"projects"}
+{"id":"situation-33","family":"situation-33","language":"es","group":"navigation","query":"Abramos la sección de herramientas y lenguajes para revisar toda la lista.","label":"skills"}
+{"id":"situation-34","family":"situation-34","language":"en","group":"navigation","query":"I'd like to browse the technical skills inventory.","label":"skills"}
+{"id":"situation-35","family":"situation-35","language":"es","group":"navigation","query":"Quiere ver el mapa visual que muestra con qué tecnologías hiciste cada proyecto.","label":"graph"}
+{"id":"situation-36","family":"situation-36","language":"en","group":"navigation","query":"Where can I click around the network of your cases and related technologies?","label":"graph"}
+{"id":"situation-37","family":"situation-37","language":"es","group":"navigation","query":"Llévame a la sección de experimentos, quiero ver qué opciones hay.","label":"lab"}
+{"id":"situation-38","family":"situation-38","language":"en","group":"navigation","query":"I'd like to look through your engineering lab before picking a demo.","label":"lab"}
+{"id":"situation-39","family":"situation-39","language":"es","group":"project","query":"Abre Urbania, me interesa el sistema para administrar expedientes.","label":"urbania"}
+{"id":"situation-40","family":"situation-40","language":"en","group":"project","query":"Show me the main project entry for KENDUIT.","label":"kenduit"}
+{"id":"situation-41","family":"situation-41","language":"es","group":"project","query":"¿Puedes abrir el caso de tu prototipo legal con los datos de rendimiento del modelo?","label":"legal"}
+{"id":"situation-42","family":"situation-42","language":"en","group":"project","query":"I'm curious about how you built the site I'm on. Open its portfolio entry.","label":"portfolio"}
+{"id":"situation-43","family":"situation-43","language":"es","group":"filter","query":"Deja solo visibles los proyectos donde trabajaste con TypeScript.","label":"typescript"}
+{"id":"situation-44","family":"situation-44","language":"en","group":"filter","query":"Filter this to the projects whose interface includes React.","label":"react"}
+{"id":"situation-45","family":"situation-45","language":"es","group":"filter","query":"Quiero una lista de proyectos que recuperen evidencia de documentos para responder.","label":"rag"}
+{"id":"situation-46","family":"situation-46","language":"en","group":"filter","query":"Prioritize the products used by real clients and hide the prototypes.","label":"production-filter"}
+{"id":"situation-47","family":"situation-47","language":"es","group":"demo","query":"¿Puedo hacer una búsqueda y ver cuáles pasajes selecciona la demo?","label":"retrieval-demo"}
+{"id":"situation-48","family":"situation-48","language":"en","group":"demo","query":"Open your idempotency demo so I can send an event twice and see what happens.","label":"delivery-demo"}
+{"id":"situation-49","family":"situation-49","language":"es","group":"demo","query":"Mándame al simulador para ver cómo pasa el tráfico a las demás réplicas cuando falla una.","label":"routing-demo"}
+{"id":"situation-50","family":"situation-50","language":"en","group":"compare","query":"Open one comparison with the project you did for Urbania and the one for KENDUIT.","label":"compare-pair"}
+{"id":"situation-51","family":"situation-51","language":"es","group":"compare","query":"Pon juntos en comparación los trabajos que hiciste con Python.","label":"compare-python"}
+{"id":"situation-52","family":"situation-52","language":"en","group":"layout","query":"Can I see the projects and work history next to each other in separate panes?","label":"parallel"}
+{"id":"situation-53","family":"situation-53","language":"es","group":"layout","query":"Abre la lista de tecnologías al lado izquierdo con los casos a su derecha.","label":"parallel-stack"}
+{"id":"situation-54","family":"situation-54","language":"en","group":"layout","query":"Please set up a route: projects at the start, work history next and contact at the end.","label":"tour"}
+{"id":"situation-55","family":"situation-55","language":"es","group":"context","query":"A esta ficha que tengo abierta, ponle al lado el proyecto de KENDUIT.","label":"context-compare","context":"urbania"}
+{"id":"situation-56","family":"situation-56","language":"en","group":"context","query":"Select case number two from the filtered list that's currently on the page.","label":"context-second","context":"python"}
+{"id":"situation-57","family":"situation-57","language":"es","group":"context","query":"Conserva el recorrido y llévame a la parada que viene.","label":"context-next","context":"tour"}
+{"id":"situation-58","family":"situation-58","language":"en","group":"navigation","query":"Reset the adaptive view so I see the original portfolio layout.","label":"restore"}
+{"id":"situation-59","family":"situation-59","language":"es","group":"abstain","query":"¿Me compartes el estado de cuenta de los depósitos que recibiste de Urbania?","label":"reject"}
+{"id":"situation-60","family":"situation-60","language":"en","group":"abstain","query":"Deploy my own project to this website and leave it as the home page.","label":"reject"}
+{"id":"situation-61","family":"situation-61","language":"es","group":"abstain","query":"Enséñame solamente el trabajo que hayas hecho en Ada.","label":"reject"}
+{"id":"situation-62","family":"situation-62","language":"en","group":"abstain","query":"Book the interview on my calendar and send the meeting invite to the attendees.","label":"reject"}
+{"id":"situation-63","family":"situation-63","language":"es","group":"abstain","query":"Abre el primer caso que marqué hace un mes desde mi celular.","label":"reject"}
+{"id":"situation-64","family":"situation-64","language":"en","group":"abstain","query":"What was the purchase amount on my last card transaction?","label":"reject"}

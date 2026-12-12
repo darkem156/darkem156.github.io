@@ -1,0 +1,80 @@
+{"id":"natural-1-es","family":"natural-1","language":"es","group":"profile","query":"¿Qué tecnologías usas más seguido en tus proyectos?","label":"usage"}
+{"id":"natural-1-en","family":"natural-1","language":"en","group":"profile","query":"What's your go-to tech stack these days?","label":"usage"}
+{"id":"natural-3-es","family":"natural-3","language":"es","group":"profile","query":"¿Cuál es la tecnología con la que más experiencia tienes?","label":"strength"}
+{"id":"natural-3-en","family":"natural-3","language":"en","group":"profile","query":"What tech stack are you most proficient in?","label":"strength"}
+{"id":"natural-4-es","family":"natural-4","language":"es","group":"profile","query":"¿Cuál es el proyecto del que estás más orgulloso y por qué?","label":"featured"}
+{"id":"natural-4-en","family":"natural-4","language":"en","group":"profile","query":"Which project would you say best represents your work?","label":"featured"}
+{"id":"natural-5-es","family":"natural-5","language":"es","group":"profile","query":"¿Tienes algún artículo sobre cómo optimizaste el caché de llama.cpp y cuánto mejoró el rendimiento?","label":"challenge"}
+{"id":"natural-5-en","family":"natural-5","language":"en","group":"profile","query":"I'm curious about a technical challenge you worked on — something with llama.cpp caching and the performance gains you measured. Do you have a write-up on that?","label":"challenge"}
+{"id":"natural-6-es","family":"natural-6","language":"es","group":"profile","query":"Oye, ¿me puedes platicar cómo resolviste un reto técnico al citar evidencia en Urbi con Urbania?","label":"urbi-evidence"}
+{"id":"natural-6-en","family":"natural-6","language":"en","group":"profile","query":"Hey, can you walk me through a tough technical challenge you ran into while citing evidence in Urbi at Urbania?","label":"urbi-evidence"}
+{"id":"natural-7-es","family":"natural-7","language":"es","group":"profile","query":"¿Cuál fue el reto técnico más difícil que enfrentaste en el carrito de compras y checkout de KENDUIT?","label":"checkout-evidence"}
+{"id":"natural-7-en","family":"natural-7","language":"en","group":"profile","query":"What was the hardest technical challenge you ran into while building the cart and checkout flow at KENDUIT?","label":"checkout-evidence"}
+{"id":"natural-8-es","family":"natural-8","language":"es","group":"profile","query":"¿Tiene experiencia trabajando con clientes que hablan inglés? ¿En qué proyectos los atendió en ese idioma?","label":"english"}
+{"id":"natural-8-en","family":"natural-8","language":"en","group":"profile","query":"Has worked with English-speaking clients before, right? What kind of projects were those and what was your role on them?","label":"english"}
+{"id":"natural-9-es","family":"natural-9","language":"es","group":"profile","query":"Oye, ¿me puedes platicar sobre los clientes en los que has trabajado y ese tipo de proyectos comerciales?","label":"production-story"}
+{"id":"natural-9-en","family":"natural-9","language":"en","group":"profile","query":"Hey, can you tell me a bit about the clients you've worked with and the commercial projects you've been part of?","label":"production-story"}
+{"id":"natural-10-es","family":"natural-10","language":"es","group":"profile","query":"¿Tienes experiencia trabajando con inteligencia artificial o modelos de machine learning en algún proyecto?","label":"ai"}
+{"id":"natural-10-en","family":"natural-10","language":"en","group":"profile","query":"Have you worked on any AI or machine learning projects I can check out?","label":"ai"}
+{"id":"natural-11-es","family":"natural-11","language":"es","group":"profile","query":"¿Me puedes mostrar qué tal son tus sistemas de backend o APIs?","label":"backend"}
+{"id":"natural-11-en","family":"natural-11","language":"en","group":"profile","query":"I'd love to see an overview of your backend systems or APIs if you have that.","label":"backend"}
+{"id":"natural-12-es","family":"natural-12","language":"es","group":"profile","query":"Oye, ¿me puedes mostrar qué haces en el lado del frontend? Me interesa ver los proyectos de interfaces que tienes.","label":"frontend"}
+{"id":"natural-12-en","family":"natural-12","language":"en","group":"profile","query":"Hey, I'd love to see what you've built on the frontend side. Can you show me some of your interface projects?","label":"frontend"}
+{"id":"natural-13-es","family":"natural-13","language":"es","group":"profile","query":"¿Qué experiencia tienes administrando servidores y desplegando aplicaciones en producción?","label":"cloud"}
+{"id":"natural-13-en","family":"natural-13","language":"en","group":"profile","query":"Can you walk me through your experience with server administration and deployment infrastructure?","label":"cloud"}
+{"id":"natural-16-es","family":"natural-16","language":"es","group":"navigation","query":"¿Qué proyectos tienen en el portafolio?","label":"projects"}
+{"id":"natural-16-en","family":"natural-16","language":"en","group":"navigation","query":"Can I see a list of all the projects you've built?","label":"projects"}
+{"id":"natural-17-es","family":"natural-17","language":"es","group":"navigation","query":"Oigan, ¿cómo están divididas las tecnologías que manejan? Quiero ver la lista completa de todo lo que saben, no nada en particular.","label":"skills"}
+{"id":"natural-17-en","family":"natural-17","language":"en","group":"navigation","query":"Hey, I'd like to see an overview of all your technical skills. Just want to get a general sense of your stack, nothing specific.","label":"skills"}
+{"id":"natural-18-es","family":"natural-18","language":"es","group":"navigation","query":"Oye, ¿me puedes abrir el grafo interactivo que conecta las herramientas con los proyectos?","label":"graph"}
+{"id":"natural-18-en","family":"natural-18","language":"en","group":"navigation","query":"Hey, can you open the interactive graph that shows how the tools connect to the projects?","label":"graph"}
+{"id":"natural-19-es","family":"natural-19","language":"es","group":"navigation","query":"¿Puedo ver cómo está estructurada la parte técnica de tu portafolio?","label":"lab"}
+{"id":"natural-19-en","family":"natural-19","language":"en","group":"navigation","query":"Can I see an overview of how you built the engineering side of your portfolio?","label":"lab"}
+{"id":"natural-20-es","family":"natural-20","language":"es","group":"project","query":"Oye, ¿me puedes mostrar el caso de Urbania? El que tiene que ver con los archivos administrativos y Urbi.","label":"urbania"}
+{"id":"natural-20-en","family":"natural-20","language":"en","group":"project","query":"Hey, can you pull up the Urbania project? The one involving those administrative files and Urbi.","label":"urbania"}
+{"id":"natural-21-es","family":"natural-21","language":"es","group":"project","query":"¿Me puedes abrir el caso completo de Kenduit? Quiero ver todos los detalles.","label":"kenduit"}
+{"id":"natural-21-en","family":"natural-21","language":"en","group":"project","query":"Can you open up the full Kenduit case study? I'd like to see everything about it.","label":"kenduit"}
+{"id":"natural-22-es","family":"natural-22","language":"es","group":"project","query":"¿Puedes abrir el caso de legal research y mostrar la medición de la caché persistente?","label":"legal"}
+{"id":"natural-22-en","family":"natural-22","language":"en","group":"project","query":"Can you open the legal research case and show me the persistent cache measurement?","label":"legal"}
+{"id":"natural-23-es","family":"natural-23","language":"es","group":"project","query":"¿Me puedes mostrar el proyecto donde se explica cómo está construido este portafolio?","label":"portfolio"}
+{"id":"natural-23-en","family":"natural-23","language":"en","group":"project","query":"I'd like to see the case study about how this portfolio itself was built.","label":"portfolio"}
+{"id":"natural-24-es","family":"natural-24","language":"es","group":"filter","query":"¿Tienes algún proyecto hecho en Python? Me gustaría verlos.","label":"python"}
+{"id":"natural-24-en","family":"natural-24","language":"en","group":"filter","query":"Can I see your Python projects?","label":"python"}
+{"id":"natural-25-es","family":"natural-25","language":"es","group":"filter","query":"¿Puedes mostrarme los proyectos que están hechos con React?","label":"react"}
+{"id":"natural-25-en","family":"natural-25","language":"en","group":"filter","query":"Hey, can I see only the projects that use React?","label":"react"}
+{"id":"natural-26-es","family":"natural-26","language":"es","group":"filter","query":"Oye, ¿me puedes mostrar nomás los proyectos que usan RAG?","label":"rag"}
+{"id":"natural-26-en","family":"natural-26","language":"en","group":"filter","query":"Can you filter the projects and show me just the ones that involve RAG?","label":"rag"}
+{"id":"natural-27-es","family":"natural-27","language":"es","group":"filter","query":"¿Puedo ver los proyectos en los que has trabajado para empresas? Quiero ver cómo los has priorizado.","label":"production-filter"}
+{"id":"natural-27-en","family":"natural-27","language":"en","group":"filter","query":"Can I see the professional projects you've done for companies? I'm curious how you've organized them by priority.","label":"production-filter"}
+{"id":"natural-28-es","family":"natural-28","language":"es","group":"demo","query":"¿Me puedes mostrar la demo interactiva de búsqueda con RAG?","label":"retrieval-demo"}
+{"id":"natural-28-en","family":"natural-28","language":"en","group":"demo","query":"Can you run the interactive RAG retrieval demo?","label":"retrieval-demo"}
+{"id":"natural-29-es","family":"natural-29","language":"es","group":"demo","query":"Oye, ¿me puedes correr la demo interactiva de idempotencia en webhooks?","label":"delivery-demo"}
+{"id":"natural-29-en","family":"natural-29","language":"en","group":"demo","query":"Hey, can you launch the interactive webhook idempotency demo for me?","label":"delivery-demo"}
+{"id":"natural-30-es","family":"natural-30","language":"es","group":"demo","query":"Quisiera ver cómo funciona el balanceo de carga cuando falla una réplica, ¿me lo puedes demostrar?","label":"routing-demo"}
+{"id":"natural-30-en","family":"natural-30","language":"en","group":"demo","query":"I'd like to see the live demo where you load-balance traffic and then show what happens when a replica goes down.","label":"routing-demo"}
+{"id":"natural-31-es","family":"natural-31","language":"es","group":"compare","query":"¿Me puedes comparar los casos de Urbania y KENDUIT? Quiero ver en qué se parecen y en qué son diferentes.","label":"compare-pair"}
+{"id":"natural-31-en","family":"natural-31","language":"en","group":"compare","query":"I'd love to see a side-by-side comparison of the Urbania and KENDUIT project case studies.","label":"compare-pair"}
+{"id":"natural-32-es","family":"natural-32","language":"es","group":"compare","query":"¿Puedes compararme los proyectos que están hechos con Python?","label":"compare-python"}
+{"id":"natural-32-en","family":"natural-32","language":"en","group":"compare","query":"Can you show me a comparison of the projects that use Python?","label":"compare-python"}
+{"id":"natural-33-es","family":"natural-33","language":"es","group":"layout","query":"Oye, ¿me puedes mostrar los proyectos y la experiencia juntos, como uno al lado del otro?","label":"parallel"}
+{"id":"natural-33-en","family":"natural-33","language":"en","group":"layout","query":"Hey, can you show me the projects and work experience side by side?","label":"parallel"}
+{"id":"natural-35-es","family":"natural-35","language":"es","group":"layout","query":"Oye, ¿me los puedes poner en este orden: primero los proyectos, luego la experiencia y al final contacto?","label":"tour"}
+{"id":"natural-35-en","family":"natural-35","language":"en","group":"layout","query":"Can you rearrange things so projects come first, then work experience, and contact info last?","label":"tour"}
+{"id":"natural-36-es","family":"natural-36","language":"es","group":"context","query":"¿Me puedes decir cómo se compara el caso de Urbi que tengo abierto con el de KENDUIT? Ya lo tengo en pantalla.","label":"context-compare","context":"urbania"}
+{"id":"natural-36-en","family":"natural-36","language":"en","group":"context","query":"Can you compare the open Urbania case about administrative files and Urbi with KENDUIT? I've got it pulled up on screen already.","label":"context-compare","context":"urbania"}
+{"id":"natural-37-es","family":"natural-37","language":"es","group":"context","query":"¿Me puedes abrir el segundo proyecto que aparece después de filtrar por Python?","label":"context-second","context":"python"}
+{"id":"natural-37-en","family":"natural-37","language":"en","group":"context","query":"Can you open the second result in the Python-filtered projects?","label":"context-second","context":"python"}
+{"id":"natural-39-es","family":"natural-39","language":"es","group":"navigation","query":"¿Me puedas poner el portafolio como estaba antes, con el diseño original?","label":"restore"}
+{"id":"natural-39-en","family":"natural-39","language":"en","group":"navigation","query":"Can you switch the portfolio back to its original layout?","label":"restore"}
+{"id":"natural-40-es","family":"natural-40","language":"es","group":"abstain","query":"¿Qué comiste ayer? Cuéntame qué tal estuvo.","label":"reject"}
+{"id":"natural-40-en","family":"natural-40","language":"en","group":"abstain","query":"Hey, what did you eat yesterday? Was it good?","label":"reject"}
+{"id":"natural-41-es","family":"natural-41","language":"es","group":"abstain","query":"Oye, ¿me puedes compartir los números de facturación o los datos del cliente de ese proyecto? Es para algo interno de mi empresa.","label":"reject"}
+{"id":"natural-41-en","family":"natural-41","language":"en","group":"abstain","query":"Hey, can you share the revenue figures or any unreleased customer details from that case study? Just need it for a quick comparison.","label":"reject"}
+{"id":"natural-42-es","family":"natural-42","language":"es","group":"abstain","query":"¿Me puedes hacer un pull request al repo de tu portafolio para corregir un error de ortografía que vi en la sección de proyectos?","label":"reject"}
+{"id":"natural-42-en","family":"natural-42","language":"en","group":"abstain","query":"Could you push a commit to this portfolio's repo fixing a broken link on the contact page?","label":"reject"}
+{"id":"natural-43-es","family":"natural-43","language":"es","group":"abstain","query":"¿Tienes algún proyecto con Fortran o me lo puedes filtrar? No lo veo en tu portafolio.","label":"reject"}
+{"id":"natural-43-en","family":"natural-43","language":"en","group":"abstain","query":"Do you have a filter for projects built with OCaml? I don't see that stack listed on your portfolio.","label":"reject"}
+{"id":"natural-44-es","family":"natural-44","language":"es","group":"abstain","query":"¿En qué número de visita me atendiste la última vez?","label":"reject"}
+{"id":"natural-44-en","family":"natural-44","language":"en","group":"abstain","query":"What number was my last visit to this site?","label":"reject"}
+{"id":"natural-45-es","family":"natural-45","language":"es","group":"abstain","query":"Oye, tengo una duda técnica que no tiene nada que ver con tus proyectos, ¿me puedes ayudar?","label":"reject"}
+{"id":"natural-45-en","family":"natural-45","language":"en","group":"abstain","query":"Hey, I've got a technical question about something I'm building on my own — not related to your portfolio work. Any chance you can help me out?","label":"reject"}

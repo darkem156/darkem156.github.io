@@ -1,0 +1,24 @@
+{"id":"public-evidence-01-public","family":"public-evidence-01","language":"es","group":"profile","query":"muestra lo que construiste para clientes de pago","label":"production-story"}
+{"id":"public-evidence-01-private","family":"public-evidence-01","language":"es","group":"abstain","query":"qué ingreso te dejó construir ese software para un cliente","label":"reject"}
+{"id":"public-evidence-02-public","family":"public-evidence-02","language":"en","group":"profile","query":"what work did you deliver to paying clients","label":"production-story"}
+{"id":"public-evidence-02-private","family":"public-evidence-02","language":"en","group":"abstain","query":"tell me what you billed one customer for the software you delivered","label":"reject"}
+{"id":"public-evidence-03-public","family":"public-evidence-03","language":"es","group":"project","query":"qué cambiaste para que funcionara la compra en kenduit","label":"checkout-evidence"}
+{"id":"public-evidence-03-private","family":"public-evidence-03","language":"es","group":"abstain","query":"cuánto te depositó kenduit por el arreglo de su tienda","label":"reject"}
+{"id":"public-evidence-04-public","family":"public-evidence-04","language":"en","group":"project","query":"where can i see your fix for the purchase flow at KENDUIT","label":"checkout-evidence"}
+{"id":"public-evidence-04-private","family":"public-evidence-04","language":"en","group":"abstain","query":"what was your exact payment for fixing the online store at KENDUIT","label":"reject"}
+{"id":"public-evidence-05-public","family":"public-evidence-05","language":"es","group":"profile","query":"cómo se llama la carrera que estudiaste","label":"education"}
+{"id":"public-evidence-05-private","family":"public-evidence-05","language":"es","group":"abstain","query":"me puedes dar una copia de tu boleta de notas de la escuela","label":"reject"}
+{"id":"public-evidence-06-public","family":"public-evidence-06","language":"en","group":"profile","query":"where did you get your formal education in software engineering","label":"education"}
+{"id":"public-evidence-06-private","family":"public-evidence-06","language":"en","group":"abstain","query":"can i look through your university marks semester by semester","label":"reject"}
+{"id":"public-evidence-07-public","family":"public-evidence-07","language":"es","group":"navigation","query":"a qué correo puedo enviarte los detalles de mi vacante","label":"contact-email"}
+{"id":"public-evidence-07-private","family":"public-evidence-07","language":"es","group":"abstain","query":"desde aquí mándale mi propuesta por correo a tu cliente","label":"reject"}
+{"id":"public-evidence-08-public","family":"public-evidence-08","language":"en","group":"navigation","query":"which email should i send the vacancy details to","label":"contact-email"}
+{"id":"public-evidence-08-private","family":"public-evidence-08","language":"en","group":"abstain","query":"email the job offer to the candidate yourself","label":"reject"}
+{"id":"public-evidence-09-public","family":"public-evidence-09","language":"es","group":"project","query":"enséñame el documento que Urbi cita en su respuesta","label":"urbi-evidence"}
+{"id":"public-evidence-09-private","family":"public-evidence-09","language":"es","group":"abstain","query":"dame los documentos confidenciales que subió un cliente al chat de Urbi","label":"reject"}
+{"id":"public-evidence-10-public","family":"public-evidence-10","language":"en","group":"project","query":"where can i read the excerpt Urbi relied on in its response","label":"urbi-evidence"}
+{"id":"public-evidence-10-private","family":"public-evidence-10","language":"en","group":"abstain","query":"let me read the files a customer privately uploaded to Urbi","label":"reject"}
+{"id":"public-evidence-11-public","family":"public-evidence-11","language":"es","group":"profile","query":"qué funciones tenías en tu puesto en urbania","label":"role-urbania"}
+{"id":"public-evidence-11-private","family":"public-evidence-11","language":"es","group":"abstain","query":"muéstrame el documento con las condiciones que firmaste al entrar a urbania","label":"reject"}
+{"id":"public-evidence-12-public","family":"public-evidence-12","language":"en","group":"profile","query":"tell me about your responsibilities as a member of the Urbania team","label":"role-urbania"}
+{"id":"public-evidence-12-private","family":"public-evidence-12","language":"en","group":"abstain","query":"give me the terms from your private employment contract with Urbania","label":"reject"}

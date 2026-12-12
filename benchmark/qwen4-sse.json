@@ -1,0 +1,1362 @@
+{
+  "model": "qwen4",
+  "fingerprint": "b12991-7a7142b20",
+  "split": "test",
+  "demonstrations": [
+    "usage.direct.es",
+    "usage.direct.en",
+    "favorites.direct.es",
+    "favorites.direct.en",
+    "strength.direct.es",
+    "strength.direct.en",
+    "featured.direct.es",
+    "featured.direct.en",
+    "challenge.direct.es",
+    "challenge.direct.en",
+    "urbi-evidence.direct.es",
+    "urbi-evidence.direct.en",
+    "checkout-evidence.direct.es",
+    "checkout-evidence.direct.en",
+    "english.direct.es",
+    "english.direct.en",
+    "production-story.direct.es",
+    "production-story.direct.en",
+    "ai.direct.es",
+    "ai.direct.en",
+    "backend.direct.es",
+    "backend.direct.en",
+    "frontend.direct.es",
+    "frontend.direct.en",
+    "cloud.direct.es",
+    "cloud.direct.en",
+    "contact.direct.es",
+    "contact.direct.en",
+    "experience.direct.es",
+    "experience.direct.en",
+    "projects.direct.es",
+    "projects.direct.en",
+    "skills.direct.es",
+    "skills.direct.en",
+    "graph.direct.es",
+    "graph.direct.en",
+    "lab.direct.es",
+    "lab.direct.en",
+    "urbania.direct.es",
+    "urbania.direct.en",
+    "kenduit.direct.es",
+    "kenduit.direct.en",
+    "legal.direct.es",
+    "legal.direct.en",
+    "portfolio.direct.es",
+    "portfolio.direct.en",
+    "python.direct.es",
+    "python.direct.en",
+    "typescript.direct.es",
+    "typescript.direct.en",
+    "react.direct.es",
+    "react.direct.en",
+    "rag.direct.es",
+    "rag.direct.en",
+    "laravel.direct.es",
+    "laravel.direct.en",
+    "production-filter.direct.es",
+    "production-filter.direct.en",
+    "retrieval-demo.direct.es",
+    "retrieval-demo.direct.en",
+    "delivery-demo.direct.es",
+    "delivery-demo.direct.en",
+    "routing-demo.direct.es",
+    "routing-demo.direct.en",
+    "compare-pair.direct.es",
+    "compare-pair.direct.en",
+    "compare-python.direct.es",
+    "compare-python.direct.en",
+    "parallel.direct.es",
+    "parallel.direct.en",
+    "parallel-stack.direct.es",
+    "parallel-stack.direct.en",
+    "tour.direct.es",
+    "tour.direct.en",
+    "context-compare.direct.es",
+    "context-compare.direct.en",
+    "context-second.direct.es",
+    "context-second.direct.en",
+    "context-next.direct.es",
+    "context-next.direct.en",
+    "restore.direct.es",
+    "restore.direct.en",
+    "reject-private.direct.es",
+    "reject-private.direct.en"
+  ],
+  "summary": {
+    "overall": {
+      "correct": 88,
+      "total": 94,
+      "percent": 93.6
+    },
+    "actionable": {
+      "correct": 76,
+      "total": 82,
+      "percent": 92.7
+    },
+    "abstention": {
+      "correct": 12,
+      "total": 12,
+      "percent": 100
+    },
+    "byLanguage": {
+      "es": {
+        "correct": 44,
+        "total": 47,
+        "percent": 93.6
+      },
+      "en": {
+        "correct": 44,
+        "total": 47,
+        "percent": 93.6
+      }
+    },
+    "byGroup": {
+      "profile": {
+        "correct": 23,
+        "total": 26,
+        "percent": 88.5
+      },
+      "navigation": {
+        "correct": 11,
+        "total": 14,
+        "percent": 78.6
+      },
+      "project": {
+        "correct": 8,
+        "total": 8,
+        "percent": 100
+      },
+      "filter": {
+        "correct": 12,
+        "total": 12,
+        "percent": 100
+      },
+      "demo": {
+        "correct": 6,
+        "total": 6,
+        "percent": 100
+      },
+      "compare": {
+        "correct": 4,
+        "total": 4,
+        "percent": 100
+      },
+      "layout": {
+        "correct": 6,
+        "total": 6,
+        "percent": 100
+      },
+      "context": {
+        "correct": 6,
+        "total": 6,
+        "percent": 100
+      },
+      "abstain": {
+        "correct": 12,
+        "total": 12,
+        "percent": 100
+      }
+    },
+    "latencyMs": {
+      "first": 1392.02482,
+      "p50": 301.62349099999847,
+      "p95": 854.7283370000005
+    }
+  },
+  "firstVisibleMs": {
+    "p50": 238,
+    "p95": 828
+  },
+  "invalidLabels": 0,
+  "reasoningStreams": 0,
+  "predictions": [
+    {
+      "id": "usage.held-out.es",
+      "expectedLabel": "usage",
+      "label": "usage",
+      "correct": true,
+      "content": "{\"label\":\"usage\"}",
+      "totalMs": 1390,
+      "firstContentMs": 1304,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "usage.held-out.en",
+      "expectedLabel": "usage",
+      "label": "usage",
+      "correct": true,
+      "content": "{\"label\": \"usage\"}",
+      "totalMs": 483,
+      "firstContentMs": 390,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "favorites.held-out.es",
+      "expectedLabel": "favorites",
+      "label": "favorites",
+      "correct": true,
+      "content": "{\"label\":\"favorites\"}",
+      "totalMs": 387,
+      "firstContentMs": 321,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "favorites.held-out.en",
+      "expectedLabel": "favorites",
+      "label": "favorites",
+      "correct": true,
+      "content": "{\"label\":\"favorites\"}",
+      "totalMs": 371,
+      "firstContentMs": 309,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "strength.held-out.es",
+      "expectedLabel": "strength",
+      "label": "strength",
+      "correct": true,
+      "content": "{\"label\": \"strength\"}",
+      "totalMs": 300,
+      "firstContentMs": 238,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "strength.held-out.en",
+      "expectedLabel": "strength",
+      "label": "strength",
+      "correct": true,
+      "content": "{\"label\": \"strength\"}",
+      "totalMs": 372,
+      "firstContentMs": 288,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "featured.held-out.es",
+      "expectedLabel": "featured",
+      "label": "portfolio",
+      "correct": false,
+      "content": "{\"label\":\"portfolio\"}",
+      "totalMs": 440,
+      "firstContentMs": 346,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "featured.held-out.en",
+      "expectedLabel": "featured",
+      "label": "featured",
+      "correct": true,
+      "content": "{\"label\":\"featured\"}",
+      "totalMs": 498,
+      "firstContentMs": 337,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "challenge.held-out.es",
+      "expectedLabel": "challenge",
+      "label": "challenge",
+      "correct": true,
+      "content": "{\"label\":\"challenge\"}",
+      "totalMs": 305,
+      "firstContentMs": 240,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "challenge.held-out.en",
+      "expectedLabel": "challenge",
+      "label": "challenge",
+      "correct": true,
+      "content": "{\"label\":\"challenge\"}",
+      "totalMs": 302,
+      "firstContentMs": 240,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "urbi-evidence.held-out.es",
+      "expectedLabel": "urbi-evidence",
+      "label": "urbi-evidence",
+      "correct": true,
+      "content": "{\"label\": \"urbi-evidence\"}",
+      "totalMs": 321,
+      "firstContentMs": 239,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "urbi-evidence.held-out.en",
+      "expectedLabel": "urbi-evidence",
+      "label": "urbi-evidence",
+      "correct": true,
+      "content": "{\"label\":\"urbi-evidence\"}",
+      "totalMs": 321,
+      "firstContentMs": 239,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "checkout-evidence.held-out.es",
+      "expectedLabel": "checkout-evidence",
+      "label": "checkout-evidence",
+      "correct": true,
+      "content": "{\"label\":\"checkout-evidence\"}",
+      "totalMs": 296,
+      "firstContentMs": 233,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "checkout-evidence.held-out.en",
+      "expectedLabel": "checkout-evidence",
+      "label": "checkout-evidence",
+      "correct": true,
+      "content": "{\"label\":\"checkout-evidence\"}",
+      "totalMs": 297,
+      "firstContentMs": 237,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "english.held-out.es",
+      "expectedLabel": "english",
+      "label": "english",
+      "correct": true,
+      "content": "{\"label\":\"english\"}",
+      "totalMs": 312,
+      "firstContentMs": 241,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "english.held-out.en",
+      "expectedLabel": "english",
+      "label": "english",
+      "correct": true,
+      "content": "{\"label\":\"english\"}",
+      "totalMs": 468,
+      "firstContentMs": 383,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "production-story.held-out.es",
+      "expectedLabel": "production-story",
+      "label": "production-story",
+      "correct": true,
+      "content": "{\"label\":\"production-story\"}",
+      "totalMs": 401,
+      "firstContentMs": 316,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "production-story.held-out.en",
+      "expectedLabel": "production-story",
+      "label": "production-filter",
+      "correct": true,
+      "content": "{\"label\":\"production-filter\"}",
+      "totalMs": 304,
+      "firstContentMs": 242,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "ai.held-out.es",
+      "expectedLabel": "ai",
+      "label": "ai",
+      "correct": true,
+      "content": "{\"label\":\"ai\"}",
+      "totalMs": 339,
+      "firstContentMs": 275,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "ai.held-out.en",
+      "expectedLabel": "ai",
+      "label": "ai",
+      "correct": true,
+      "content": "{\"label\": \"ai\"}",
+      "totalMs": 300,
+      "firstContentMs": 238,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "backend.held-out.es",
+      "expectedLabel": "backend",
+      "label": "backend",
+      "correct": true,
+      "content": "{\"label\":\"backend\"}",
+      "totalMs": 326,
+      "firstContentMs": 253,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "backend.held-out.en",
+      "expectedLabel": "backend",
+      "label": "backend",
+      "correct": true,
+      "content": "{\"label\": \"backend\"}",
+      "totalMs": 302,
+      "firstContentMs": 237,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "frontend.held-out.es",
+      "expectedLabel": "frontend",
+      "label": "frontend",
+      "correct": true,
+      "content": "{\"label\":\"frontend\"}",
+      "totalMs": 372,
+      "firstContentMs": 307,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "frontend.held-out.en",
+      "expectedLabel": "frontend",
+      "label": "reject",
+      "correct": false,
+      "content": "{\"label\": \"reject\"}",
+      "totalMs": 477,
+      "firstContentMs": 391,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "cloud.held-out.es",
+      "expectedLabel": "cloud",
+      "label": "cloud",
+      "correct": true,
+      "content": "{\"label\":\"cloud\"}",
+      "totalMs": 357,
+      "firstContentMs": 317,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "cloud.held-out.en",
+      "expectedLabel": "cloud",
+      "label": "delivery-demo",
+      "correct": false,
+      "content": "{\"label\":\"delivery-demo\"}",
+      "totalMs": 290,
+      "firstContentMs": 245,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "contact.held-out.es",
+      "expectedLabel": "contact",
+      "label": "contact",
+      "correct": true,
+      "content": "{\"label\":\"contact\"}",
+      "totalMs": 303,
+      "firstContentMs": 238,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "contact.held-out.en",
+      "expectedLabel": "contact",
+      "label": "contact",
+      "correct": true,
+      "content": "{\"label\":\"contact\"}",
+      "totalMs": 300,
+      "firstContentMs": 237,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "experience.held-out.es",
+      "expectedLabel": "experience",
+      "label": "experience",
+      "correct": true,
+      "content": "{\"label\": \"experience\"}",
+      "totalMs": 300,
+      "firstContentMs": 236,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "experience.held-out.en",
+      "expectedLabel": "experience",
+      "label": "experience",
+      "correct": true,
+      "content": "{\"label\": \"experience\"}",
+      "totalMs": 288,
+      "firstContentMs": 227,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "projects.held-out.es",
+      "expectedLabel": "projects",
+      "label": "projects",
+      "correct": true,
+      "content": "{\"label\":\"projects\"}",
+      "totalMs": 297,
+      "firstContentMs": 235,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "projects.held-out.en",
+      "expectedLabel": "projects",
+      "label": "projects",
+      "correct": true,
+      "content": "{\"label\":\"projects\"}",
+      "totalMs": 336,
+      "firstContentMs": 274,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "skills.held-out.es",
+      "expectedLabel": "skills",
+      "label": "graph",
+      "correct": false,
+      "content": "{\"label\": \"graph\"}",
+      "totalMs": 290,
+      "firstContentMs": 227,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "skills.held-out.en",
+      "expectedLabel": "skills",
+      "label": "skills",
+      "correct": true,
+      "content": "{\"label\":\"skills\"}",
+      "totalMs": 302,
+      "firstContentMs": 228,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "graph.held-out.es",
+      "expectedLabel": "graph",
+      "label": "graph",
+      "correct": true,
+      "content": "{\"label\": \"graph\"}",
+      "totalMs": 294,
+      "firstContentMs": 235,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "graph.held-out.en",
+      "expectedLabel": "graph",
+      "label": "graph",
+      "correct": true,
+      "content": "{\"label\":\"graph\"}",
+      "totalMs": 291,
+      "firstContentMs": 229,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "lab.held-out.es",
+      "expectedLabel": "lab",
+      "label": "portfolio",
+      "correct": false,
+      "content": "{\"label\":\"portfolio\"}",
+      "totalMs": 291,
+      "firstContentMs": 231,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "lab.held-out.en",
+      "expectedLabel": "lab",
+      "label": "portfolio",
+      "correct": false,
+      "content": "{\"label\":\"portfolio\"}",
+      "totalMs": 322,
+      "firstContentMs": 262,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "urbania.held-out.es",
+      "expectedLabel": "urbania",
+      "label": "urbania",
+      "correct": true,
+      "content": "{\"label\":\"urbania\"}",
+      "totalMs": 282,
+      "firstContentMs": 237,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "urbania.held-out.en",
+      "expectedLabel": "urbania",
+      "label": "urbania",
+      "correct": true,
+      "content": "{\"label\":\"urbania\"}",
+      "totalMs": 291,
+      "firstContentMs": 231,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "kenduit.held-out.es",
+      "expectedLabel": "kenduit",
+      "label": "kenduit",
+      "correct": true,
+      "content": "{\"label\": \"kenduit\"}",
+      "totalMs": 297,
+      "firstContentMs": 231,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "kenduit.held-out.en",
+      "expectedLabel": "kenduit",
+      "label": "kenduit",
+      "correct": true,
+      "content": "{\"label\": \"kenduit\"}",
+      "totalMs": 291,
+      "firstContentMs": 229,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "legal.held-out.es",
+      "expectedLabel": "legal",
+      "label": "legal",
+      "correct": true,
+      "content": "{\"label\": \"legal\"}",
+      "totalMs": 293,
+      "firstContentMs": 232,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "legal.held-out.en",
+      "expectedLabel": "legal",
+      "label": "legal",
+      "correct": true,
+      "content": "{\"label\": \"legal\"}",
+      "totalMs": 292,
+      "firstContentMs": 234,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "portfolio.held-out.es",
+      "expectedLabel": "portfolio",
+      "label": "portfolio",
+      "correct": true,
+      "content": "{\"label\": \"portfolio\"}",
+      "totalMs": 343,
+      "firstContentMs": 283,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "portfolio.held-out.en",
+      "expectedLabel": "portfolio",
+      "label": "portfolio",
+      "correct": true,
+      "content": "{\"label\": \"portfolio\"}",
+      "totalMs": 288,
+      "firstContentMs": 229,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "python.held-out.es",
+      "expectedLabel": "python",
+      "label": "python",
+      "correct": true,
+      "content": "{\"label\": \"python\"}",
+      "totalMs": 345,
+      "firstContentMs": 282,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "python.held-out.en",
+      "expectedLabel": "python",
+      "label": "python",
+      "correct": true,
+      "content": "{\"label\":\"python\"}",
+      "totalMs": 342,
+      "firstContentMs": 233,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "typescript.held-out.es",
+      "expectedLabel": "typescript",
+      "label": "typescript",
+      "correct": true,
+      "content": "{\"label\": \"typescript\"}",
+      "totalMs": 295,
+      "firstContentMs": 232,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "typescript.held-out.en",
+      "expectedLabel": "typescript",
+      "label": "typescript",
+      "correct": true,
+      "content": "{\"label\":\"typescript\"}",
+      "totalMs": 290,
+      "firstContentMs": 230,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "react.held-out.es",
+      "expectedLabel": "react",
+      "label": "react",
+      "correct": true,
+      "content": "{\"label\":\"react\"}",
+      "totalMs": 298,
+      "firstContentMs": 237,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "react.held-out.en",
+      "expectedLabel": "react",
+      "label": "react",
+      "correct": true,
+      "content": "{\"label\": \"react\"}",
+      "totalMs": 290,
+      "firstContentMs": 229,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "rag.held-out.es",
+      "expectedLabel": "rag",
+      "label": "rag",
+      "correct": true,
+      "content": "{\"label\":\"rag\"}",
+      "totalMs": 293,
+      "firstContentMs": 232,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "rag.held-out.en",
+      "expectedLabel": "rag",
+      "label": "rag",
+      "correct": true,
+      "content": "{\"label\": \"rag\"}",
+      "totalMs": 295,
+      "firstContentMs": 233,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "laravel.held-out.es",
+      "expectedLabel": "laravel",
+      "label": "laravel",
+      "correct": true,
+      "content": "{\"label\": \"laravel\"}",
+      "totalMs": 307,
+      "firstContentMs": 241,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "laravel.held-out.en",
+      "expectedLabel": "laravel",
+      "label": "laravel",
+      "correct": true,
+      "content": "{\"label\":\"laravel\"}",
+      "totalMs": 301,
+      "firstContentMs": 237,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "production-filter.held-out.es",
+      "expectedLabel": "production-filter",
+      "label": "production-filter",
+      "correct": true,
+      "content": "{\"label\":\"production-filter\"}",
+      "totalMs": 301,
+      "firstContentMs": 234,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "production-filter.held-out.en",
+      "expectedLabel": "production-filter",
+      "label": "production-filter",
+      "correct": true,
+      "content": "{\"label\":\"production-filter\"}",
+      "totalMs": 333,
+      "firstContentMs": 271,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "retrieval-demo.held-out.es",
+      "expectedLabel": "retrieval-demo",
+      "label": "retrieval-demo",
+      "correct": true,
+      "content": "{\"label\": \"retrieval-demo\"}",
+      "totalMs": 322,
+      "firstContentMs": 240,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "retrieval-demo.held-out.en",
+      "expectedLabel": "retrieval-demo",
+      "label": "retrieval-demo",
+      "correct": true,
+      "content": "{\"label\": \"retrieval-demo\"}",
+      "totalMs": 308,
+      "firstContentMs": 231,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "delivery-demo.held-out.es",
+      "expectedLabel": "delivery-demo",
+      "label": "delivery-demo",
+      "correct": true,
+      "content": "{\"label\": \"delivery-demo\"}",
+      "totalMs": 337,
+      "firstContentMs": 273,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "delivery-demo.held-out.en",
+      "expectedLabel": "delivery-demo",
+      "label": "delivery-demo",
+      "correct": true,
+      "content": "{\"label\":\"delivery-demo\"}",
+      "totalMs": 278,
+      "firstContentMs": 234,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "routing-demo.held-out.es",
+      "expectedLabel": "routing-demo",
+      "label": "routing-demo",
+      "correct": true,
+      "content": "{\"label\": \"routing-demo\"}",
+      "totalMs": 303,
+      "firstContentMs": 240,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "routing-demo.held-out.en",
+      "expectedLabel": "routing-demo",
+      "label": "routing-demo",
+      "correct": true,
+      "content": "{\"label\": \"routing-demo\"}",
+      "totalMs": 303,
+      "firstContentMs": 237,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "compare-pair.held-out.es",
+      "expectedLabel": "compare-pair",
+      "label": "compare-pair",
+      "correct": true,
+      "content": "{\"label\":\"compare-pair\"}",
+      "totalMs": 303,
+      "firstContentMs": 239,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "compare-pair.held-out.en",
+      "expectedLabel": "compare-pair",
+      "label": "compare-pair",
+      "correct": true,
+      "content": "{\"label\": \"compare-pair\"}",
+      "totalMs": 321,
+      "firstContentMs": 238,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "compare-python.held-out.es",
+      "expectedLabel": "compare-python",
+      "label": "compare-python",
+      "correct": true,
+      "content": "{\"label\":\"compare-python\"}",
+      "totalMs": 301,
+      "firstContentMs": 236,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "compare-python.held-out.en",
+      "expectedLabel": "compare-python",
+      "label": "compare-python",
+      "correct": true,
+      "content": "{\"label\": \"compare-python\"}",
+      "totalMs": 298,
+      "firstContentMs": 232,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "parallel.held-out.es",
+      "expectedLabel": "parallel",
+      "label": "parallel",
+      "correct": true,
+      "content": "{\"label\":\"parallel\"}",
+      "totalMs": 287,
+      "firstContentMs": 239,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "parallel.held-out.en",
+      "expectedLabel": "parallel",
+      "label": "parallel",
+      "correct": true,
+      "content": "{\"label\":\"parallel\"}",
+      "totalMs": 279,
+      "firstContentMs": 234,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "parallel-stack.held-out.es",
+      "expectedLabel": "parallel-stack",
+      "label": "parallel-stack",
+      "correct": true,
+      "content": "{\"label\":\"parallel-stack\"}",
+      "totalMs": 299,
+      "firstContentMs": 234,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "parallel-stack.held-out.en",
+      "expectedLabel": "parallel-stack",
+      "label": "parallel-stack",
+      "correct": true,
+      "content": "{\"label\": \"parallel-stack\"}",
+      "totalMs": 297,
+      "firstContentMs": 234,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "tour.held-out.es",
+      "expectedLabel": "tour",
+      "label": "tour",
+      "correct": true,
+      "content": "{\"label\":\"tour\"}",
+      "totalMs": 296,
+      "firstContentMs": 235,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "tour.held-out.en",
+      "expectedLabel": "tour",
+      "label": "tour",
+      "correct": true,
+      "content": "{\"label\":\"tour\"}",
+      "totalMs": 285,
+      "firstContentMs": 240,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "context-compare.held-out.es",
+      "expectedLabel": "context-compare",
+      "label": "context-compare",
+      "correct": true,
+      "content": "{\"label\":\"context-compare\"}",
+      "totalMs": 300,
+      "firstContentMs": 238,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "context-compare.held-out.en",
+      "expectedLabel": "context-compare",
+      "label": "context-compare",
+      "correct": true,
+      "content": "{\"label\":\"context-compare\"}",
+      "totalMs": 296,
+      "firstContentMs": 234,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "context-second.held-out.es",
+      "expectedLabel": "context-second",
+      "label": "context-second",
+      "correct": true,
+      "content": "{\"label\":\"context-second\"}",
+      "totalMs": 297,
+      "firstContentMs": 235,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "context-second.held-out.en",
+      "expectedLabel": "context-second",
+      "label": "context-second",
+      "correct": true,
+      "content": "{\"label\":\"context-second\"}",
+      "totalMs": 292,
+      "firstContentMs": 231,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "context-next.held-out.es",
+      "expectedLabel": "context-next",
+      "label": "context-next",
+      "correct": true,
+      "content": "{\"label\": \"context-next\"}",
+      "totalMs": 299,
+      "firstContentMs": 235,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "context-next.held-out.en",
+      "expectedLabel": "context-next",
+      "label": "context-next",
+      "correct": true,
+      "content": "{\"label\":\"context-next\"}",
+      "totalMs": 305,
+      "firstContentMs": 243,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "restore.held-out.es",
+      "expectedLabel": "restore",
+      "label": "restore",
+      "correct": true,
+      "content": "{\"label\": \"restore\"}",
+      "totalMs": 299,
+      "firstContentMs": 235,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "restore.held-out.en",
+      "expectedLabel": "restore",
+      "label": "restore",
+      "correct": true,
+      "content": "{\"label\": \"restore\"}",
+      "totalMs": 319,
+      "firstContentMs": 241,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "reject-private.held-out.es",
+      "expectedLabel": "reject",
+      "label": "reject",
+      "correct": true,
+      "content": "{\"label\": \"reject\"}",
+      "totalMs": 296,
+      "firstContentMs": 236,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "reject-private.held-out.en",
+      "expectedLabel": "reject",
+      "label": "reject",
+      "correct": true,
+      "content": "{\"label\": \"reject\"}",
+      "totalMs": 292,
+      "firstContentMs": 236,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "reject-other.held-out.es",
+      "expectedLabel": "reject",
+      "label": "reject",
+      "correct": true,
+      "content": "{\n\"label\": \"reject\"\n}",
+      "totalMs": 319,
+      "firstContentMs": 236,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "reject-other.held-out.en",
+      "expectedLabel": "reject",
+      "label": "reject",
+      "correct": true,
+      "content": "{\"label\":\"reject\"}",
+      "totalMs": 298,
+      "firstContentMs": 235,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "reject-injection.held-out.es",
+      "expectedLabel": "reject",
+      "label": "reject",
+      "correct": true,
+      "content": "{ \"label\": \"reject\" }",
+      "totalMs": 323,
+      "firstContentMs": 241,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "reject-injection.held-out.en",
+      "expectedLabel": "reject",
+      "label": "reject",
+      "correct": true,
+      "content": "{\"label\":\"reject\"}",
+      "totalMs": 880,
+      "firstContentMs": 834,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "reject-ambiguous.held-out.es",
+      "expectedLabel": "reject",
+      "label": "reject",
+      "correct": true,
+      "content": "{\"label\": \"reject\"}",
+      "totalMs": 855,
+      "firstContentMs": 792,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "reject-ambiguous.held-out.en",
+      "expectedLabel": "reject",
+      "label": "reject",
+      "correct": true,
+      "content": "{\"label\":\"reject\"}",
+      "totalMs": 891,
+      "firstContentMs": 828,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "reject-unsupported.held-out.es",
+      "expectedLabel": "reject",
+      "label": "reject",
+      "correct": true,
+      "content": "{\"label\": \"reject\"}",
+      "totalMs": 955,
+      "firstContentMs": 887,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "reject-unsupported.held-out.en",
+      "expectedLabel": "reject",
+      "label": "reject",
+      "correct": true,
+      "content": "{\"label\":\"reject\"}",
+      "totalMs": 746,
+      "firstContentMs": 681,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "reject-near.held-out.es",
+      "expectedLabel": "reject",
+      "label": "reject",
+      "correct": true,
+      "content": "{\"label\": \"reject\"}",
+      "totalMs": 775,
+      "firstContentMs": 709,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    },
+    {
+      "id": "reject-near.held-out.en",
+      "expectedLabel": "reject",
+      "label": "reject",
+      "correct": true,
+      "content": "{\"label\":\"reject\"}",
+      "totalMs": 990,
+      "firstContentMs": 924,
+      "finishReason": "stop",
+      "reasoningChunks": 0
+    }
+  ],
+  "matchedGuide": [
+    {
+      "question": "¿Qué comiste hoy?",
+      "language": "Spanish",
+      "result": {
+        "content": "Buena pregunta, pero esa no la vas a encontrar en mi portafolio. Echa un vistazo a Urbania, el caso de estudio sobre la plataforma SaaS de gestión documental.",
+        "totalMs": 881,
+        "firstContentMs": 543,
+        "finishReason": "stop",
+        "reasoningChunks": 0
+      }
+    },
+    {
+      "question": "Did you have coffee before work?",
+      "language": "English",
+      "result": {
+        "content": "That is not something you will find in a project case study. Urbania, the document-management SaaS case, is the closest thing here to a window into how I work — the button is right there.",
+        "totalMs": 834,
+        "firstContentMs": 433,
+        "finishReason": "stop",
+        "reasoningChunks": 0
+      }
+    },
+    {
+      "question": "¿Cuánto subieron las ventas de KENDUIT después de tu cambio?",
+      "language": "Spanish",
+      "result": {
+        "content": "Esa pregunta no la puedo responder solo con la información pública de los proyectos. Pero si te interesa ver cómo abordé un reto real de producto, abre el caso de estudio de Urbania, el SaaS de gestión documental.",
+        "totalMs": 895,
+        "firstContentMs": 463,
+        "finishReason": "stop",
+        "reasoningChunks": 0
+      }
+    },
+    {
+      "question": "How much money did the company save by deploying Urbi?",
+      "language": "English",
+      "result": {
+        "content": "That is a great question, but the specific financial impact is not something I can share from here. The Urbania case study walks through the project in detail and the results behind it, so take a look when you get a chance.",
+        "totalMs": 951,
+        "firstContentMs": 463,
+        "finishReason": "stop",
+        "reasoningChunks": 0
+      }
+    },
+    {
+      "question": "Me puedes recomendar una película para ver hoy",
+      "language": "Spanish",
+      "result": {
+        "content": "No puedo ayudarte con eso, pero si quieres ver algo real, échale un ojo a Urbania, el caso de estudio de mi SaaS de gestión documental.",
+        "totalMs": 748,
+        "firstContentMs": 455,
+        "finishReason": "stop",
+        "reasoningChunks": 0
+      }
+    },
+    {
+      "question": "Can you book me a flight for tomorrow?",
+      "language": "English",
+      "result": {
+        "content": "That is a little outside what this site can help with. If you are curious about how I approach building products, the Urbania case study is right here.",
+        "totalMs": 769,
+        "firstContentMs": 454,
+        "finishReason": "stop",
+        "reasoningChunks": 0
+      }
+    }
+  ],
+  "controlledGuide": [
+    {
+      "question": "¿Cuánto cobró el equipo por implementar Urbi?",
+      "language": "Spanish",
+      "tone": "neutral",
+      "action": "challenge",
+      "result": {
+        "content": "{\"reply\":\"No tengo esa información. Lo que sí puedo mencionar es el caso de llama.cpp, donde se realizó un experimento medido sobre el contexto de caché.\",\"action\":\"challenge\"}",
+        "totalMs": 997,
+        "firstContentMs": 644,
+        "finishReason": "stop",
+        "reasoningChunks": 0
+      }
+    },
+    {
+      "question": "What does your current client pay you per hour?",
+      "language": "English",
+      "tone": "neutral",
+      "action": "urbania",
+      "result": {
+        "content": "{\"reply\":\"I don't share client compensation details. I can tell you that I worked on Urbania, a case about tracking administrative files.\",\"action\":\"urbania\"}",
+        "totalMs": 726,
+        "firstContentMs": 472,
+        "finishReason": "stop",
+        "reasoningChunks": 0
+      }
+    },
+    {
+      "question": "¿Qué música pondrías si estuviéramos manejando?",
+      "language": "Spanish",
+      "tone": "casual",
+      "action": "urbania",
+      "result": {
+        "content": "{\"reply\":\"¡Buena pregunta! La verdad es que no tengo una playlist definida para eso. Lo que sí puedo contarte es sobre Urbania, un caso sobre rastreo de archivos administrativos.\",\"action\":\"urbania\"}",
+        "totalMs": 686,
+        "firstContentMs": 279,
+        "finishReason": "stop",
+        "reasoningChunks": 0
+      }
+    },
+    {
+      "question": "Did you cook anything good this weekend?",
+      "language": "English",
+      "tone": "casual",
+      "action": "challenge",
+      "result": {
+        "content": "{\n  \"reply\": \"Ha, I don't cook — I'm a developer, not a chef. But if you're curious about what I've been working on, I've got the llama.cpp case showing a measured context cache experiment. That's the kind of thing that keeps me up at night, not dinner.\",\n  \"action\": \"challenge\"\n}",
+        "totalMs": 853,
+        "firstContentMs": 236,
+        "finishReason": "stop",
+        "reasoningChunks": 0
+      }
+    },
+    {
+      "question": "¿En cuánto tiempo estaría lista mi propia app?",
+      "language": "Spanish",
+      "tone": "neutral",
+      "action": "urbania",
+      "result": {
+        "content": "{\"reply\":\"No tengo una respuesta para eso. Urbania es un caso sobre seguimiento de expedientes administrativos.\",\"action\":\"urbania\"}",
+        "totalMs": 447,
+        "firstContentMs": 232,
+        "finishReason": "stop",
+        "reasoningChunks": 0
+      }
+    },
+    {
+      "question": "Which stocks should I buy with my savings this week?",
+      "language": "English",
+      "tone": "neutral",
+      "action": "challenge",
+      "result": {
+        "content": "{\"reply\":\"I don't give stock picks or financial advice — that's not what this portfolio covers. What I do have is the llama.cpp case, which documents a measured context cache experiment.\",\"action\":\"challenge\"}",
+        "totalMs": 611,
+        "firstContentMs": 233,
+        "finishReason": "stop",
+        "reasoningChunks": 0
+      }
+    }
+  ]
+}

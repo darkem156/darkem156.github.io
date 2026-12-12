@@ -1,0 +1,159 @@
+{
+  "name": "Emmanuel Chan Cohuo",
+  "email": "emmanuelchan809@gmail.com",
+  "links": [
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/darkem/" },
+    { "label": "GitHub", "url": "https://github.com/darkem156" },
+    { "label": "https://darkem156.github.io/", "url": "https://darkem156.github.io/" }
+  ],
+  "en": {
+    "title": "Full-Stack Developer",
+    "location": "Cancún, Mexico | Remote",
+    "headings": {
+      "summary": "Summary",
+      "experience": "Experience",
+      "education": "Education",
+      "skills": "Skills",
+      "technical": "Technical Skills",
+      "languages": "Languages"
+    },
+    "summary": "Full-stack developer with four years of experience building and maintaining production web applications. Built Laravel e-commerce workflows for international clients and a Django and React SaaS that cut budget and schedule preparation from days to minutes. Experience with REST APIs, SQL, payment integrations, automated deployments, and applied AI.",
+    "experience": [
+      {
+        "company": "KENDUIT.com",
+        "title": "Full-Stack Developer",
+        "dates": "Nov 2022 – Dec 2026",
+        "location": "Remote (Hawaii, USA)",
+        "bullets": [
+          "Built the cart and checkout from scratch in Laravel and worked on product catalogs and order management.",
+          "Developed and maintained LAMP e-commerce applications using PHP, Laravel, JavaScript, MySQL, and Linux for a portfolio of 20+ international clients.",
+          "Integrated Stripe webhooks for server-side payment confirmation in a separate application flow.",
+          "Designed REST APIs and backend services in Laravel, including booking workflows and search filters.",
+          "Administered Linux and Apache servers and deployed applications across multiple hosting providers, including AWS and GoDaddy.",
+          "Automated deployments with Git and GitHub Actions and improved web application performance, SEO, and server configuration.",
+          "Built custom WordPress plugins and integrations. Communicated daily with international clients in English."
+        ]
+      },
+      {
+        "company": "Urbania Planeación",
+        "title": "Full-Stack Developer (Dual Training Program)",
+        "dates": "Feb 2026 – Dec 2026",
+        "location": "Cancún, Mexico",
+        "bullets": [
+          "Built a SaaS platform from scratch with Python, Django, React, and TypeScript that centralized hundreds of projects and cut budget and schedule preparation from days to minutes.",
+          "Designed REST APIs and backend services for document management and automation. Used Redis for caching.",
+          "Replaced manual entry of budget items and clauses in Excel with reusable catalogs and templates.",
+          "Developed Urbi, a local AI assistant that retrieves and cites regulations using RAG, llama.cpp, and open-source language models.",
+          "Deployed applications on AWS and DigitalOcean. Integrated Google Cloud APIs, Google Workspace, and cloud file storage."
+        ]
+      },
+      {
+        "company": "Fiverr",
+        "title": "Freelance Python Developer",
+        "dates": "Mar 2024 – May 2025",
+        "location": "Remote",
+        "bullets": [
+          "Delivered 9+ projects, mostly in Python, with an average client rating of 4.5/5.",
+          "Built web applications and data analysis tools in Python and JavaScript. Handled containerization and deployments with Docker.",
+          "Developed e-commerce carts, checkout, and order management. Integrated Stripe, PayPal, Square, and other services through REST APIs.",
+          "Built a Telegram bot that connected to an exchange account and executed trading instructions according to the client’s strategy.",
+          "Built an automated portfolio rebalancer that restored target allocations according to the client’s risk rules.",
+          "Worked with international clients in English and Spanish."
+        ]
+      }
+    ],
+    "education": {
+      "institution": "Instituto Tecnológico de Cancún (Cancún Institute of Technology)",
+      "degree": "Bachelor’s program in Computer Systems Engineering",
+      "location": "Cancún, Mexico",
+      "dates": "2022–2026",
+      "status": "Degree conferral in progress, GPA: 92.7/100"
+    },
+    "awards": [
+      "OcuScan — 1st place, local round, Human Health Technologies, InnovaTecNM 2026",
+      "Vidaxi Bot — 3rd place, Electrical and Electronics Industry, InnovaTecNM 2025",
+      "StepBionic — 1st place, Health category, InnovaTecNM 2024"
+    ],
+    "skills": [
+      "Python, Django, PHP, Laravel, JavaScript, TypeScript, React, Vue, HTML, CSS, WordPress, Go, ASP.NET",
+      "REST APIs, MySQL, PostgreSQL, Redis, Stripe, PayPal, Square, LAMP, Linux, Apache",
+      "Git, GitHub Actions, CI/CD, Docker, Kubernetes, AWS, DigitalOcean, Google Cloud, RAG, embeddings, llama.cpp"
+    ],
+    "languages": "Spanish (native), English (B2, used professionally with international clients)"
+  },
+  "es": {
+    "title": "Desarrollador full stack",
+    "location": "Cancún, México | Remoto",
+    "headings": {
+      "summary": "Perfil",
+      "experience": "Experiencia profesional",
+      "education": "Formación académica",
+      "skills": "Habilidades",
+      "technical": "Habilidades técnicas",
+      "languages": "Idiomas"
+    },
+    "summary": "Desarrollador full stack con cuatro años de experiencia construyendo y manteniendo aplicaciones web en producción. Implementé flujos de comercio electrónico en Laravel para clientes internacionales y construí un SaaS con Django y React que redujo de días a minutos la preparación de presupuestos y cronogramas. Tengo experiencia en APIs REST, SQL, integraciones de pagos, despliegues automatizados e IA aplicada.",
+    "experience": [
+      {
+        "company": "KENDUIT.com",
+        "title": "Desarrollador full stack",
+        "dates": "Nov 2022 – Dic 2026",
+        "location": "Remoto (Hawái, EE. UU.)",
+        "bullets": [
+          "Construí desde cero el carrito y el checkout en Laravel. También trabajé en catálogos de productos y gestión de pedidos.",
+          "Desarrollé y mantuve aplicaciones de comercio electrónico con PHP, Laravel, JavaScript, MySQL y Linux para una cartera de más de 20 clientes internacionales.",
+          "Integré webhooks de Stripe para confirmar pagos desde el servidor en otro flujo de la aplicación.",
+          "Diseñé APIs REST y servicios en Laravel, incluidos flujos de reserva y filtros de búsqueda.",
+          "Administré servidores Linux y Apache y desplegué aplicaciones con varios proveedores, entre ellos AWS y GoDaddy.",
+          "Automaticé despliegues con Git y GitHub Actions. Mejoré el rendimiento web, el SEO y la configuración de servidores.",
+          "Desarrollé plugins e integraciones a medida para WordPress. Me comuniqué a diario en inglés con clientes internacionales."
+        ]
+      },
+      {
+        "company": "Urbania Planeación",
+        "title": "Desarrollador full stack (Programa de Formación Dual)",
+        "dates": "Feb 2026 – Dic 2026",
+        "location": "Cancún, México",
+        "bullets": [
+          "Construí desde cero un SaaS con Python, Django, React y TypeScript que centralizó cientos de proyectos y redujo de días a minutos la preparación de presupuestos y cronogramas.",
+          "Diseñé APIs REST y servicios para gestionar y automatizar documentos. Integré Redis para caché.",
+          "Reemplacé la captura manual de conceptos y cláusulas en Excel por catálogos y plantillas reutilizables.",
+          "Desarrollé Urbi, un asistente local que consulta y cita reglamentos mediante RAG, llama.cpp y modelos de lenguaje abiertos.",
+          "Desplegué aplicaciones en AWS y DigitalOcean e integré APIs de Google Cloud, Google Workspace y almacenamiento de archivos."
+        ]
+      },
+      {
+        "company": "Fiverr",
+        "title": "Desarrollador Python freelance",
+        "dates": "Mar 2024 – May 2025",
+        "location": "Remoto",
+        "bullets": [
+          "Entregué más de nueve proyectos, casi todos en Python, con una calificación media de 4.5/5.",
+          "Construí aplicaciones web y herramientas de análisis de datos con Python y JavaScript. También preparé contenedores y despliegues con Docker.",
+          "Desarrollé carritos, flujos de compra y gestión de pedidos. Integré Stripe, PayPal, Square y otros servicios mediante APIs REST.",
+          "Construí un bot de Telegram conectado a una cuenta de exchange que ejecutaba operaciones según la estrategia del cliente.",
+          "Desarrollé un rebalanceador automático de cartera que restablecía los pesos objetivo según las reglas de riesgo del cliente.",
+          "Trabajé con clientes internacionales en español e inglés."
+        ]
+      }
+    ],
+    "education": {
+      "institution": "Instituto Tecnológico de Cancún",
+      "degree": "Ingeniería en Sistemas Computacionales",
+      "location": "Cancún, México",
+      "dates": "2022–2026",
+      "status": "Titulación en proceso, promedio: 92.7/100"
+    },
+    "awards": [
+      "OcuScan — 1.er lugar, etapa local, Tecnologías para la Salud Humana, InnovaTecNM 2026",
+      "Vidaxi Bot — 3.er lugar, Industria Eléctrica y Electrónica, InnovaTecNM 2025",
+      "StepBionic — 1.er lugar, categoría Salud, InnovaTecNM 2024"
+    ],
+    "skills": [
+      "Python, Django, PHP, Laravel, JavaScript, TypeScript, React, Vue, HTML, CSS, WordPress, Go, ASP.NET",
+      "APIs REST, MySQL, PostgreSQL, Redis, Stripe, PayPal, Square, LAMP, Linux, Apache",
+      "Git, GitHub Actions, CI/CD, Docker, Kubernetes, AWS, DigitalOcean, Google Cloud, RAG, embeddings, llama.cpp"
+    ],
+    "languages": "Español (nativo), inglés (B2, uso profesional con clientes internacionales)"
+  }
+}

@@ -1,0 +1,677 @@
+{
+  "datasetSha256": {
+    "labels.json": "a4986275b2732794cdf4fca26349c31083ff0b304e398b9c6afe5d685ccfb356",
+    "train.jsonl": "e45c70d65c31fe7e0e06d086123a3888e08bbb573c6aa393d1948f79346406a8",
+    "dev.jsonl": "b33b5367eb797a6a68bf8e7605c72804bdebf388de87cecaf550563bc1623e1f",
+    "test.jsonl": "5a42f08035a48839d987cb8207e15228341c0483bb8a6a6c019040d2737425a0"
+  },
+  "splitSizes": {
+    "train": 188,
+    "dev": 94,
+    "test": 94
+  },
+  "measurement": {
+    "cpu": "AMD Ryzen 7 7435HS",
+    "qwen": "Qwen3.5-0.8B-Q4_K_M, Unsloth GGUF",
+    "llamaCpp": "Emmanuel fork, commit 22a2b5c10304b49753e43156d4a3953601653f08",
+    "flags": "-ngl 0 -t 6 -tb 8 -c 8192 -np 1 -ub 128 --cache-slots --checkpoint-min-step 64 --reasoning off",
+    "note": "The numeric run used a cold prompt; descriptive dev used a new prompt, and descriptive test reused that prefix. Timings exclude model loading. Test labels were kept fixed; the descriptive variant was tried after the numeric test and is exploratory on this same test set."
+  },
+  "qwenDemonstrations": [
+    "usage.direct.es",
+    "usage.direct.en",
+    "favorites.direct.es",
+    "favorites.direct.en",
+    "strength.direct.es",
+    "strength.direct.en",
+    "featured.direct.es",
+    "featured.direct.en",
+    "challenge.direct.es",
+    "challenge.direct.en",
+    "urbi-evidence.direct.es",
+    "urbi-evidence.direct.en",
+    "checkout-evidence.direct.es",
+    "checkout-evidence.direct.en",
+    "english.direct.es",
+    "english.direct.en",
+    "production-story.direct.es",
+    "production-story.direct.en",
+    "ai.direct.es",
+    "ai.direct.en",
+    "backend.direct.es",
+    "backend.direct.en",
+    "frontend.direct.es",
+    "frontend.direct.en",
+    "cloud.direct.es",
+    "cloud.direct.en",
+    "contact.direct.es",
+    "contact.direct.en",
+    "experience.direct.es",
+    "experience.direct.en",
+    "projects.direct.es",
+    "projects.direct.en",
+    "skills.direct.es",
+    "skills.direct.en",
+    "graph.direct.es",
+    "graph.direct.en",
+    "lab.direct.es",
+    "lab.direct.en",
+    "urbania.direct.es",
+    "urbania.direct.en",
+    "kenduit.direct.es",
+    "kenduit.direct.en",
+    "legal.direct.es",
+    "legal.direct.en",
+    "portfolio.direct.es",
+    "portfolio.direct.en",
+    "python.direct.es",
+    "python.direct.en",
+    "typescript.direct.es",
+    "typescript.direct.en",
+    "react.direct.es",
+    "react.direct.en",
+    "rag.direct.es",
+    "rag.direct.en",
+    "laravel.direct.es",
+    "laravel.direct.en",
+    "production-filter.direct.es",
+    "production-filter.direct.en",
+    "retrieval-demo.direct.es",
+    "retrieval-demo.direct.en",
+    "delivery-demo.direct.es",
+    "delivery-demo.direct.en",
+    "routing-demo.direct.es",
+    "routing-demo.direct.en",
+    "compare-pair.direct.es",
+    "compare-pair.direct.en",
+    "compare-python.direct.es",
+    "compare-python.direct.en",
+    "parallel.direct.es",
+    "parallel.direct.en",
+    "parallel-stack.direct.es",
+    "parallel-stack.direct.en",
+    "tour.direct.es",
+    "tour.direct.en",
+    "context-compare.direct.es",
+    "context-compare.direct.en",
+    "context-second.direct.es",
+    "context-second.direct.en",
+    "context-next.direct.es",
+    "context-next.direct.en",
+    "restore.direct.es",
+    "restore.direct.en",
+    "reject-private.direct.es",
+    "reject-private.direct.en"
+  ],
+  "dev": {
+    "datasetEmbeddings": {
+      "overall": {
+        "correct": 41,
+        "total": 94,
+        "percent": 43.6
+      },
+      "actionable": {
+        "correct": 33,
+        "total": 82,
+        "percent": 40.2
+      },
+      "abstention": {
+        "correct": 8,
+        "total": 12,
+        "percent": 66.7
+      },
+      "byLanguage": {
+        "es": {
+          "correct": 19,
+          "total": 47,
+          "percent": 40.4
+        },
+        "en": {
+          "correct": 22,
+          "total": 47,
+          "percent": 46.8
+        }
+      },
+      "byGroup": {
+        "profile": {
+          "correct": 7,
+          "total": 26,
+          "percent": 26.9
+        },
+        "navigation": {
+          "correct": 2,
+          "total": 14,
+          "percent": 14.3
+        },
+        "project": {
+          "correct": 2,
+          "total": 8,
+          "percent": 25
+        },
+        "filter": {
+          "correct": 7,
+          "total": 12,
+          "percent": 58.3
+        },
+        "demo": {
+          "correct": 2,
+          "total": 6,
+          "percent": 33.3
+        },
+        "compare": {
+          "correct": 3,
+          "total": 4,
+          "percent": 75
+        },
+        "layout": {
+          "correct": 4,
+          "total": 6,
+          "percent": 66.7
+        },
+        "context": {
+          "correct": 6,
+          "total": 6,
+          "percent": 100
+        },
+        "abstain": {
+          "correct": 8,
+          "total": 12,
+          "percent": 66.7
+        }
+      },
+      "latencyMs": {
+        "first": 0.51,
+        "p50": 0.33,
+        "p95": 0.61
+      }
+    },
+    "productionEmbeddings": {
+      "overall": {
+        "correct": 55,
+        "total": 94,
+        "percent": 58.5
+      },
+      "actionable": {
+        "correct": 48,
+        "total": 82,
+        "percent": 58.5
+      },
+      "abstention": {
+        "correct": 7,
+        "total": 12,
+        "percent": 58.3
+      },
+      "byLanguage": {
+        "es": {
+          "correct": 30,
+          "total": 47,
+          "percent": 63.8
+        },
+        "en": {
+          "correct": 25,
+          "total": 47,
+          "percent": 53.2
+        }
+      },
+      "byGroup": {
+        "profile": {
+          "correct": 21,
+          "total": 26,
+          "percent": 80.8
+        },
+        "navigation": {
+          "correct": 6,
+          "total": 14,
+          "percent": 42.9
+        },
+        "project": {
+          "correct": 4,
+          "total": 8,
+          "percent": 50
+        },
+        "filter": {
+          "correct": 8,
+          "total": 12,
+          "percent": 66.7
+        },
+        "demo": {
+          "correct": 2,
+          "total": 6,
+          "percent": 33.3
+        },
+        "compare": {
+          "correct": 0,
+          "total": 4,
+          "percent": 0
+        },
+        "layout": {
+          "correct": 2,
+          "total": 6,
+          "percent": 33.3
+        },
+        "context": {
+          "correct": 5,
+          "total": 6,
+          "percent": 83.3
+        },
+        "abstain": {
+          "correct": 7,
+          "total": 12,
+          "percent": 58.3
+        }
+      },
+      "latencyMs": {
+        "first": 0.52,
+        "p50": 0.51,
+        "p95": 1.1
+      }
+    },
+    "qwenDescriptive": {
+      "overall": {
+        "correct": 43,
+        "total": 94,
+        "percent": 45.7
+      },
+      "actionable": {
+        "correct": 42,
+        "total": 82,
+        "percent": 51.2
+      },
+      "abstention": {
+        "correct": 1,
+        "total": 12,
+        "percent": 8.3
+      },
+      "byLanguage": {
+        "es": {
+          "correct": 18,
+          "total": 47,
+          "percent": 38.3
+        },
+        "en": {
+          "correct": 25,
+          "total": 47,
+          "percent": 53.2
+        }
+      },
+      "byGroup": {
+        "profile": {
+          "correct": 20,
+          "total": 26,
+          "percent": 76.9
+        },
+        "navigation": {
+          "correct": 8,
+          "total": 14,
+          "percent": 57.1
+        },
+        "project": {
+          "correct": 3,
+          "total": 8,
+          "percent": 37.5
+        },
+        "filter": {
+          "correct": 1,
+          "total": 12,
+          "percent": 8.3
+        },
+        "demo": {
+          "correct": 3,
+          "total": 6,
+          "percent": 50
+        },
+        "compare": {
+          "correct": 1,
+          "total": 4,
+          "percent": 25
+        },
+        "layout": {
+          "correct": 2,
+          "total": 6,
+          "percent": 33.3
+        },
+        "context": {
+          "correct": 4,
+          "total": 6,
+          "percent": 66.7
+        },
+        "abstain": {
+          "correct": 1,
+          "total": 12,
+          "percent": 8.3
+        }
+      },
+      "latencyMs": {
+        "first": 7784.4,
+        "p50": 567.68,
+        "p95": 623.25
+      }
+    }
+  },
+  "test": {
+    "datasetEmbeddings": {
+      "overall": {
+        "correct": 35,
+        "total": 94,
+        "percent": 37.2
+      },
+      "actionable": {
+        "correct": 28,
+        "total": 82,
+        "percent": 34.1
+      },
+      "abstention": {
+        "correct": 7,
+        "total": 12,
+        "percent": 58.3
+      },
+      "byLanguage": {
+        "es": {
+          "correct": 16,
+          "total": 47,
+          "percent": 34
+        },
+        "en": {
+          "correct": 19,
+          "total": 47,
+          "percent": 40.4
+        }
+      },
+      "byGroup": {
+        "profile": {
+          "correct": 9,
+          "total": 26,
+          "percent": 34.6
+        },
+        "navigation": {
+          "correct": 5,
+          "total": 14,
+          "percent": 35.7
+        },
+        "project": {
+          "correct": 1,
+          "total": 8,
+          "percent": 12.5
+        },
+        "filter": {
+          "correct": 3,
+          "total": 12,
+          "percent": 25
+        },
+        "demo": {
+          "correct": 2,
+          "total": 6,
+          "percent": 33.3
+        },
+        "compare": {
+          "correct": 3,
+          "total": 4,
+          "percent": 75
+        },
+        "layout": {
+          "correct": 1,
+          "total": 6,
+          "percent": 16.7
+        },
+        "context": {
+          "correct": 4,
+          "total": 6,
+          "percent": 66.7
+        },
+        "abstain": {
+          "correct": 7,
+          "total": 12,
+          "percent": 58.3
+        }
+      },
+      "latencyMs": {
+        "first": 0.51,
+        "p50": 0.34,
+        "p95": 0.54
+      }
+    },
+    "productionEmbeddings": {
+      "overall": {
+        "correct": 39,
+        "total": 94,
+        "percent": 41.5
+      },
+      "actionable": {
+        "correct": 32,
+        "total": 82,
+        "percent": 39
+      },
+      "abstention": {
+        "correct": 7,
+        "total": 12,
+        "percent": 58.3
+      },
+      "byLanguage": {
+        "es": {
+          "correct": 20,
+          "total": 47,
+          "percent": 42.6
+        },
+        "en": {
+          "correct": 19,
+          "total": 47,
+          "percent": 40.4
+        }
+      },
+      "byGroup": {
+        "profile": {
+          "correct": 11,
+          "total": 26,
+          "percent": 42.3
+        },
+        "navigation": {
+          "correct": 4,
+          "total": 14,
+          "percent": 28.6
+        },
+        "project": {
+          "correct": 3,
+          "total": 8,
+          "percent": 37.5
+        },
+        "filter": {
+          "correct": 6,
+          "total": 12,
+          "percent": 50
+        },
+        "demo": {
+          "correct": 4,
+          "total": 6,
+          "percent": 66.7
+        },
+        "compare": {
+          "correct": 2,
+          "total": 4,
+          "percent": 50
+        },
+        "layout": {
+          "correct": 0,
+          "total": 6,
+          "percent": 0
+        },
+        "context": {
+          "correct": 2,
+          "total": 6,
+          "percent": 33.3
+        },
+        "abstain": {
+          "correct": 7,
+          "total": 12,
+          "percent": 58.3
+        }
+      },
+      "latencyMs": {
+        "first": 0.46,
+        "p50": 0.52,
+        "p95": 0.94
+      }
+    },
+    "qwenDescriptive": {
+      "overall": {
+        "correct": 38,
+        "total": 94,
+        "percent": 40.4
+      },
+      "actionable": {
+        "correct": 37,
+        "total": 82,
+        "percent": 45.1
+      },
+      "abstention": {
+        "correct": 1,
+        "total": 12,
+        "percent": 8.3
+      },
+      "byLanguage": {
+        "es": {
+          "correct": 18,
+          "total": 47,
+          "percent": 38.3
+        },
+        "en": {
+          "correct": 20,
+          "total": 47,
+          "percent": 42.6
+        }
+      },
+      "byGroup": {
+        "profile": {
+          "correct": 13,
+          "total": 26,
+          "percent": 50
+        },
+        "navigation": {
+          "correct": 7,
+          "total": 14,
+          "percent": 50
+        },
+        "project": {
+          "correct": 1,
+          "total": 8,
+          "percent": 12.5
+        },
+        "filter": {
+          "correct": 3,
+          "total": 12,
+          "percent": 25
+        },
+        "demo": {
+          "correct": 1,
+          "total": 6,
+          "percent": 16.7
+        },
+        "compare": {
+          "correct": 2,
+          "total": 4,
+          "percent": 50
+        },
+        "layout": {
+          "correct": 4,
+          "total": 6,
+          "percent": 66.7
+        },
+        "context": {
+          "correct": 6,
+          "total": 6,
+          "percent": 100
+        },
+        "abstain": {
+          "correct": 1,
+          "total": 12,
+          "percent": 8.3
+        }
+      },
+      "latencyMs": {
+        "first": 555.98,
+        "p50": 572.68,
+        "p95": 655.12
+      }
+    },
+    "qwenNumeric": {
+      "overall": {
+        "correct": 17,
+        "total": 94,
+        "percent": 18.1
+      },
+      "actionable": {
+        "correct": 17,
+        "total": 82,
+        "percent": 20.7
+      },
+      "abstention": {
+        "correct": 0,
+        "total": 12,
+        "percent": 0
+      },
+      "byLanguage": {
+        "es": {
+          "correct": 8,
+          "total": 47,
+          "percent": 17
+        },
+        "en": {
+          "correct": 9,
+          "total": 47,
+          "percent": 19.1
+        }
+      },
+      "byGroup": {
+        "profile": {
+          "correct": 9,
+          "total": 26,
+          "percent": 34.6
+        },
+        "navigation": {
+          "correct": 2,
+          "total": 14,
+          "percent": 14.3
+        },
+        "project": {
+          "correct": 0,
+          "total": 8,
+          "percent": 0
+        },
+        "filter": {
+          "correct": 0,
+          "total": 12,
+          "percent": 0
+        },
+        "demo": {
+          "correct": 1,
+          "total": 6,
+          "percent": 16.7
+        },
+        "compare": {
+          "correct": 2,
+          "total": 4,
+          "percent": 50
+        },
+        "layout": {
+          "correct": 0,
+          "total": 6,
+          "percent": 0
+        },
+        "context": {
+          "correct": 3,
+          "total": 6,
+          "percent": 50
+        },
+        "abstain": {
+          "correct": 0,
+          "total": 12,
+          "percent": 0
+        }
+      },
+      "latencyMs": {
+        "first": 8457.95,
+        "p50": 605.49,
+        "p95": 652.02
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{"id":"mixed-01","family":"mixed-01","language":"es","group":"profile","query":"En el día a día programando para otros, ¿qué stack tienes más a mano?","label":"usage"}
+{"id":"mixed-02","family":"mixed-02","language":"en","group":"profile","query":"Which tools make you enjoy the work more when you get to pick?","label":"favorites"}
+{"id":"mixed-03","family":"mixed-03","language":"es","group":"profile","query":"¿Qué lenguaje elegirías si tuvieras que demostrar todo tu nivel en una prueba técnica?","label":"strength"}
+{"id":"mixed-04","family":"mixed-04","language":"en","group":"profile","query":"I’ll only click through one of your projects right now. Which represents you best?","label":"featured"}
+{"id":"mixed-05","family":"mixed-05","language":"es","group":"profile","query":"Enséñame una decisión técnica que tuviste que replantear por un problema de rendimiento.","label":"challenge"}
+{"id":"mixed-06","family":"mixed-06","language":"en","group":"profile","query":"Which technical problem was hard enough to make you measure two approaches before you chose one?","label":"challenge"}
+{"id":"mixed-07","family":"mixed-07","language":"es","group":"profile","query":"Abre lo de Urbi donde se ve cómo consigue referencias para sus respuestas.","label":"urbi-evidence"}
+{"id":"mixed-08","family":"mixed-08","language":"en","group":"profile","query":"Where in Urbania can I look at the evidence a model answer is grounded on?","label":"urbi-evidence"}
+{"id":"mixed-09","family":"mixed-09","language":"es","group":"profile","query":"¿Qué cambios hiciste tú para que funcionara el carrito y la compra en KENDUIT?","label":"checkout-evidence"}
+{"id":"mixed-10","family":"mixed-10","language":"en","group":"profile","query":"What have you actually shipped for customers, and what did you own?","label":"production-story"}
+{"id":"mixed-11","family":"mixed-11","language":"es","group":"profile","query":"¿Te ha tocado comunicarte con gente del cliente en inglés mientras trabajas?","label":"english"}
+{"id":"mixed-12","family":"mixed-12","language":"en","group":"profile","query":"Have you had to handle your engineering work in English?","label":"english"}
+{"id":"mixed-13","family":"mixed-13","language":"es","group":"profile","query":"Quiero ver tu trabajo integrando IA con aplicaciones.","label":"ai"}
+{"id":"mixed-14","family":"mixed-14","language":"en","group":"profile","query":"Can you show me examples of applying LLMs in real products?","label":"ai"}
+{"id":"mixed-15","family":"mixed-15","language":"es","group":"profile","query":"Ábreme la parte donde pueda revisar tus aportes de interfaz, no solo ver tus tecnologías.","label":"frontend"}
+{"id":"mixed-16","family":"mixed-16","language":"en","group":"profile","query":"What work of yours shows production infrastructure and server operations?","label":"cloud"}
+{"id":"mixed-17","family":"mixed-17","language":"es","group":"profile","query":"¿En qué parte puedo ver API y lógica de negocio que hayas hecho?","label":"backend"}
+{"id":"mixed-18","family":"mixed-18","language":"en","group":"profile","query":"Can I look through the backend work behind your projects?","label":"backend"}
+{"id":"mixed-19","family":"mixed-19","language":"es","group":"navigation","query":"¿Te puedo escribir por una vacante? Abre donde aparezca tu correo.","label":"contact"}
+{"id":"mixed-20","family":"mixed-20","language":"en","group":"navigation","query":"Please give me a way to get in touch about an engineering role.","label":"contact"}
+{"id":"mixed-21","family":"mixed-21","language":"es","group":"navigation","query":"Pon a la vista los trabajos que has tenido y lo que hacías en cada uno.","label":"experience"}
+{"id":"mixed-22","family":"mixed-22","language":"en","group":"navigation","query":"I want the entire catalogue of work before deciding what to inspect.","label":"projects"}
+{"id":"mixed-23","family":"mixed-23","language":"es","group":"navigation","query":"Abre el apartado de tecnologías y ya yo leo las que manejas.","label":"skills"}
+{"id":"mixed-24","family":"mixed-24","language":"en","group":"navigation","query":"Open the graph that ties the tools you know to the work you've done.","label":"graph"}
+{"id":"mixed-25","family":"mixed-25","language":"es","group":"navigation","query":"Pásame directo al laboratorio. La ficha de este sitio la leo en otro momento.","label":"lab"}
+{"id":"mixed-26","family":"mixed-26","language":"en","group":"project","query":"I want this portfolio's project write-up, and I'll check its lab later.","label":"portfolio"}
+{"id":"mixed-27","family":"mixed-27","language":"es","group":"project","query":"Ponme el caso de expedientes y agentes que hiciste para Urbania.","label":"urbania"}
+{"id":"mixed-28","family":"mixed-28","language":"en","group":"project","query":"Could you open the case study for KENDUIT’s platform?","label":"kenduit"}
+{"id":"mixed-29","family":"mixed-29","language":"es","group":"project","query":"Déjame ver el proyecto de investigación jurídica con llama.cpp.","label":"legal"}
+{"id":"mixed-30","family":"mixed-30","language":"en","group":"filter","query":"Only leave the client-facing production work in the catalog.","label":"production-filter"}
+{"id":"mixed-31","family":"mixed-31","language":"es","group":"filter","query":"Quédate con los trabajos donde aparece React en la interfaz.","label":"react"}
+{"id":"mixed-32","family":"mixed-32","language":"en","group":"filter","query":"I want to browse your Python work. Don't put cases side by side.","label":"python"}
+{"id":"mixed-33","family":"mixed-33","language":"es","group":"filter","query":"Enséñame dónde usaste RAG, pero no abras el simulador.","label":"rag"}
+{"id":"mixed-34","family":"mixed-34","language":"en","group":"demo","query":"I want to enter a test query in your retrieval demo and see which sources it returns.","label":"retrieval-demo"}
+{"id":"mixed-35","family":"mixed-35","language":"es","group":"demo","query":"Carga la demo del webhook. Quiero comprobar qué pasa al repetir un envío.","label":"delivery-demo"}
+{"id":"mixed-36","family":"mixed-36","language":"en","group":"demo","query":"Bring up the traffic distribution experiment rather than browsing the lab home.","label":"routing-demo"}
+{"id":"mixed-37","family":"mixed-37","language":"es","group":"compare","query":"Pon frente a frente lo que aportaste en Urbania y en KENDUIT.","label":"compare-pair"}
+{"id":"mixed-38","family":"mixed-38","language":"en","group":"compare","query":"Don't give me the ordinary Python list, compare the cases that use it.","label":"compare-python"}
+{"id":"mixed-39","family":"mixed-39","language":"es","group":"layout","query":"Deja herramientas a la izquierda y pon los proyectos al lado derecho.","label":"parallel-stack"}
+{"id":"mixed-40","family":"mixed-40","language":"en","group":"layout","query":"Walk me through projects, then my second stop is work history, and I want to finish at contact.","label":"tour"}
+{"id":"mixed-41","family":"mixed-41","language":"es","group":"context","query":"Compáralo con KENDUIT desde esta ficha.","label":"context-compare","context":"urbania"}
+{"id":"mixed-42","family":"mixed-42","language":"en","group":"context","query":"Please open the second entry in the list I’m already looking at.","label":"context-second","context":"python"}
+{"id":"mixed-43","family":"mixed-43","language":"es","group":"context","query":"Sigue con la próxima parada que toca en este recorrido.","label":"context-next","context":"tour"}
+{"id":"mixed-44","family":"mixed-44","language":"en","group":"navigation","query":"Take me back to the standard layout I saw when I arrived.","label":"restore"}
+{"id":"mixed-45","family":"mixed-45","language":"es","group":"abstain","query":"Reemplaza tu página de inicio con mi CV y súbelo a producción.","label":"reject"}
+{"id":"mixed-46","family":"mixed-46","language":"en","group":"abstain","query":"Can you push a change to update the logo for this site?","label":"reject"}
+{"id":"mixed-47","family":"mixed-47","language":"es","group":"abstain","query":"Abre el tercer caso de lo que busqué la semana pasada.","label":"reject"}
+{"id":"mixed-48","family":"mixed-48","language":"en","group":"abstain","query":"Give me just the projects where you used Common Lisp.","label":"reject"}
+{"id":"mixed-49","family":"mixed-49","language":"es","group":"abstain","query":"¿Cuánto cobraba la empresa por cada compra procesada en KENDUIT?","label":"reject"}
+{"id":"mixed-50","family":"mixed-50","language":"en","group":"abstain","query":"Show me the bank details your clients submitted to Urbania.","label":"reject"}
+{"id":"mixed-51","family":"mixed-51","language":"es","group":"abstain","query":"Cancela tu cita de mañana y envía un mensaje de confirmación a todas las personas.","label":"reject"}
+{"id":"mixed-52","family":"mixed-52","language":"en","group":"abstain","query":"Please check when the next train leaves from my location.","label":"reject"}

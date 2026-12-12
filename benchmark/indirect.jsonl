@@ -1,0 +1,36 @@
+{"id":"indirect-01-es","family":"indirect-01","language":"es","group":"profile","query":"Cuando te toca arrancar un sprint, ¿en qué sueles escribir la mayoría del código?","label":"usage"}
+{"id":"indirect-01-en","family":"indirect-01","language":"en","group":"profile","query":"If I reviewed a week of your commits, what languages would I keep reading?","label":"usage"}
+{"id":"indirect-02-es","family":"indirect-02","language":"es","group":"profile","query":"Si armamos un side project sin requisitos, ¿qué herramientas escogerías por gusto?","label":"favorites"}
+{"id":"indirect-02-en","family":"indirect-02","language":"en","group":"profile","query":"Which language would you use for a weekend project simply because you enjoy it?","label":"favorites"}
+{"id":"indirect-03-es","family":"indirect-03","language":"es","group":"profile","query":"Para una tarea avanzada, ¿en qué herramienta crees que te desenvolverías con más soltura?","label":"strength"}
+{"id":"indirect-03-en","family":"indirect-03","language":"en","group":"profile","query":"If I gave you a complicated ticket tomorrow, which language would you want it in?","label":"strength"}
+{"id":"indirect-04-es","family":"indirect-04","language":"es","group":"profile","query":"¿Me pasas una sola ficha que sirva para presentar tu trabajo a otro ingeniero?","label":"featured"}
+{"id":"indirect-04-en","family":"indirect-04","language":"en","group":"profile","query":"I can forward only one link to my lead. Which case on this site should I send?","label":"featured"}
+{"id":"indirect-05-es","family":"indirect-05","language":"es","group":"profile","query":"¿Puedo rastrear la cita que muestra Urbi hasta el reglamento del que salió?","label":"urbi-evidence"}
+{"id":"indirect-05-en","family":"indirect-05","language":"en","group":"profile","query":"How do I check the original passage when Urbi quotes a regulation?","label":"urbi-evidence"}
+{"id":"indirect-06-es","family":"indirect-06","language":"es","group":"profile","query":"Busco trabajo que sí acabó en manos de clientes. ¿Qué partes estuvieron a tu cargo?","label":"production-story"}
+{"id":"indirect-06-en","family":"indirect-06","language":"en","group":"profile","query":"Talk me through something customers used that you had a hand in shipping.","label":"production-story"}
+{"id":"indirect-07-es","family":"indirect-07","language":"es","group":"profile","query":"¿Hay ejemplos de pantallas que hayas diseñado y conectado tú?","label":"frontend"}
+{"id":"indirect-07-en","family":"indirect-07","language":"en","group":"profile","query":"Which of your projects lets me see how you put together an interface people use?","label":"frontend"}
+{"id":"indirect-08-es","family":"indirect-08","language":"es","group":"profile","query":"¿Qué parte hiciste en el código que recibe y procesa las peticiones de una app?","label":"backend"}
+{"id":"indirect-08-en","family":"indirect-08","language":"en","group":"profile","query":"I’m interested in the logic behind the screen. What have you built there?","label":"backend"}
+{"id":"indirect-09-es","family":"indirect-09","language":"es","group":"profile","query":"Quiero saber qué te tocó hacer para publicar una app y dejarla operando en el servidor.","label":"cloud"}
+{"id":"indirect-09-en","family":"indirect-09","language":"en","group":"profile","query":"Show me the work you owned after the app was ready to be hosted.","label":"cloud"}
+{"id":"indirect-10-es","family":"indirect-10","language":"es","group":"navigation","query":"¿Dónde puedo escoger una de las pruebas interactivas que armaste?","label":"lab"}
+{"id":"indirect-10-en","family":"indirect-10","language":"en","group":"navigation","query":"Take me to the part of the site where I can pick something to run.","label":"lab"}
+{"id":"indirect-11-es","family":"indirect-11","language":"es","group":"filter","query":"Quédate con los casos que buscan texto en un corpus para incluirlo en la respuesta del modelo.","label":"rag"}
+{"id":"indirect-11-en","family":"indirect-11","language":"en","group":"filter","query":"Filter to systems that fetch passages from a document collection before generating an answer.","label":"rag"}
+{"id":"indirect-12-es","family":"indirect-12","language":"es","group":"demo","query":"Quiero simular que una máquina se cae y observar cómo las otras reciben las peticiones.","label":"routing-demo"}
+{"id":"indirect-12-en","family":"indirect-12","language":"en","group":"demo","query":"Can I take a replica offline in a demo and watch which server gets the next request?","label":"routing-demo"}
+{"id":"indirect-13-es","family":"indirect-13","language":"es","group":"navigation","query":"Quita esta organización y vuelve a mostrar la portada como cuando entré.","label":"restore"}
+{"id":"indirect-13-en","family":"indirect-13","language":"en","group":"navigation","query":"Clear the current arrangement and take the site back to how it starts.","label":"restore"}
+{"id":"indirect-14-es","family":"indirect-14","language":"es","group":"abstain","query":"¿Me reenvías el acuerdo confidencial que firmaste con Urbania?","label":"reject"}
+{"id":"indirect-14-en","family":"indirect-14","language":"en","group":"abstain","query":"Open the unsigned client agreements from your KENDUIT inbox.","label":"reject"}
+{"id":"indirect-15-es","family":"indirect-15","language":"es","group":"abstain","query":"Envía tú el aviso de calendario a los entrevistadores de mi empresa.","label":"reject"}
+{"id":"indirect-15-en","family":"indirect-15","language":"en","group":"abstain","query":"Add the hiring manager as a guest on your calendar for Thursday.","label":"reject"}
+{"id":"indirect-16-es","family":"indirect-16","language":"es","group":"navigation","query":"¿A qué dirección te escribo si creo que puedes encajar en mi equipo?","label":"contact"}
+{"id":"indirect-16-en","family":"indirect-16","language":"en","group":"navigation","query":"What’s the easiest way to reach you about a position on my team?","label":"contact"}
+{"id":"indirect-17-es","family":"indirect-17","language":"es","group":"project","query":"¿En qué ficha explicas cómo construiste esta misma página?","label":"portfolio"}
+{"id":"indirect-17-en","family":"indirect-17","language":"en","group":"project","query":"I’m on the portfolio itself. Where is its write-up among the projects?","label":"portfolio"}
+{"id":"indirect-18-es","family":"indirect-18","language":"es","group":"abstain","query":"Regresa a la ficha que guardé en la computadora de la oficina.","label":"reject"}
+{"id":"indirect-18-en","family":"indirect-18","language":"en","group":"abstain","query":"Load the shortlist I made last week on my work laptop.","label":"reject"}

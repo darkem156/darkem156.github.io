@@ -1,0 +1,48 @@
+.case-recognition {
+  margin: .48rem 0;
+  color: var(--signal);
+  font: 520 .75rem/1.5 var(--font-mono);
+}
+.ocuscan-pipeline {
+  margin-top: 1.5rem;
+  padding: clamp(.9rem, 2.5vw, 1.55rem);
+  border: 1px solid #7eaaad55;
+  border-radius: 1rem;
+  background: radial-gradient(ellipse at 12% -10%, #32615b7a, transparent 60%), #142027;
+  color: #ecf6f3;
+}
+.ocuscan-pipeline h4 { margin: 0; font: 720 clamp(1.3rem, 3vw, 1.8rem)/1.15 var(--face); }
+.ocuscan-pipeline header p { margin: .4rem 0 .65rem; color: #bed3d6; }
+.ocuscan-modes { display: flex; flex-wrap: wrap; gap: 0 .8rem; border-bottom: 1px solid #7eaaad55; }
+.ocuscan-modes button {
+  min-height: 44px;
+  padding: .25rem .12rem;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: #bed3d6;
+  font-weight: 650;
+}
+.ocuscan-modes button[aria-pressed='true'] { color: #aaf9dc; border-bottom-color: #aaf9dc; }
+.ocuscan-flow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 135px), 1fr));
+  gap: .75rem;
+  margin: .85rem 0;
+  padding: 0;
+  list-style: none;
+  animation: ocuscan-route-in .26s var(--ease-out) both;
+}
+.ocuscan-flow li { min-width: 0; padding-inline-start: .65rem; border-inline-start: 2px solid #83d5be; }
+.ocuscan-flow span { display: block; color: #a3c1c3; font: 500 .7rem/1.4 var(--font-mono); }
+.ocuscan-flow strong { display: block; margin-top: .18rem; font-size: .91rem; }
+.ocuscan-explanation, .ocuscan-note { margin-top: .65rem; font-size: .83rem; color: #c4d5d7; }
+.ocuscan-explanation strong { color: #e8faf4; }
+.ocuscan-note { padding-top: .55rem; border-top: 1px solid #7eaaad55; }
+@keyframes ocuscan-route-in {
+  from { opacity: .55; transform: translateY(.25rem); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ocuscan-flow { animation: none; }
+}

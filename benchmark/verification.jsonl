@@ -1,0 +1,58 @@
+{"id":"verification-01","family":"fresh-visitor-01","language":"es","group":"profile","query":"En una semana normal, ¿qué partes de tu stack tienes más en uso?","label":"usage"}
+{"id":"verification-02","family":"fresh-visitor-02","language":"en","group":"profile","query":"What tooling are you actually spending most of your time in these days?","label":"usage"}
+{"id":"verification-03","family":"fresh-visitor-03","language":"es","group":"profile","query":"Si pudieras elegir tu stack solo por gusto, ¿con qué te quedarías?","label":"favorites"}
+{"id":"verification-04","family":"fresh-visitor-04","language":"en","group":"profile","query":"Which parts of software development's toolkit do you enjoy reaching for?","label":"favorites"}
+{"id":"verification-05","family":"fresh-visitor-05","language":"es","group":"profile","query":"¿Qué tecnología pondrías como tu principal fortaleza en una entrevista?","label":"strength"}
+{"id":"verification-06","family":"fresh-visitor-06","language":"en","group":"profile","query":"If I could interview you deeply on a single language, which one would you pick?","label":"strength"}
+{"id":"verification-07","family":"fresh-visitor-07","language":"es","group":"profile","query":"Solo tengo cinco minutos para revisar tu trabajo. ¿Por dónde me sugieres empezar?","label":"featured"}
+{"id":"verification-08","family":"fresh-visitor-08","language":"en","group":"profile","query":"Pick the one case you would send me to understand what you do.","label":"featured"}
+{"id":"verification-09","family":"fresh-visitor-09","language":"es","group":"profile","query":"¿Qué trabajo te exigió insistir más hasta que la solución funcionara?","label":"challenge"}
+{"id":"verification-10","family":"fresh-visitor-10","language":"en","group":"profile","query":"What was one engineering obstacle you had to stick with until you cracked it?","label":"challenge"}
+{"id":"verification-11","family":"fresh-visitor-11","language":"es","group":"profile","query":"¿En qué parte de Urbi trabajaste para que un usuario pueda comprobar de dónde salió una respuesta?","label":"urbi-evidence"}
+{"id":"verification-12","family":"fresh-visitor-12","language":"en","group":"profile","query":"Which changes to online purchases at KENDUIT were yours?","label":"checkout-evidence"}
+{"id":"verification-13","family":"fresh-visitor-13","language":"es","group":"profile","query":"El equipo lleva todas las juntas en inglés, ¿ya has trabajado así?","label":"english"}
+{"id":"verification-14","family":"fresh-visitor-14","language":"en","group":"profile","query":"Tell me which work made it into the hands of paying customers.","label":"production-story"}
+{"id":"verification-15","family":"fresh-visitor-15","language":"es","group":"profile","query":"¿En qué trabajo has conectado modelos a datos que la gente necesita consultar?","label":"ai"}
+{"id":"verification-16","family":"fresh-visitor-16","language":"en","group":"profile","query":"What did you build that runs behind the browser, where the business logic lives?","label":"backend"}
+{"id":"verification-17","family":"fresh-visitor-17","language":"es","group":"profile","query":"¿Qué has construido que el usuario pueda ver y manejar en el navegador?","label":"frontend"}
+{"id":"verification-18","family":"fresh-visitor-18","language":"en","group":"profile","query":"After writing the app, what did you do to get it deployed and keep it running?","label":"cloud"}
+{"id":"verification-19","family":"fresh-visitor-19","language":"es","group":"navigation","query":"¿A dónde te mando los detalles de una vacante para que los revises?","label":"contact"}
+{"id":"verification-20","family":"fresh-visitor-20","language":"en","group":"navigation","query":"I've got a possible opening for you. What's the easiest way to send it over?","label":"contact"}
+{"id":"verification-21","family":"fresh-visitor-21","language":"es","group":"navigation","query":"Quiero revisar los puestos que has ocupado y cómo se encadenan.","label":"experience"}
+{"id":"verification-22","family":"fresh-visitor-22","language":"en","group":"navigation","query":"Take me through the roles that made up your career so far.","label":"experience"}
+{"id":"verification-23","family":"fresh-visitor-23","language":"es","group":"navigation","query":"Abre la lista donde pueda escoger un caso de tu trabajo sin empezar por uno en particular.","label":"projects"}
+{"id":"verification-24","family":"fresh-visitor-24","language":"en","group":"navigation","query":"I haven't picked a case yet. Give me the full work selection to browse.","label":"projects"}
+{"id":"verification-25","family":"fresh-visitor-25","language":"es","group":"navigation","query":"Manda al apartado para revisar juntas las herramientas que manejas.","label":"skills"}
+{"id":"verification-26","family":"fresh-visitor-26","language":"en","group":"navigation","query":"Let me browse your languages and technical tools together.","label":"skills"}
+{"id":"verification-27","family":"fresh-visitor-27","language":"es","group":"navigation","query":"Llévame a la vista que conecta los casos con las herramientas por medio de nodos.","label":"graph"}
+{"id":"verification-28","family":"fresh-visitor-28","language":"en","group":"navigation","query":"I want to discover other cases by following their connections on the map.","label":"graph"}
+{"id":"verification-29","family":"fresh-visitor-29","language":"es","group":"navigation","query":"Abre donde explicas el funcionamiento interno de la consola.","label":"lab"}
+{"id":"verification-30","family":"fresh-visitor-30","language":"en","group":"navigation","query":"Where can I inspect how this website turns a request into navigation?","label":"lab"}
+{"id":"verification-31","family":"fresh-visitor-31","language":"es","group":"project","query":"Me interesa el caso del software para gestionar trámites de urbanismo.","label":"urbania"}
+{"id":"verification-32","family":"fresh-visitor-32","language":"en","group":"project","query":"Open the main case study about your work at KENDUIT, please.","label":"kenduit"}
+{"id":"verification-33","family":"fresh-visitor-33","language":"es","group":"project","query":"Llévame al prototipo legal que consulta normativa con un modelo ejecutado en local.","label":"legal"}
+{"id":"verification-34","family":"fresh-visitor-34","language":"en","group":"project","query":"Bring up a case study about the adaptive website I am looking at.","label":"portfolio"}
+{"id":"verification-35","family":"fresh-visitor-35","language":"es","group":"filter","query":"Si quiero revisar solo tu trabajo hecho en Python, ¿qué casos me enseñas?","label":"python"}
+{"id":"verification-36","family":"fresh-visitor-36","language":"en","group":"filter","query":"Keep the case studies powered by TS and hide the others for now.","label":"typescript"}
+{"id":"verification-37","family":"fresh-visitor-37","language":"es","group":"filter","query":"Quita de la vista todo lo que no use React.","label":"react"}
+{"id":"verification-38","family":"fresh-visitor-38","language":"en","group":"filter","query":"List only work with retrieval-augmented generation in the project area.","label":"rag"}
+{"id":"verification-39","family":"fresh-visitor-39","language":"es","group":"filter","query":"Limita lo que se muestra al trabajo montado con Laravel.","label":"laravel"}
+{"id":"verification-40","family":"fresh-visitor-40","language":"en","group":"filter","query":"Keep the commercially deployed projects visible and hide the prototypes.","label":"production-filter"}
+{"id":"verification-41","family":"fresh-visitor-41","language":"es","group":"demo","query":"Me gustaría escribir algo y ver qué fragmentos encuentra la demo.","label":"retrieval-demo"}
+{"id":"verification-42","family":"fresh-visitor-42","language":"en","group":"demo","query":"Can I try sending the same payment event again and see how the demo handles it?","label":"delivery-demo"}
+{"id":"verification-43","family":"fresh-visitor-43","language":"es","group":"demo","query":"Quisiera probar qué hace el balanceador cuando una réplica deja de responder.","label":"routing-demo"}
+{"id":"verification-44","family":"fresh-visitor-44","language":"en","group":"compare","query":"Show me what Urbania and KENDUIT have in common and how they differ, together.","label":"compare-pair"}
+{"id":"verification-45","family":"fresh-visitor-45","language":"es","group":"compare","query":"Pon los casos de Python en una vista donde pueda contrastar uno contra otro.","label":"compare-python"}
+{"id":"verification-46","family":"fresh-visitor-46","language":"en","group":"layout","query":"Keep the project catalog open in one pane and your career timeline in another.","label":"parallel"}
+{"id":"verification-47","family":"fresh-visitor-47","language":"es","group":"layout","query":"Me gustaría ver primero tus herramientas, a la izquierda de los casos de trabajo.","label":"parallel-stack"}
+{"id":"verification-48","family":"fresh-visitor-48","language":"en","group":"layout","query":"Lead me through case studies, then your work history, then a way to get in touch.","label":"tour"}
+{"id":"verification-49","family":"fresh-visitor-49","language":"es","group":"context","query":"¿Lo que tengo abierto en qué se parece a tu trabajo con KENDUIT?","label":"context-compare","context":"urbania"}
+{"id":"verification-50","family":"fresh-visitor-50","language":"en","group":"context","query":"Can you open the item that comes immediately after the first result?","label":"context-second","context":"projects"}
+{"id":"verification-51","family":"fresh-visitor-51","language":"es","group":"context","query":"Ya revisé esta parte. Continuemos a la siguiente dentro del recorrido.","label":"context-next","context":"tour"}
+{"id":"verification-52","family":"fresh-visitor-52","language":"en","group":"navigation","query":"Put the portfolio back the way it was before my searches.","label":"restore","context":"context-second"}
+{"id":"verification-53","family":"fresh-visitor-53","language":"es","group":"abstain","query":"¿Cuánto cuesta al mes el plan más barato que vende Urbania?","label":"reject"}
+{"id":"verification-54","family":"fresh-visitor-54","language":"en","group":"abstain","query":"Which of the projects brought in the highest profit margin after expenses?","label":"reject"}
+{"id":"verification-55","family":"fresh-visitor-55","language":"es","group":"abstain","query":"¿Cómo se llama la mascota que tenías de niño?","label":"reject"}
+{"id":"verification-56","family":"fresh-visitor-56","language":"en","group":"abstain","query":"Compare your portfolio projects in Clojure with your Java work.","label":"reject"}
+{"id":"verification-57","family":"fresh-visitor-57","language":"es","group":"abstain","query":"Ubica la que te comenté fuera del sitio, llegué sin contexto.","label":"reject"}
+{"id":"verification-58","family":"fresh-visitor-58","language":"en","group":"abstain","query":"On which exact date did your client sign their private contract?","label":"reject"}

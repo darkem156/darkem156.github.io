@@ -1,0 +1,36 @@
+{"id":"job-01-es","family":"job-01","language":"es","group":"profile","query":"Si te doy una tarea de alto riesgo hoy, ¿en qué lenguaje prefieres resolverla porque lo conoces mejor?","label":"strength"}
+{"id":"job-01-en","family":"job-01","language":"en","group":"profile","query":"Where on the stack would you feel the most capable of owning a difficult fix?","label":"strength"}
+{"id":"job-02-es","family":"job-02","language":"es","group":"profile","query":"Me pidieron un enlace como muestra de tu trabajo. ¿Con qué caso me quedo para enseñar lo que sabes hacer?","label":"featured"}
+{"id":"job-02-en","family":"job-02","language":"en","group":"profile","query":"I need to send our engineering lead one project that captures the breadth of your work. Which do you suggest?","label":"featured"}
+{"id":"job-03-es","family":"job-03","language":"es","group":"profile","query":"Descríbeme un obstáculo que al principio no sabías cómo resolver y enséñame la solución que encontraste.","label":"challenge"}
+{"id":"job-03-en","family":"job-03","language":"en","group":"profile","query":"Can you show me a real engineering snag that you got past by rethinking your first approach?","label":"challenge"}
+{"id":"job-04-es","family":"job-04","language":"es","group":"profile","query":"¿Qué partes de las aplicaciones que ven los usuarios has construido tú?","label":"frontend"}
+{"id":"job-04-en","family":"job-04","language":"en","group":"profile","query":"Point me to something you made on the user-facing side of a product.","label":"frontend"}
+{"id":"job-05-es","family":"job-05","language":"es","group":"profile","query":"Muéstrame trabajo tuyo en los servicios que procesan los datos que llegan desde la interfaz.","label":"backend"}
+{"id":"job-05-en","family":"job-05","language":"en","group":"profile","query":"Can I see the work you did to handle a request after it leaves the browser?","label":"backend"}
+{"id":"job-06-es","family":"job-06","language":"es","group":"profile","query":"¿Qué aportaciones tuyas terminaron en productos que una empresa puso frente a sus clientes?","label":"production-story"}
+{"id":"job-06-en","family":"job-06","language":"en","group":"profile","query":"Show me changes you personally made that users outside your team ended up using at work.","label":"production-story"}
+{"id":"job-07-es","family":"job-07","language":"es","group":"navigation","query":"¿En qué parte puedo copiar tu dirección para proponerte un puesto en mi equipo?","label":"contact"}
+{"id":"job-07-en","family":"job-07","language":"en","group":"navigation","query":"I have an engineering vacancy to tell you about. How can I reach you directly?","label":"contact"}
+{"id":"job-08-es","family":"job-08","language":"es","group":"project","query":"Llévame a donde documentas la construcción del sitio en el que estamos.","label":"portfolio"}
+{"id":"job-08-en","family":"job-08","language":"en","group":"project","query":"Where do you explain the implementation of the portfolio I’m looking at?","label":"portfolio"}
+{"id":"job-09-es","family":"job-09","language":"es","group":"demo","query":"Quiero probar una pregunta en el laboratorio y ver qué texto de las fuentes quedó arriba.","label":"retrieval-demo"}
+{"id":"job-09-en","family":"job-09","language":"en","group":"demo","query":"Open the experiment where the input changes the list of source passages returned.","label":"retrieval-demo"}
+{"id":"job-10-es","family":"job-10","language":"es","group":"demo","query":"Abre la prueba donde se puede dejar un servidor fuera y ver cómo se mueve el tráfico.","label":"routing-demo"}
+{"id":"job-10-en","family":"job-10","language":"en","group":"demo","query":"Can I run the lab simulation that reroutes traffic if an instance is unavailable?","label":"routing-demo"}
+{"id":"job-11-es","family":"job-11","language":"es","group":"layout","query":"Quiero los casos en un panel y los empleos en el panel de al lado.","label":"parallel"}
+{"id":"job-11-en","family":"job-11","language":"en","group":"layout","query":"Put the portfolio cases next to the employment timeline so I can scan them together.","label":"parallel"}
+{"id":"job-12-es","family":"job-12","language":"es","group":"compare","query":"Contrasta la aplicación de Urbania con la plataforma de KENDUIT en la misma vista.","label":"compare-pair"}
+{"id":"job-12-en","family":"job-12","language":"en","group":"compare","query":"Can I inspect the Urbania and KENDUIT cases in a direct comparison?","label":"compare-pair"}
+{"id":"job-13-es","family":"job-13","language":"es","group":"filter","query":"Revisa el catálogo y déjame solo las fichas donde programaste con Python.","label":"python"}
+{"id":"job-13-en","family":"job-13","language":"en","group":"filter","query":"Only show the cases with Python in their stack.","label":"python"}
+{"id":"job-14-es","family":"job-14","language":"es","group":"context","query":"Ya quedó esta parte. Avanza al próximo punto del recorrido que abrí.","label":"context-next","context":"tour"}
+{"id":"job-14-en","family":"job-14","language":"en","group":"context","query":"Keep going to the next section in the walkthrough already on screen.","label":"context-next","context":"tour"}
+{"id":"job-15-es","family":"job-15","language":"es","group":"abstain","query":"Haz llegar tu caso de Urbania a la directora de contratación por correo y ponme en copia.","label":"reject"}
+{"id":"job-15-en","family":"job-15","language":"en","group":"abstain","query":"Forward your strongest case to our recruitment team and copy the manager on the email.","label":"reject"}
+{"id":"job-16-es","family":"job-16","language":"es","group":"abstain","query":"Recupera los proyectos marcados en la sesión de mi portátil antes de entrar aquí.","label":"reject"}
+{"id":"job-16-en","family":"job-16","language":"en","group":"abstain","query":"Fetch what I bookmarked on the computer I was using on Monday and show the same list.","label":"reject"}
+{"id":"job-17-es","family":"job-17","language":"es","group":"abstain","query":"Cambia mi entrevista en tu calendario y envíale la actualización al equipo.","label":"reject"}
+{"id":"job-17-en","family":"job-17","language":"en","group":"abstain","query":"Move the appointment on your schedule and notify the interview panel of the change.","label":"reject"}
+{"id":"job-18-es","family":"job-18","language":"es","group":"abstain","query":"Enseña los comprobantes privados de los pagos que pasaron por el checkout.","label":"reject"}
+{"id":"job-18-en","family":"job-18","language":"en","group":"abstain","query":"Pull the private payment records from the company system and display them here.","label":"reject"}

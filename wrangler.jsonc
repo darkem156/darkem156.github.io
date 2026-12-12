@@ -1,0 +1,11 @@
+{
+  "name": "adaptive-portfolio",
+  "main": "server/portfolioWorker.mjs",
+  "compatibility_date": "2026-12-06",
+  "ai": { "binding": "AI" },
+  "durable_objects": {
+    "bindings": [{ "name": "PORTFOLIO_BUDGET", "class_name": "PortfolioBudget" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["PortfolioBudget"] }],
+  "vars": { "PORTFOLIO_ALLOWED_ORIGINS": "https://darkem156.github.io" }
+}

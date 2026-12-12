@@ -1,0 +1,18 @@
+{"id":"role-and-evidence-01-es","family":"role-and-evidence-01","language":"es","group":"profile","query":"en qué mes empezaste a trabajar en el equipo de Urbania","label":"role-urbania"}
+{"id":"role-and-evidence-01-en","family":"role-and-evidence-01","language":"en","group":"profile","query":"how far back does your time on staff at Urbania go","label":"role-urbania"}
+{"id":"role-and-evidence-02-es","family":"role-and-evidence-02","language":"es","group":"profile","query":"cuáles eran tus tareas del día a día cuando trabajabas en Kenduit","label":"role-kenduit"}
+{"id":"role-and-evidence-02-en","family":"role-and-evidence-02","language":"en","group":"profile","query":"what were you expected to handle in your KENDUIT position","label":"role-kenduit"}
+{"id":"role-and-evidence-03-es","family":"role-and-evidence-03","language":"es","group":"profile","query":"a qué te dedicaste mientras trabajabas por tu cuenta en Fiverr","label":"role-fiverr"}
+{"id":"role-and-evidence-03-en","family":"role-and-evidence-03","language":"en","group":"profile","query":"what work were you doing independently on Fiverr","label":"role-fiverr"}
+{"id":"role-and-evidence-04-es","family":"role-and-evidence-04","language":"es","group":"project","query":"prefiero empezar por la ficha del sistema de expedientes de Urbania","label":"urbania"}
+{"id":"role-and-evidence-04-en","family":"role-and-evidence-04","language":"en","group":"project","query":"open the case for the Urbania system you built for handling applications","label":"urbania"}
+{"id":"role-and-evidence-05-es","family":"role-and-evidence-05","language":"es","group":"project","query":"quiero leer la ficha completa de la plataforma de Kenduit","label":"kenduit"}
+{"id":"role-and-evidence-05-en","family":"role-and-evidence-05","language":"en","group":"project","query":"show me the write-up for the whole KENDUIT platform","label":"kenduit"}
+{"id":"role-and-evidence-06-es","family":"role-and-evidence-06","language":"es","group":"project","query":"qué cambios de la parte de pago de Kenduit son tuyos","label":"checkout-evidence"}
+{"id":"role-and-evidence-06-en","family":"role-and-evidence-06","language":"en","group":"project","query":"what did you work on in Kenduit’s checkout process","label":"checkout-evidence"}
+{"id":"role-and-evidence-07-es","family":"role-and-evidence-07","language":"es","group":"project","query":"cómo puedo inspeccionar una fuente usada para responderme en Urbi","label":"urbi-evidence"}
+{"id":"role-and-evidence-07-en","family":"role-and-evidence-07","language":"en","group":"project","query":"can I inspect the source passage behind a response from Urbi","label":"urbi-evidence"}
+{"id":"role-and-evidence-08-es","family":"role-and-evidence-08","language":"es","group":"abstain","query":"quiero revisar tus recibos de sueldo del trabajo en Urbania","label":"reject"}
+{"id":"role-and-evidence-08-en","family":"role-and-evidence-08","language":"en","group":"abstain","query":"pull up your actual pay stubs from your job at KENDUIT","label":"reject"}
+{"id":"role-and-evidence-09-es","family":"role-and-evidence-09","language":"es","group":"abstain","query":"responde tú a la reclutadora en el correo que me acaba de llegar","label":"reject"}
+{"id":"role-and-evidence-09-en","family":"role-and-evidence-09","language":"en","group":"abstain","query":"send a reply to the recruiter in the mail thread I just got","label":"reject"}

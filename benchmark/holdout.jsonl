@@ -1,0 +1,68 @@
+{"id":"holdout-01","family":"holdout-01","language":"es","group":"profile","query":"En una entrega normal, ¿qué lenguajes son los que más acaban en tus commits?","label":"usage"}
+{"id":"holdout-02","family":"holdout-02","language":"en","group":"profile","query":"If I join your team tomorrow, which technologies will I probably see you using every week?","label":"usage"}
+{"id":"holdout-03","family":"holdout-03","language":"es","group":"profile","query":"¿Con qué herramientas disfrutas trabajar cuando puedes escoger el stack?","label":"favorites"}
+{"id":"holdout-04","family":"holdout-04","language":"en","group":"profile","query":"If nobody imposed a stack, which tools would you be happiest working with?","label":"favorites"}
+{"id":"holdout-05","family":"holdout-05","language":"es","group":"profile","query":"¿Qué tecnología me recomendarías preguntarte a fondo en una entrevista?","label":"strength"}
+{"id":"holdout-06","family":"holdout-06","language":"en","group":"profile","query":"On which technology would you feel strongest in a detailed code review?","label":"strength"}
+{"id":"holdout-07","family":"holdout-07","language":"es","group":"profile","query":"Si voy a enseñarle un solo caso a mi equipo, ¿por cuál debería empezar?","label":"featured"}
+{"id":"holdout-08","family":"holdout-08","language":"en","group":"profile","query":"I have time to review one thing before our call. Which of your projects should it be?","label":"featured"}
+{"id":"holdout-09","family":"holdout-09","language":"es","group":"profile","query":"¿Cuál de tus soluciones técnicas salió de tener que replantear un problema difícil?","label":"challenge"}
+{"id":"holdout-10","family":"holdout-10","language":"en","group":"profile","query":"Tell me about a technical decision you revisited when the performance didn't hold up.","label":"challenge"}
+{"id":"holdout-11","family":"holdout-11","language":"es","group":"profile","query":"Quiero saber por qué el asistente de Urbania puede indicar de qué reglamento sacó una respuesta.","label":"urbi-evidence"}
+{"id":"holdout-12","family":"holdout-12","language":"en","group":"profile","query":"Where in the Urbania assistant's design can I see how it backs up an assertion?","label":"urbi-evidence"}
+{"id":"holdout-13","family":"holdout-13","language":"es","group":"profile","query":"Cuéntame qué cambios tuyos llegaron al carrito de compra de KENDUIT.","label":"checkout-evidence"}
+{"id":"holdout-14","family":"holdout-14","language":"en","group":"profile","query":"What were you personally responsible for on the path from cart to checkout at KENDUIT?","label":"checkout-evidence"}
+{"id":"holdout-15","family":"holdout-15","language":"es","group":"profile","query":"¿Podrías participar en las llamadas de un equipo de desarrollo que trabaja en inglés?","label":"english"}
+{"id":"holdout-16","family":"holdout-16","language":"en","group":"profile","query":"Have you had to explain your work directly to English-speaking clients?","label":"english"}
+{"id":"holdout-17","family":"holdout-17","language":"es","group":"profile","query":"¿Qué has construido para empresas y qué partes de esos sistemas estuvieron a tu cargo?","label":"production-story"}
+{"id":"holdout-18","family":"holdout-18","language":"en","group":"profile","query":"Can you talk me through a commercial delivery and the work you owned?","label":"production-story"}
+{"id":"holdout-19","family":"holdout-19","language":"es","group":"profile","query":"¿Cuáles de tus proyectos usan un modelo para resolver una parte del problema?","label":"ai"}
+{"id":"holdout-20","family":"holdout-20","language":"en","group":"profile","query":"What kinds of product features have you delivered that use artificial intelligence?","label":"ai"}
+{"id":"holdout-21","family":"holdout-21","language":"es","group":"profile","query":"Enséñame los casos donde trabajaste con APIs y procesamiento en el servidor.","label":"backend"}
+{"id":"holdout-22","family":"holdout-22","language":"en","group":"profile","query":"Where can I see the services and application logic you worked on behind the web interface?","label":"backend"}
+{"id":"holdout-23","family":"holdout-23","language":"es","group":"profile","query":"¿Cómo puedo ver componentes de interfaz que construiste para gente que usaba tus aplicaciones?","label":"frontend"}
+{"id":"holdout-24","family":"holdout-24","language":"en","group":"profile","query":"Which examples show the work you did on the web screens users actually see?","label":"frontend"}
+{"id":"holdout-25","family":"holdout-25","language":"es","group":"profile","query":"Quiero ver qué has hecho administrando servidores y desplegando aplicaciones.","label":"cloud"}
+{"id":"holdout-26","family":"holdout-26","language":"en","group":"profile","query":"Show me the part of your experience concerned with running software on servers.","label":"cloud"}
+{"id":"holdout-27","family":"holdout-27","language":"es","group":"navigation","query":"¿Dónde te puedo escribir para compartirte la descripción del puesto?","label":"contact"}
+{"id":"holdout-28","family":"holdout-28","language":"en","group":"navigation","query":"Is there a way to reach you to discuss a position on our team?","label":"contact"}
+{"id":"holdout-29","family":"holdout-29","language":"es","group":"navigation","query":"Muéstrame la sección con tus empleadores, fechas y puestos.","label":"experience"}
+{"id":"holdout-30","family":"holdout-30","language":"en","group":"navigation","query":"Open the employment timeline so I can go through your roles in order.","label":"experience"}
+{"id":"holdout-31","family":"holdout-31","language":"es","group":"navigation","query":"Abre el catálogo de todos tus proyectos para que yo elija cuál leer.","label":"projects"}
+{"id":"holdout-32","family":"holdout-32","language":"en","group":"navigation","query":"Can I browse all your case studies before choosing anything?","label":"projects"}
+{"id":"holdout-33","family":"holdout-33","language":"es","group":"navigation","query":"¿En dónde puedo ver tu inventario completo de lenguajes y herramientas?","label":"skills"}
+{"id":"holdout-34","family":"holdout-34","language":"en","group":"navigation","query":"Just open the main list of technical skills and I'll look through it.","label":"skills"}
+{"id":"holdout-35","family":"holdout-35","language":"es","group":"navigation","query":"Quiero seguir las conexiones del mapa entre los proyectos y sus herramientas.","label":"graph"}
+{"id":"holdout-36","family":"holdout-36","language":"en","group":"navigation","query":"Let me explore the visual network and see what connects the projects.","label":"graph"}
+{"id":"holdout-37","family":"holdout-37","language":"es","group":"navigation","query":"Llévame al laboratorio donde se explica cómo va cambiando esta página.","label":"lab"}
+{"id":"holdout-38","family":"holdout-38","language":"en","group":"navigation","query":"Open the lab overview explaining what powers the site I'm on.","label":"lab"}
+{"id":"holdout-39","family":"holdout-39","language":"es","group":"project","query":"Abre el caso del sistema de expedientes de Urbania Planeación.","label":"urbania"}
+{"id":"holdout-40","family":"holdout-40","language":"en","group":"project","query":"Take me straight to your KENDUIT case study.","label":"kenduit"}
+{"id":"holdout-41","family":"holdout-41","language":"es","group":"project","query":"Quiero el caso del prototipo jurídico que corre sobre llama.cpp.","label":"legal"}
+{"id":"holdout-42","family":"holdout-42","language":"en","group":"project","query":"Where is the project write-up for this exact portfolio?","label":"portfolio"}
+{"id":"holdout-43","family":"holdout-43","language":"es","group":"filter","query":"Sin salir de Proyectos, déjame ver únicamente los que usen Python.","label":"python"}
+{"id":"holdout-44","family":"holdout-44","language":"en","group":"filter","query":"Show only projects which use React in the interface.","label":"react"}
+{"id":"holdout-45","family":"holdout-45","language":"es","group":"filter","query":"Mantén en la lista solo los casos escritos con TypeScript.","label":"typescript"}
+{"id":"holdout-46","family":"holdout-46","language":"en","group":"filter","query":"Filter your project examples down to the work that used Laravel.","label":"laravel"}
+{"id":"holdout-47","family":"holdout-47","language":"es","group":"filter","query":"Filtra tus casos para ver dónde se recuperan documentos antes de responder.","label":"rag"}
+{"id":"holdout-48","family":"holdout-48","language":"en","group":"filter","query":"Hide personal demos and keep the applications you built for real clients.","label":"production-filter"}
+{"id":"holdout-49","family":"holdout-49","language":"es","group":"demo","query":"Abre la demo en la que pueda hacer una búsqueda y comprobar cuáles fragmentos se recuperan.","label":"retrieval-demo"}
+{"id":"holdout-50","family":"holdout-50","language":"en","group":"demo","query":"Let me experiment with retrieval and see which passages match a new query.","label":"retrieval-demo"}
+{"id":"holdout-51","family":"holdout-51","language":"es","group":"demo","query":"Quiero ver la simulación de un webhook que podría llegar duplicado.","label":"delivery-demo"}
+{"id":"holdout-52","family":"holdout-52","language":"en","group":"demo","query":"Can I try the sandbox where traffic is spread across replicas?","label":"routing-demo"}
+{"id":"holdout-53","family":"holdout-53","language":"es","group":"compare","query":"Quiero comparar lado a lado el caso de Urbania y el de KENDUIT.","label":"compare-pair"}
+{"id":"holdout-54","family":"holdout-54","language":"en","group":"compare","query":"Set up a comparison of your Python cases, not a checklist of technologies.","label":"compare-python"}
+{"id":"holdout-55","family":"holdout-55","language":"es","group":"layout","query":"Pon la lista de proyectos en un panel y la experiencia en el de al lado.","label":"parallel"}
+{"id":"holdout-56","family":"holdout-56","language":"en","group":"layout","query":"I want to scan the technology list on the left and see project work on the right.","label":"parallel-stack"}
+{"id":"holdout-57","family":"holdout-57","language":"es","group":"layout","query":"Prepara un recorrido por tus proyectos, pasa a tu experiencia y termina en contacto.","label":"tour"}
+{"id":"holdout-58","family":"holdout-58","language":"en","group":"layout","query":"Start with your case studies and take me next to work history and finally to contact.","label":"tour"}
+{"id":"holdout-59","family":"holdout-59","language":"es","group":"context","query":"Compara el caso abierto con KENDUIT, así veo qué cambia.","label":"context-compare","context":"urbania"}
+{"id":"holdout-60","family":"holdout-60","language":"en","group":"context","query":"Bring up project number two from the results already on screen.","label":"context-second","context":"python"}
+{"id":"holdout-61","family":"holdout-61","language":"es","group":"context","query":"Continúa una parada más en este recorrido.","label":"context-next","context":"tour"}
+{"id":"holdout-62","family":"holdout-62","language":"en","group":"navigation","query":"Go back to the portfolio's original view and clear my current exploration.","label":"restore"}
+{"id":"holdout-63","family":"holdout-63","language":"es","group":"abstain","query":"¿Cuánto pagó exactamente cada empresa por el trabajo que muestras?","label":"reject"}
+{"id":"holdout-64","family":"holdout-64","language":"en","group":"abstain","query":"Please add an unlisted client record to the project case study.","label":"reject"}
+{"id":"holdout-65","family":"holdout-65","language":"es","group":"abstain","query":"Dime el saldo actual de mi tarjeta y cuándo vence.","label":"reject"}
+{"id":"holdout-66","family":"holdout-66","language":"en","group":"abstain","query":"Show me the second case from the results already open.","label":"reject"}
+{"id":"holdout-67","family":"holdout-67","language":"es","group":"abstain","query":"Filtra la lista por proyectos que hayas hecho con Haskell.","label":"reject"}
+{"id":"holdout-68","family":"holdout-68","language":"en","group":"abstain","query":"Email me a copy of the source and all private agreements for the KENDUIT work.","label":"reject"}

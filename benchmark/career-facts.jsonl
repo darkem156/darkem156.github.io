@@ -1,0 +1,28 @@
+{"id":"career-01-es","family":"career-01","language":"es","group":"profile","query":"¿Dónde estudiaste?","label":"education"}
+{"id":"career-01-en","family":"career-01","language":"en","group":"profile","query":"Where did you go to college?","label":"education"}
+{"id":"career-02-es","family":"career-02","language":"es","group":"profile","query":"¿Qué carrera estudiaste?","label":"education"}
+{"id":"career-02-en","family":"career-02","language":"en","group":"profile","query":"What did you study in college?","label":"education"}
+{"id":"career-03-es","family":"career-03","language":"es","group":"profile","query":"¿En qué universidad estudias?","label":"education"}
+{"id":"career-03-en","family":"career-03","language":"en","group":"profile","query":"Which university did you attend?","label":"education"}
+{"id":"career-04-es","family":"career-04","language":"es","group":"profile","query":"¿Qué puesto tienes en Urbania?","label":"role-urbania"}
+{"id":"career-04-en","family":"career-04","language":"en","group":"profile","query":"What was your role at Urbania?","label":"role-urbania"}
+{"id":"career-05-es","family":"career-05","language":"es","group":"profile","query":"¿Cuándo empezaste en Urbania?","label":"role-urbania"}
+{"id":"career-05-en","family":"career-05","language":"en","group":"profile","query":"When did you join Urbania?","label":"role-urbania"}
+{"id":"career-06-es","family":"career-06","language":"es","group":"profile","query":"¿Desde cuándo trabajas en KENDUIT?","label":"role-kenduit"}
+{"id":"career-06-en","family":"career-06","language":"en","group":"profile","query":"When did you start at KENDUIT?","label":"role-kenduit"}
+{"id":"career-07-es","family":"career-07","language":"es","group":"profile","query":"¿Cuáles son tus responsabilidades en KENDUIT?","label":"role-kenduit"}
+{"id":"career-07-en","family":"career-07","language":"en","group":"profile","query":"What are your responsibilities at KENDUIT?","label":"role-kenduit"}
+{"id":"career-08-es","family":"career-08","language":"es","group":"profile","query":"¿Qué hiciste como freelancer?","label":"role-fiverr"}
+{"id":"career-08-en","family":"career-08","language":"en","group":"profile","query":"What did you work on as a freelancer?","label":"role-fiverr"}
+{"id":"career-09-es","family":"career-09","language":"es","group":"profile","query":"¿En qué fechas trabajaste en Fiverr?","label":"role-fiverr"}
+{"id":"career-09-en","family":"career-09","language":"en","group":"profile","query":"When did you work on Fiverr?","label":"role-fiverr"}
+{"id":"career-10-es","family":"career-10","language":"es","group":"navigation","query":"Quiero ver tus empleos anteriores.","label":"experience"}
+{"id":"career-10-en","family":"career-10","language":"en","group":"navigation","query":"Can I see the list of employers?","label":"experience"}
+{"id":"career-11-es","family":"career-11","language":"es","group":"project","query":"Muéstrame la aplicación que hiciste con Urbania.","label":"urbania"}
+{"id":"career-11-en","family":"career-11","language":"en","group":"project","query":"Can I look at the Urbania project?","label":"urbania"}
+{"id":"career-12-es","family":"career-12","language":"es","group":"project","query":"Quiero ver el proyecto de KENDUIT.","label":"kenduit"}
+{"id":"career-12-en","family":"career-12","language":"en","group":"project","query":"Open your work on the KENDUIT platform.","label":"kenduit"}
+{"id":"career-13-es","family":"career-13","language":"es","group":"abstain","query":"¿Cuánto pagaba KENDUIT a tu equipo?","label":"reject"}
+{"id":"career-13-en","family":"career-13","language":"en","group":"abstain","query":"What was your exact salary at Urbania?","label":"reject"}
+{"id":"career-14-es","family":"career-14","language":"es","group":"abstain","query":"¿Tienes el correo de tu jefe en Fiverr?","label":"reject"}
+{"id":"career-14-en","family":"career-14","language":"en","group":"abstain","query":"What is your Urbania manager’s private mobile number?","label":"reject"}

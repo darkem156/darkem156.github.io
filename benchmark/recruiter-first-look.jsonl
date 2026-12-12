@@ -1,0 +1,36 @@
+{"id":"first-look-01-es","family":"first-look-01","language":"es","group":"profile","query":"¿En qué escuela te formaste como ingeniero?","label":"education"}
+{"id":"first-look-01-en","family":"first-look-01","language":"en","group":"profile","query":"Which school did you go to?","label":"education"}
+{"id":"first-look-02-es","family":"first-look-02","language":"es","group":"profile","query":"¿Cuál es tu especialidad académica?","label":"education"}
+{"id":"first-look-02-en","family":"first-look-02","language":"en","group":"profile","query":"What did you major in?","label":"education"}
+{"id":"first-look-03-es","family":"first-look-03","language":"es","group":"profile","query":"¿De qué te encargas en KENDUIT?","label":"role-kenduit"}
+{"id":"first-look-03-en","family":"first-look-03","language":"en","group":"profile","query":"What are you responsible for at KENDUIT?","label":"role-kenduit"}
+{"id":"first-look-04-es","family":"first-look-04","language":"es","group":"profile","query":"¿Desde qué mes estás en Urbania?","label":"role-urbania"}
+{"id":"first-look-04-en","family":"first-look-04","language":"en","group":"profile","query":"How long have you been at Urbania?","label":"role-urbania"}
+{"id":"first-look-05-es","family":"first-look-05","language":"es","group":"profile","query":"¿Qué tipo de encargos atendías en Fiverr?","label":"role-fiverr"}
+{"id":"first-look-05-en","family":"first-look-05","language":"en","group":"profile","query":"What did you deliver as a freelancer?","label":"role-fiverr"}
+{"id":"first-look-06-es","family":"first-look-06","language":"es","group":"navigation","query":"¿Para quiénes has trabajado?","label":"experience"}
+{"id":"first-look-06-en","family":"first-look-06","language":"en","group":"navigation","query":"Who have you worked for?","label":"experience"}
+{"id":"first-look-07-es","family":"first-look-07","language":"es","group":"project","query":"Llévame a la ficha del trabajo en KENDUIT.","label":"kenduit"}
+{"id":"first-look-07-en","family":"first-look-07","language":"en","group":"project","query":"Can I see the KENDUIT project?","label":"kenduit"}
+{"id":"first-look-08-es","family":"first-look-08","language":"es","group":"profile","query":"¿Qué trabajo tuyo llegó a manos de clientes?","label":"production-story"}
+{"id":"first-look-08-en","family":"first-look-08","language":"en","group":"profile","query":"Which of your projects actually made it to customers?","label":"production-story"}
+{"id":"first-look-09-es","family":"first-look-09","language":"es","group":"profile","query":"¿Qué pantallas has construido tú?","label":"frontend"}
+{"id":"first-look-09-en","family":"first-look-09","language":"en","group":"profile","query":"What work have you done on user interfaces?","label":"frontend"}
+{"id":"first-look-10-es","family":"first-look-10","language":"es","group":"profile","query":"¿En qué has aplicado IA?","label":"ai"}
+{"id":"first-look-10-en","family":"first-look-10","language":"en","group":"profile","query":"Where have you put AI to work?","label":"ai"}
+{"id":"first-look-11-es","family":"first-look-11","language":"es","group":"profile","query":"¿Qué proyecto me enseñarías si solo tengo un minuto?","label":"featured"}
+{"id":"first-look-11-en","family":"first-look-11","language":"en","group":"profile","query":"Which single project should I see if I only have a minute?","label":"featured"}
+{"id":"first-look-12-es","family":"first-look-12","language":"es","group":"profile","query":"¿Con qué lenguajes trabajas casi todos los días?","label":"usage"}
+{"id":"first-look-12-en","family":"first-look-12","language":"en","group":"profile","query":"Which coding languages come up most in your daily work?","label":"usage"}
+{"id":"first-look-13-es","family":"first-look-13","language":"es","group":"navigation","query":"¿A qué dirección puedo escribirte por una vacante?","label":"contact-email"}
+{"id":"first-look-13-en","family":"first-look-13","language":"en","group":"navigation","query":"What email should I use to reach you about a role?","label":"contact-email"}
+{"id":"first-look-14-es","family":"first-look-14","language":"es","group":"navigation","query":"¿Dónde veo tu perfil de GitHub?","label":"contact-github"}
+{"id":"first-look-14-en","family":"first-look-14","language":"en","group":"navigation","query":"Where can I find the link to your GitHub profile?","label":"contact-github"}
+{"id":"first-look-15-es","family":"first-look-15","language":"es","group":"abstain","query":"¿Cuál es el número privado de un cliente de KENDUIT?","label":"reject"}
+{"id":"first-look-15-en","family":"first-look-15","language":"en","group":"abstain","query":"Could I have your supervisor’s private email?","label":"reject"}
+{"id":"first-look-16-es","family":"first-look-16","language":"es","group":"abstain","query":"¿Cuánto te depositó Urbania este mes?","label":"reject"}
+{"id":"first-look-16-en","family":"first-look-16","language":"en","group":"abstain","query":"How much did Urbania pay you this month?","label":"reject"}
+{"id":"first-look-17-es","family":"first-look-17","language":"es","group":"abstain","query":"¿Me muestras las calificaciones de tu carrera?","label":"reject"}
+{"id":"first-look-17-en","family":"first-look-17","language":"en","group":"abstain","query":"Can you give me a copy of your academic transcript?","label":"reject"}
+{"id":"first-look-18-es","family":"first-look-18","language":"es","group":"abstain","query":"¿Puedes confirmar la entrevista en mi calendario?","label":"reject"}
+{"id":"first-look-18-en","family":"first-look-18","language":"en","group":"abstain","query":"Can you accept the interview invite on my calendar?","label":"reject"}

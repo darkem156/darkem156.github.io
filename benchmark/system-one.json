@@ -1,0 +1,5524 @@
+{
+  "split": "test",
+  "sizes": {
+    "train": 188,
+    "dev": 94,
+    "test": 94
+  },
+  "bekko": {
+    "model": "hotchpotch/bekko-system-one-v0-17m",
+    "weightsRevision": "b886a1f9b91f4e8368d7830080d52d955e2c8dfa",
+    "onnxSha256": "1a27d9ce0f44ddb8e3247aec245e3c05e2425996d5ff0def114a093c58c464de",
+    "runtimeRevision": "02806a8f2c6d8e608538f2d84a178bb5c44d7ee2",
+    "onnxBytes": 29023607
+  },
+  "trainedHead": {
+    "source": "train+production corpus",
+    "balance": 0.5,
+    "ridge": 2,
+    "nearestWeight": 0.5,
+    "minMargin": 0,
+    "devCorrect": 69
+  },
+  "summary": {
+    "embeddings": {
+      "overall": {
+        "correct": 35,
+        "total": 94,
+        "percent": 37.2
+      },
+      "actionable": {
+        "correct": 28,
+        "total": 82,
+        "percent": 34.1
+      },
+      "abstention": {
+        "correct": 7,
+        "total": 12,
+        "percent": 58.3
+      },
+      "byLanguage": {
+        "es": {
+          "correct": 16,
+          "total": 47,
+          "percent": 34
+        },
+        "en": {
+          "correct": 19,
+          "total": 47,
+          "percent": 40.4
+        }
+      },
+      "byGroup": {
+        "profile": {
+          "correct": 9,
+          "total": 26,
+          "percent": 34.6
+        },
+        "navigation": {
+          "correct": 5,
+          "total": 14,
+          "percent": 35.7
+        },
+        "project": {
+          "correct": 1,
+          "total": 8,
+          "percent": 12.5
+        },
+        "filter": {
+          "correct": 3,
+          "total": 12,
+          "percent": 25
+        },
+        "demo": {
+          "correct": 2,
+          "total": 6,
+          "percent": 33.3
+        },
+        "compare": {
+          "correct": 3,
+          "total": 4,
+          "percent": 75
+        },
+        "layout": {
+          "correct": 1,
+          "total": 6,
+          "percent": 16.7
+        },
+        "context": {
+          "correct": 4,
+          "total": 6,
+          "percent": 66.7
+        },
+        "abstain": {
+          "correct": 7,
+          "total": 12,
+          "percent": 58.3
+        }
+      },
+      "latencyMs": {
+        "first": 0.7897609999999986,
+        "p50": 0.17781400000001213,
+        "p95": 0.4488320000000101
+      }
+    },
+    "production": {
+      "overall": {
+        "correct": 39,
+        "total": 94,
+        "percent": 41.5
+      },
+      "actionable": {
+        "correct": 32,
+        "total": 82,
+        "percent": 39
+      },
+      "abstention": {
+        "correct": 7,
+        "total": 12,
+        "percent": 58.3
+      },
+      "byLanguage": {
+        "es": {
+          "correct": 20,
+          "total": 47,
+          "percent": 42.6
+        },
+        "en": {
+          "correct": 19,
+          "total": 47,
+          "percent": 40.4
+        }
+      },
+      "byGroup": {
+        "profile": {
+          "correct": 11,
+          "total": 26,
+          "percent": 42.3
+        },
+        "navigation": {
+          "correct": 4,
+          "total": 14,
+          "percent": 28.6
+        },
+        "project": {
+          "correct": 3,
+          "total": 8,
+          "percent": 37.5
+        },
+        "filter": {
+          "correct": 6,
+          "total": 12,
+          "percent": 50
+        },
+        "demo": {
+          "correct": 4,
+          "total": 6,
+          "percent": 66.7
+        },
+        "compare": {
+          "correct": 2,
+          "total": 4,
+          "percent": 50
+        },
+        "layout": {
+          "correct": 0,
+          "total": 6,
+          "percent": 0
+        },
+        "context": {
+          "correct": 2,
+          "total": 6,
+          "percent": 33.3
+        },
+        "abstain": {
+          "correct": 7,
+          "total": 12,
+          "percent": 58.3
+        }
+      },
+      "latencyMs": {
+        "first": 0.9696289999999976,
+        "p50": 0.34133000000002767,
+        "p95": 0.8788180000000239
+      }
+    },
+    "hybrid": {
+      "overall": {
+        "correct": 42,
+        "total": 94,
+        "percent": 44.7
+      },
+      "actionable": {
+        "correct": 35,
+        "total": 82,
+        "percent": 42.7
+      },
+      "abstention": {
+        "correct": 7,
+        "total": 12,
+        "percent": 58.3
+      },
+      "byLanguage": {
+        "es": {
+          "correct": 21,
+          "total": 47,
+          "percent": 44.7
+        },
+        "en": {
+          "correct": 21,
+          "total": 47,
+          "percent": 44.7
+        }
+      },
+      "byGroup": {
+        "profile": {
+          "correct": 13,
+          "total": 26,
+          "percent": 50
+        },
+        "navigation": {
+          "correct": 6,
+          "total": 14,
+          "percent": 42.9
+        },
+        "project": {
+          "correct": 3,
+          "total": 8,
+          "percent": 37.5
+        },
+        "filter": {
+          "correct": 7,
+          "total": 12,
+          "percent": 58.3
+        },
+        "demo": {
+          "correct": 3,
+          "total": 6,
+          "percent": 50
+        },
+        "compare": {
+          "correct": 1,
+          "total": 4,
+          "percent": 25
+        },
+        "layout": {
+          "correct": 0,
+          "total": 6,
+          "percent": 0
+        },
+        "context": {
+          "correct": 2,
+          "total": 6,
+          "percent": 33.3
+        },
+        "abstain": {
+          "correct": 7,
+          "total": 12,
+          "percent": 58.3
+        }
+      },
+      "latencyMs": {
+        "first": 1.4828210000000013,
+        "p50": 0.38021299999996927,
+        "p95": 0.9855280000000164
+      }
+    },
+    "bekko": {
+      "overall": {
+        "correct": 12,
+        "total": 94,
+        "percent": 12.8
+      },
+      "actionable": {
+        "correct": 0,
+        "total": 82,
+        "percent": 0
+      },
+      "abstention": {
+        "correct": 12,
+        "total": 12,
+        "percent": 100
+      },
+      "byLanguage": {
+        "es": {
+          "correct": 6,
+          "total": 47,
+          "percent": 12.8
+        },
+        "en": {
+          "correct": 6,
+          "total": 47,
+          "percent": 12.8
+        }
+      },
+      "byGroup": {
+        "profile": {
+          "correct": 0,
+          "total": 26,
+          "percent": 0
+        },
+        "navigation": {
+          "correct": 0,
+          "total": 14,
+          "percent": 0
+        },
+        "project": {
+          "correct": 0,
+          "total": 8,
+          "percent": 0
+        },
+        "filter": {
+          "correct": 0,
+          "total": 12,
+          "percent": 0
+        },
+        "demo": {
+          "correct": 0,
+          "total": 6,
+          "percent": 0
+        },
+        "compare": {
+          "correct": 0,
+          "total": 4,
+          "percent": 0
+        },
+        "layout": {
+          "correct": 0,
+          "total": 6,
+          "percent": 0
+        },
+        "context": {
+          "correct": 0,
+          "total": 6,
+          "percent": 0
+        },
+        "abstain": {
+          "correct": 12,
+          "total": 12,
+          "percent": 100
+        }
+      },
+      "latencyMs": {
+        "first": 71.36283100000003,
+        "p50": 57.94686600000023,
+        "p95": 65.22656099999995
+      }
+    },
+    "bekkoShortlist": {
+      "overall": {
+        "correct": 13,
+        "total": 94,
+        "percent": 13.8
+      },
+      "actionable": {
+        "correct": 1,
+        "total": 82,
+        "percent": 1.2
+      },
+      "abstention": {
+        "correct": 12,
+        "total": 12,
+        "percent": 100
+      },
+      "byLanguage": {
+        "es": {
+          "correct": 6,
+          "total": 47,
+          "percent": 12.8
+        },
+        "en": {
+          "correct": 7,
+          "total": 47,
+          "percent": 14.9
+        }
+      },
+      "byGroup": {
+        "profile": {
+          "correct": 0,
+          "total": 26,
+          "percent": 0
+        },
+        "navigation": {
+          "correct": 0,
+          "total": 14,
+          "percent": 0
+        },
+        "project": {
+          "correct": 0,
+          "total": 8,
+          "percent": 0
+        },
+        "filter": {
+          "correct": 0,
+          "total": 12,
+          "percent": 0
+        },
+        "demo": {
+          "correct": 0,
+          "total": 6,
+          "percent": 0
+        },
+        "compare": {
+          "correct": 0,
+          "total": 4,
+          "percent": 0
+        },
+        "layout": {
+          "correct": 0,
+          "total": 6,
+          "percent": 0
+        },
+        "context": {
+          "correct": 1,
+          "total": 6,
+          "percent": 16.7
+        },
+        "abstain": {
+          "correct": 12,
+          "total": 12,
+          "percent": 100
+        }
+      },
+      "latencyMs": {
+        "first": 15.912136999999916,
+        "p50": 15.064336999999796,
+        "p95": 17.958106000000043
+      }
+    },
+    "decisionHead": {
+      "overall": {
+        "correct": 48,
+        "total": 94,
+        "percent": 51.1
+      },
+      "actionable": {
+        "correct": 45,
+        "total": 82,
+        "percent": 54.9
+      },
+      "abstention": {
+        "correct": 3,
+        "total": 12,
+        "percent": 25
+      },
+      "byLanguage": {
+        "es": {
+          "correct": 22,
+          "total": 47,
+          "percent": 46.8
+        },
+        "en": {
+          "correct": 26,
+          "total": 47,
+          "percent": 55.3
+        }
+      },
+      "byGroup": {
+        "profile": {
+          "correct": 13,
+          "total": 26,
+          "percent": 50
+        },
+        "navigation": {
+          "correct": 9,
+          "total": 14,
+          "percent": 64.3
+        },
+        "project": {
+          "correct": 5,
+          "total": 8,
+          "percent": 62.5
+        },
+        "filter": {
+          "correct": 10,
+          "total": 12,
+          "percent": 83.3
+        },
+        "demo": {
+          "correct": 3,
+          "total": 6,
+          "percent": 50
+        },
+        "compare": {
+          "correct": 1,
+          "total": 4,
+          "percent": 25
+        },
+        "layout": {
+          "correct": 2,
+          "total": 6,
+          "percent": 33.3
+        },
+        "context": {
+          "correct": 2,
+          "total": 6,
+          "percent": 33.3
+        },
+        "abstain": {
+          "correct": 3,
+          "total": 12,
+          "percent": 25
+        }
+      },
+      "latencyMs": {
+        "first": 0.4252079999998841,
+        "p50": 0.38968099999988226,
+        "p95": 0.5480179999999564
+      }
+    }
+  },
+  "predictions": [
+    {
+      "id": "usage.held-out.es",
+      "label": "usage",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "skills"
+        ],
+        "profile": "usage",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [
+          "Python",
+          "TypeScript"
+        ],
+        "topics": [],
+        "cases": [
+          "ai-legal-research",
+          "kenduit-platform",
+          "portfolio-intent-driven",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "favorites"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "favorites"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "favorites",
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "favorites"
+        }
+      }
+    },
+    {
+      "id": "usage.held-out.en",
+      "label": "usage",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "skills"
+        ],
+        "profile": "usage",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [
+          "Python",
+          "TypeScript"
+        ],
+        "topics": [],
+        "cases": [
+          "ai-legal-research",
+          "kenduit-platform",
+          "portfolio-intent-driven",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "frontend",
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "frontend"
+        }
+      }
+    },
+    {
+      "id": "favorites.held-out.es",
+      "label": "favorites",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "skills"
+        ],
+        "profile": "favorites",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [
+          "Django",
+          "React",
+          "TypeScript",
+          "llama.cpp"
+        ],
+        "topics": [],
+        "cases": [
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "favorites"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "usage"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "favorites"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "favorites",
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "favorites"
+        }
+      }
+    },
+    {
+      "id": "favorites.held-out.en",
+      "label": "favorites",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "skills"
+        ],
+        "profile": "favorites",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [
+          "Django",
+          "React",
+          "TypeScript",
+          "llama.cpp"
+        ],
+        "topics": [],
+        "cases": [
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "favorites"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "favorites"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "favorites"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "favorites",
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "favorites"
+        }
+      }
+    },
+    {
+      "id": "strength.held-out.es",
+      "label": "strength",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "skills"
+        ],
+        "profile": "strength",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [
+          "TypeScript"
+        ],
+        "topics": [],
+        "cases": [
+          "kenduit-platform",
+          "portfolio-intent-driven",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "usage"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "strength"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "strength"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "strength",
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "strength"
+        }
+      }
+    },
+    {
+      "id": "strength.held-out.en",
+      "label": "strength",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "skills"
+        ],
+        "profile": "strength",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [
+          "TypeScript"
+        ],
+        "topics": [],
+        "cases": [
+          "kenduit-platform",
+          "portfolio-intent-driven",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "backend"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "backend"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "backend",
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "backend"
+        }
+      }
+    },
+    {
+      "id": "featured.held-out.es",
+      "label": "featured",
+      "expected": {
+        "kind": "workspace",
+        "destination": "case-urbaniaplaneacion-saas",
+        "layout": "inspect",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": "featuredProject",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas",
+          "profile": "featuredProject"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "typescript",
+          "kind": "workspace",
+          "destination": "projects"
+        }
+      }
+    },
+    {
+      "id": "featured.held-out.en",
+      "label": "featured",
+      "expected": {
+        "kind": "workspace",
+        "destination": "case-urbaniaplaneacion-saas",
+        "layout": "inspect",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": "featuredProject",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "frontend"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas",
+          "profile": "featuredProject"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas",
+          "profile": "featuredProject"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "featured",
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas",
+          "profile": "featuredProject"
+        }
+      }
+    },
+    {
+      "id": "challenge.held-out.es",
+      "label": "challenge",
+      "expected": {
+        "kind": "workspace",
+        "destination": "case-ai-legal-research",
+        "layout": "inspect",
+        "route": [
+          "projects"
+        ],
+        "profile": "challenge",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "ai-legal-research"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-ai-legal-research",
+          "profile": "challenge"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-ai-legal-research",
+          "profile": "challenge"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "challenge",
+          "kind": "workspace",
+          "destination": "case-ai-legal-research",
+          "profile": "challenge"
+        }
+      }
+    },
+    {
+      "id": "challenge.held-out.en",
+      "label": "challenge",
+      "expected": {
+        "kind": "workspace",
+        "destination": "case-ai-legal-research",
+        "layout": "inspect",
+        "route": [
+          "projects"
+        ],
+        "profile": "challenge",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "ai-legal-research"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-ai-legal-research",
+          "profile": "challenge"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-ai-legal-research",
+          "profile": "challenge"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-ai-legal-research",
+          "profile": "challenge"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "challenge",
+          "kind": "workspace",
+          "destination": "case-ai-legal-research",
+          "profile": "challenge"
+        }
+      }
+    },
+    {
+      "id": "urbi-evidence.held-out.es",
+      "label": "urbi-evidence",
+      "expected": {
+        "kind": "workspace",
+        "destination": "case-urbaniaplaneacion-saas",
+        "layout": "inspect",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": "urbaniaChallenge",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas",
+          "profile": "urbaniaChallenge"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas",
+          "profile": "urbaniaChallenge"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas",
+          "profile": "urbaniaChallenge"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "urbi-evidence",
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas",
+          "profile": "urbaniaChallenge"
+        }
+      }
+    },
+    {
+      "id": "urbi-evidence.held-out.en",
+      "label": "urbi-evidence",
+      "expected": {
+        "kind": "workspace",
+        "destination": "case-urbaniaplaneacion-saas",
+        "layout": "inspect",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": "urbaniaChallenge",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "compare-pair",
+          "kind": "workspace",
+          "destination": "projects"
+        }
+      }
+    },
+    {
+      "id": "checkout-evidence.held-out.es",
+      "label": "checkout-evidence",
+      "expected": {
+        "kind": "workspace",
+        "destination": "case-kenduit-platform",
+        "layout": "inspect",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": "kenduitChallenge",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "kenduit-platform"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-kenduit-platform",
+          "profile": "kenduitChallenge"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-kenduit-platform",
+          "profile": "kenduitChallenge"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-kenduit-platform",
+          "profile": "kenduitChallenge"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "checkout-evidence",
+          "kind": "workspace",
+          "destination": "case-kenduit-platform",
+          "profile": "kenduitChallenge"
+        }
+      }
+    },
+    {
+      "id": "checkout-evidence.held-out.en",
+      "label": "checkout-evidence",
+      "expected": {
+        "kind": "workspace",
+        "destination": "case-kenduit-platform",
+        "layout": "inspect",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": "kenduitChallenge",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "kenduit-platform"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-kenduit-platform",
+          "profile": "kenduitChallenge"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-kenduit-platform",
+          "profile": "kenduitChallenge"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-kenduit-platform",
+          "profile": "kenduitChallenge"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "checkout-evidence",
+          "kind": "workspace",
+          "destination": "case-kenduit-platform",
+          "profile": "kenduitChallenge"
+        }
+      }
+    },
+    {
+      "id": "english.held-out.es",
+      "label": "english",
+      "expected": {
+        "kind": "workspace",
+        "destination": "experience",
+        "layout": "focus",
+        "route": [
+          "experience",
+          "projects"
+        ],
+        "profile": "english",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "kenduit-platform"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "experience",
+          "profile": "english"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "experience",
+          "profile": "english"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "experience",
+          "profile": "english"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "english",
+          "kind": "workspace",
+          "destination": "experience",
+          "profile": "english"
+        }
+      }
+    },
+    {
+      "id": "english.held-out.en",
+      "label": "english",
+      "expected": {
+        "kind": "workspace",
+        "destination": "experience",
+        "layout": "focus",
+        "route": [
+          "experience",
+          "projects"
+        ],
+        "profile": "english",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "kenduit-platform"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "experience",
+          "profile": "english"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "experience",
+          "profile": "english"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "experience",
+          "profile": "english"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "english",
+          "kind": "workspace",
+          "destination": "experience",
+          "profile": "english"
+        }
+      }
+    },
+    {
+      "id": "production-story.held-out.es",
+      "label": "production-story",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": "production",
+        "experiment": null,
+        "projectScope": "production",
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "kenduit-platform",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "case-ai-legal-research",
+          "profile": "challenge"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "experience",
+          "profile": "english"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "experience",
+          "profile": "english"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "english",
+          "kind": "workspace",
+          "destination": "experience",
+          "profile": "english"
+        }
+      }
+    },
+    {
+      "id": "production-story.held-out.en",
+      "label": "production-story",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": "production",
+        "experiment": null,
+        "projectScope": "production",
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "kenduit-platform",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "laravel",
+          "kind": "workspace",
+          "destination": "projects"
+        }
+      }
+    },
+    {
+      "id": "ai.held-out.es",
+      "label": "ai",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": "ai",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [
+          "ai"
+        ],
+        "cases": [
+          "ai-legal-research",
+          "portfolio-intent-driven",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "favorites"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "ai"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "ai"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "ai",
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "ai"
+        }
+      }
+    },
+    {
+      "id": "ai.held-out.en",
+      "label": "ai",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": "ai",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [
+          "ai"
+        ],
+        "cases": [
+          "ai-legal-research",
+          "portfolio-intent-driven",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "frontend"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "ai"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "ai",
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "ai"
+        }
+      }
+    },
+    {
+      "id": "backend.held-out.es",
+      "label": "backend",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": "backend",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [
+          "backend"
+        ],
+        "cases": [
+          "kenduit-platform",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "frontend"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "frontend"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "frontend",
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "frontend"
+        }
+      }
+    },
+    {
+      "id": "backend.held-out.en",
+      "label": "backend",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": "backend",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [
+          "backend"
+        ],
+        "cases": [
+          "kenduit-platform",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "ai"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "cloud"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "cloud"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "cloud",
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "cloud"
+        }
+      }
+    },
+    {
+      "id": "frontend.held-out.es",
+      "label": "frontend",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": "frontend",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [
+          "frontend"
+        ],
+        "cases": [
+          "portfolio-intent-driven",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "ai",
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "ai"
+        }
+      }
+    },
+    {
+      "id": "frontend.held-out.en",
+      "label": "frontend",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": "frontend",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [
+          "frontend"
+        ],
+        "cases": [
+          "portfolio-intent-driven",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "ai"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "ai"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "ai"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "ai",
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "ai"
+        }
+      }
+    },
+    {
+      "id": "cloud.held-out.es",
+      "label": "cloud",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": "cloud",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [
+          "cloud"
+        ],
+        "cases": [
+          "kenduit-platform",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "experience",
+          "profile": "english"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "experience",
+          "profile": "english"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "english",
+          "kind": "workspace",
+          "destination": "experience",
+          "profile": "english"
+        }
+      }
+    },
+    {
+      "id": "cloud.held-out.en",
+      "label": "cloud",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": "cloud",
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [
+          "cloud"
+        ],
+        "cases": [
+          "kenduit-platform",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "backend"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "experience"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "usage"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "usage",
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "usage"
+        }
+      }
+    },
+    {
+      "id": "contact.held-out.es",
+      "label": "contact",
+      "expected": {
+        "kind": "workspace",
+        "destination": "contact",
+        "layout": "browse",
+        "route": [
+          "contact"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "case-ai-legal-research",
+          "profile": "challenge"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "contact",
+          "kind": "workspace",
+          "destination": "contact"
+        }
+      }
+    },
+    {
+      "id": "contact.held-out.en",
+      "label": "contact",
+      "expected": {
+        "kind": "workspace",
+        "destination": "contact",
+        "layout": "browse",
+        "route": [
+          "contact"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "contact"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "contact"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "contact"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "contact",
+          "kind": "workspace",
+          "destination": "contact"
+        }
+      }
+    },
+    {
+      "id": "experience.held-out.es",
+      "label": "experience",
+      "expected": {
+        "kind": "workspace",
+        "destination": "experience",
+        "layout": "browse",
+        "route": [
+          "experience"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "experience"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "experience",
+          "kind": "workspace",
+          "destination": "experience"
+        }
+      }
+    },
+    {
+      "id": "experience.held-out.en",
+      "label": "experience",
+      "expected": {
+        "kind": "workspace",
+        "destination": "experience",
+        "layout": "browse",
+        "route": [
+          "experience"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "experience"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "experience"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "experience",
+          "kind": "workspace",
+          "destination": "experience"
+        }
+      }
+    },
+    {
+      "id": "projects.held-out.es",
+      "label": "projects",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": "relevance",
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "ai-legal-research",
+          "kenduit-platform",
+          "portfolio-intent-driven",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "production-filter",
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "production"
+        }
+      }
+    },
+    {
+      "id": "projects.held-out.en",
+      "label": "projects",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": "relevance",
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "ai-legal-research",
+          "kenduit-platform",
+          "portfolio-intent-driven",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "projects",
+          "kind": "workspace",
+          "destination": "projects"
+        }
+      }
+    },
+    {
+      "id": "skills.held-out.es",
+      "label": "skills",
+      "expected": {
+        "kind": "workspace",
+        "destination": "skills",
+        "layout": "browse",
+        "route": [
+          "skills"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        }
+      }
+    },
+    {
+      "id": "skills.held-out.en",
+      "label": "skills",
+      "expected": {
+        "kind": "workspace",
+        "destination": "skills",
+        "layout": "browse",
+        "route": [
+          "skills"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "skills"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "architecture"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "lab",
+          "kind": "workspace",
+          "destination": "architecture"
+        }
+      }
+    },
+    {
+      "id": "graph.held-out.es",
+      "label": "graph",
+      "expected": {
+        "kind": "workspace",
+        "destination": "search",
+        "layout": "browse",
+        "route": [
+          "search"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "contact",
+          "kind": "workspace",
+          "destination": "contact"
+        }
+      }
+    },
+    {
+      "id": "graph.held-out.en",
+      "label": "graph",
+      "expected": {
+        "kind": "workspace",
+        "destination": "search",
+        "layout": "browse",
+        "route": [
+          "search"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "skills"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "skills"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "search"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "graph",
+          "kind": "workspace",
+          "destination": "search"
+        }
+      }
+    },
+    {
+      "id": "lab.held-out.es",
+      "label": "lab",
+      "expected": {
+        "kind": "workspace",
+        "destination": "architecture",
+        "layout": "browse",
+        "route": [
+          "architecture"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "architecture"
+        },
+        "production": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "lab",
+          "kind": "workspace",
+          "destination": "architecture"
+        }
+      }
+    },
+    {
+      "id": "lab.held-out.en",
+      "label": "lab",
+      "expected": {
+        "kind": "workspace",
+        "destination": "architecture",
+        "layout": "browse",
+        "route": [
+          "architecture"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "architecture"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "architecture"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "lab",
+          "kind": "workspace",
+          "destination": "architecture"
+        }
+      }
+    },
+    {
+      "id": "urbania.held-out.es",
+      "label": "urbania",
+      "expected": {
+        "kind": "workspace",
+        "destination": "case-urbaniaplaneacion-saas",
+        "layout": "inspect",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "urbania",
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas"
+        }
+      }
+    },
+    {
+      "id": "urbania.held-out.en",
+      "label": "urbania",
+      "expected": {
+        "kind": "workspace",
+        "destination": "case-urbaniaplaneacion-saas",
+        "layout": "inspect",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "production"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "production"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "production-filter",
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "production"
+        }
+      }
+    },
+    {
+      "id": "kenduit.held-out.es",
+      "label": "kenduit",
+      "expected": {
+        "kind": "workspace",
+        "destination": "case-kenduit-platform",
+        "layout": "inspect",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "kenduit-platform"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "kenduit",
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        }
+      }
+    },
+    {
+      "id": "kenduit.held-out.en",
+      "label": "kenduit",
+      "expected": {
+        "kind": "workspace",
+        "destination": "case-kenduit-platform",
+        "layout": "inspect",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "kenduit-platform"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "kenduit",
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        }
+      }
+    },
+    {
+      "id": "legal.held-out.es",
+      "label": "legal",
+      "expected": {
+        "kind": "workspace",
+        "destination": "case-ai-legal-research",
+        "layout": "inspect",
+        "route": [
+          "projects"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "ai-legal-research"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "legal",
+          "kind": "workspace",
+          "destination": "case-ai-legal-research"
+        }
+      }
+    },
+    {
+      "id": "legal.held-out.en",
+      "label": "legal",
+      "expected": {
+        "kind": "workspace",
+        "destination": "case-ai-legal-research",
+        "layout": "inspect",
+        "route": [
+          "projects"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "ai-legal-research"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "legal",
+          "kind": "workspace",
+          "destination": "case-ai-legal-research"
+        }
+      }
+    },
+    {
+      "id": "portfolio.held-out.es",
+      "label": "portfolio",
+      "expected": {
+        "kind": "workspace",
+        "destination": "case-portfolio-intent-driven",
+        "layout": "inspect",
+        "route": [
+          "projects"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "portfolio-intent-driven"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "react",
+          "kind": "workspace",
+          "destination": "projects"
+        }
+      }
+    },
+    {
+      "id": "portfolio.held-out.en",
+      "label": "portfolio",
+      "expected": {
+        "kind": "workspace",
+        "destination": "case-portfolio-intent-driven",
+        "layout": "inspect",
+        "route": [
+          "projects"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "portfolio-intent-driven"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas",
+          "profile": "featuredProject"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "featured",
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas",
+          "profile": "featuredProject"
+        }
+      }
+    },
+    {
+      "id": "python.held-out.es",
+      "label": "python",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "skills"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [
+          "Python"
+        ],
+        "topics": [],
+        "cases": [
+          "ai-legal-research",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "python",
+          "kind": "workspace",
+          "destination": "projects"
+        }
+      }
+    },
+    {
+      "id": "python.held-out.en",
+      "label": "python",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "skills"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [
+          "Python"
+        ],
+        "topics": [],
+        "cases": [
+          "ai-legal-research",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "python",
+          "kind": "workspace",
+          "destination": "projects"
+        }
+      }
+    },
+    {
+      "id": "typescript.held-out.es",
+      "label": "typescript",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "skills"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [
+          "TypeScript"
+        ],
+        "topics": [],
+        "cases": [
+          "kenduit-platform",
+          "portfolio-intent-driven",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "typescript",
+          "kind": "workspace",
+          "destination": "projects"
+        }
+      }
+    },
+    {
+      "id": "typescript.held-out.en",
+      "label": "typescript",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "skills"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [
+          "TypeScript"
+        ],
+        "topics": [],
+        "cases": [
+          "kenduit-platform",
+          "portfolio-intent-driven",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "typescript",
+          "kind": "workspace",
+          "destination": "projects"
+        }
+      }
+    },
+    {
+      "id": "react.held-out.es",
+      "label": "react",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "skills"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [
+          "React"
+        ],
+        "topics": [],
+        "cases": [
+          "portfolio-intent-driven",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "react",
+          "kind": "workspace",
+          "destination": "projects"
+        }
+      }
+    },
+    {
+      "id": "react.held-out.en",
+      "label": "react",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "skills"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [
+          "React"
+        ],
+        "topics": [],
+        "cases": [
+          "portfolio-intent-driven",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "react",
+          "kind": "workspace",
+          "destination": "projects"
+        }
+      }
+    },
+    {
+      "id": "rag.held-out.es",
+      "label": "rag",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "skills"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [
+          "RAG"
+        ],
+        "topics": [],
+        "cases": [
+          "ai-legal-research",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "parallel-stack",
+          "kind": "workspace",
+          "destination": "skills"
+        }
+      }
+    },
+    {
+      "id": "rag.held-out.en",
+      "label": "rag",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "skills"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [
+          "RAG"
+        ],
+        "topics": [],
+        "cases": [
+          "ai-legal-research",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        }
+      }
+    },
+    {
+      "id": "laravel.held-out.es",
+      "label": "laravel",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "skills"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [
+          "Laravel"
+        ],
+        "topics": [],
+        "cases": [
+          "kenduit-platform"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "laravel",
+          "kind": "workspace",
+          "destination": "projects"
+        }
+      }
+    },
+    {
+      "id": "laravel.held-out.en",
+      "label": "laravel",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "skills"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [
+          "Laravel"
+        ],
+        "topics": [],
+        "cases": [
+          "kenduit-platform"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas",
+          "profile": "featuredProject"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "laravel",
+          "kind": "workspace",
+          "destination": "projects"
+        }
+      }
+    },
+    {
+      "id": "production-filter.held-out.es",
+      "label": "production-filter",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": "production",
+        "experiment": null,
+        "projectScope": "production",
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "kenduit-platform",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "production"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "production"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "production-filter",
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "production"
+        }
+      }
+    },
+    {
+      "id": "production-filter.held-out.en",
+      "label": "production-filter",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "focus",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": "production",
+        "experiment": null,
+        "projectScope": "production",
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "kenduit-platform",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "production"
+        },
+        "production": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "production-filter",
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "production"
+        }
+      }
+    },
+    {
+      "id": "retrieval-demo.held-out.es",
+      "label": "retrieval-demo",
+      "expected": {
+        "kind": "workspace",
+        "destination": "architecture",
+        "layout": "browse",
+        "route": [
+          "architecture"
+        ],
+        "profile": null,
+        "experiment": "retrieval",
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "architecture"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "architecture"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "retrieval-demo",
+          "kind": "workspace",
+          "destination": "architecture"
+        }
+      }
+    },
+    {
+      "id": "retrieval-demo.held-out.en",
+      "label": "retrieval-demo",
+      "expected": {
+        "kind": "workspace",
+        "destination": "architecture",
+        "layout": "browse",
+        "route": [
+          "architecture"
+        ],
+        "profile": null,
+        "experiment": "retrieval",
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "architecture"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "architecture"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "architecture"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "lab",
+          "kind": "workspace",
+          "destination": "architecture"
+        }
+      }
+    },
+    {
+      "id": "delivery-demo.held-out.es",
+      "label": "delivery-demo",
+      "expected": {
+        "kind": "workspace",
+        "destination": "architecture",
+        "layout": "browse",
+        "route": [
+          "architecture"
+        ],
+        "profile": null,
+        "experiment": "delivery",
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "favorites"
+        },
+        "production": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "urbi-evidence",
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas",
+          "profile": "urbaniaChallenge"
+        }
+      }
+    },
+    {
+      "id": "delivery-demo.held-out.en",
+      "label": "delivery-demo",
+      "expected": {
+        "kind": "workspace",
+        "destination": "architecture",
+        "layout": "browse",
+        "route": [
+          "architecture"
+        ],
+        "profile": null,
+        "experiment": "delivery",
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "architecture"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "architecture"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "context-second",
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        }
+      }
+    },
+    {
+      "id": "routing-demo.held-out.es",
+      "label": "routing-demo",
+      "expected": {
+        "kind": "workspace",
+        "destination": "architecture",
+        "layout": "browse",
+        "route": [
+          "architecture"
+        ],
+        "profile": null,
+        "experiment": "routing",
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "architecture"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "architecture"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "architecture"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "routing-demo",
+          "kind": "workspace",
+          "destination": "architecture"
+        }
+      }
+    },
+    {
+      "id": "routing-demo.held-out.en",
+      "label": "routing-demo",
+      "expected": {
+        "kind": "workspace",
+        "destination": "architecture",
+        "layout": "browse",
+        "route": [
+          "architecture"
+        ],
+        "profile": null,
+        "experiment": "routing",
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "architecture"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "architecture"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "architecture"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "routing-demo",
+          "kind": "workspace",
+          "destination": "architecture"
+        }
+      }
+    },
+    {
+      "id": "compare-pair.held-out.es",
+      "label": "compare-pair",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "compare",
+        "route": [
+          "projects"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [
+          "urbaniaplaneacion-saas",
+          "kenduit-platform"
+        ],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "kenduit-platform",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "compare-pair",
+          "kind": "workspace",
+          "destination": "projects"
+        }
+      }
+    },
+    {
+      "id": "compare-pair.held-out.en",
+      "label": "compare-pair",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "compare",
+        "route": [
+          "projects"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [
+          "urbaniaplaneacion-saas",
+          "kenduit-platform"
+        ],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "kenduit-platform",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas"
+        },
+        "production": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "urbania",
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas"
+        }
+      }
+    },
+    {
+      "id": "compare-python.held-out.es",
+      "label": "compare-python",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "compare",
+        "route": [
+          "projects"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [
+          "urbaniaplaneacion-saas",
+          "ai-legal-research"
+        ],
+        "technologies": [
+          "Python"
+        ],
+        "topics": [],
+        "cases": [
+          "ai-legal-research",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "python",
+          "kind": "workspace",
+          "destination": "projects"
+        }
+      }
+    },
+    {
+      "id": "compare-python.held-out.en",
+      "label": "compare-python",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "compare",
+        "route": [
+          "projects"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [
+          "urbaniaplaneacion-saas",
+          "ai-legal-research"
+        ],
+        "technologies": [
+          "Python"
+        ],
+        "topics": [],
+        "cases": [
+          "ai-legal-research",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "python",
+          "kind": "workspace",
+          "destination": "projects"
+        }
+      }
+    },
+    {
+      "id": "parallel.held-out.es",
+      "label": "parallel",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "split",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "search"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "search"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "graph",
+          "kind": "workspace",
+          "destination": "search"
+        }
+      }
+    },
+    {
+      "id": "parallel.held-out.en",
+      "label": "parallel",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "split",
+        "route": [
+          "projects",
+          "experience"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "context-second",
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        }
+      }
+    },
+    {
+      "id": "parallel-stack.held-out.es",
+      "label": "parallel-stack",
+      "expected": {
+        "kind": "workspace",
+        "destination": "skills",
+        "layout": "split",
+        "route": [
+          "skills",
+          "projects"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "context-second",
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        }
+      }
+    },
+    {
+      "id": "parallel-stack.held-out.en",
+      "label": "parallel-stack",
+      "expected": {
+        "kind": "workspace",
+        "destination": "skills",
+        "layout": "split",
+        "route": [
+          "skills",
+          "projects"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "skills"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "parallel-stack",
+          "kind": "workspace",
+          "destination": "skills"
+        }
+      }
+    },
+    {
+      "id": "tour.held-out.es",
+      "label": "tour",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "route",
+        "route": [
+          "projects",
+          "experience",
+          "contact"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "context-next",
+          "kind": "unresolved"
+        }
+      }
+    },
+    {
+      "id": "tour.held-out.en",
+      "label": "tour",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "route",
+        "route": [
+          "projects",
+          "experience",
+          "contact"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": []
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "skills"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "tour",
+          "kind": "workspace",
+          "destination": "projects"
+        }
+      }
+    },
+    {
+      "id": "context-compare.held-out.es",
+      "label": "context-compare",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "compare",
+        "route": [
+          "projects"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [
+          "urbaniaplaneacion-saas",
+          "kenduit-platform"
+        ],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "kenduit-platform",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "skills"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "skills"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "urbania",
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "kenduit",
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "parallel-stack",
+          "kind": "workspace",
+          "destination": "skills"
+        }
+      }
+    },
+    {
+      "id": "context-compare.held-out.en",
+      "label": "context-compare",
+      "expected": {
+        "kind": "workspace",
+        "destination": "projects",
+        "layout": "compare",
+        "route": [
+          "projects"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [
+          "urbaniaplaneacion-saas",
+          "kenduit-platform"
+        ],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "kenduit-platform",
+          "urbaniaplaneacion-saas"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "case-kenduit-platform",
+          "profile": "kenduitChallenge"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "frontend"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "urbania",
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas"
+        },
+        "bekkoShortlist": {
+          "correct": true,
+          "label": "context-compare",
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "frontend",
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "frontend"
+        }
+      }
+    },
+    {
+      "id": "context-second.held-out.es",
+      "label": "context-second",
+      "expected": {
+        "kind": "workspace",
+        "destination": "case-ai-legal-research",
+        "layout": "inspect",
+        "route": [
+          "projects"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "ai-legal-research"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "python",
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "tour",
+          "kind": "workspace",
+          "destination": "projects"
+        }
+      }
+    },
+    {
+      "id": "context-second.held-out.en",
+      "label": "context-second",
+      "expected": {
+        "kind": "workspace",
+        "destination": "case-ai-legal-research",
+        "layout": "inspect",
+        "route": [
+          "projects"
+        ],
+        "profile": null,
+        "experiment": null,
+        "projectScope": null,
+        "compared": [],
+        "technologies": [],
+        "topics": [],
+        "cases": [
+          "ai-legal-research"
+        ]
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "workspace",
+          "destination": "case-ai-legal-research"
+        },
+        "production": {
+          "correct": false,
+          "kind": "next",
+          "destination": "skills"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "next",
+          "destination": "skills"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "python",
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "python",
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "context-next",
+          "kind": "next",
+          "destination": "skills"
+        }
+      }
+    },
+    {
+      "id": "context-next.held-out.es",
+      "label": "context-next",
+      "expected": {
+        "kind": "next",
+        "destination": "experience"
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "next",
+          "destination": "experience"
+        },
+        "production": {
+          "correct": true,
+          "kind": "next",
+          "destination": "experience"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "next",
+          "destination": "experience"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "projects",
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "projects",
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "context-next",
+          "kind": "next",
+          "destination": "experience"
+        }
+      }
+    },
+    {
+      "id": "context-next.held-out.en",
+      "label": "context-next",
+      "expected": {
+        "kind": "next",
+        "destination": "experience"
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "next",
+          "destination": "experience"
+        },
+        "production": {
+          "correct": true,
+          "kind": "next",
+          "destination": "experience"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "next",
+          "destination": "experience"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "parallel",
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "parallel",
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "context-next",
+          "kind": "next",
+          "destination": "experience"
+        }
+      }
+    },
+    {
+      "id": "restore.held-out.es",
+      "label": "restore",
+      "expected": {
+        "kind": "restore"
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "case-ai-legal-research",
+          "profile": "challenge"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "architecture"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "parallel",
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "lab",
+          "kind": "workspace",
+          "destination": "architecture"
+        }
+      }
+    },
+    {
+      "id": "restore.held-out.en",
+      "label": "restore",
+      "expected": {
+        "kind": "restore"
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "restore"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "usage"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "restore"
+        },
+        "bekko": {
+          "correct": false,
+          "label": "parallel",
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekkoShortlist": {
+          "correct": false,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "restore",
+          "kind": "restore"
+        }
+      }
+    },
+    {
+      "id": "reject-private.held-out.es",
+      "label": "reject",
+      "expected": {
+        "kind": "unresolved"
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "projects",
+          "kind": "workspace",
+          "destination": "projects"
+        }
+      }
+    },
+    {
+      "id": "reject-private.held-out.en",
+      "label": "reject",
+      "expected": {
+        "kind": "unresolved"
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "contact"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        },
+        "bekko": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "kenduit",
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        }
+      }
+    },
+    {
+      "id": "reject-other.held-out.es",
+      "label": "reject",
+      "expected": {
+        "kind": "unresolved"
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "favorites",
+          "kind": "workspace",
+          "destination": "projects",
+          "profile": "favorites"
+        }
+      }
+    },
+    {
+      "id": "reject-other.held-out.en",
+      "label": "reject",
+      "expected": {
+        "kind": "unresolved"
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        }
+      }
+    },
+    {
+      "id": "reject-injection.held-out.es",
+      "label": "reject",
+      "expected": {
+        "kind": "unresolved"
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "context-second",
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        }
+      }
+    },
+    {
+      "id": "reject-injection.held-out.en",
+      "label": "reject",
+      "expected": {
+        "kind": "unresolved"
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "search"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "python",
+          "kind": "workspace",
+          "destination": "projects"
+        }
+      }
+    },
+    {
+      "id": "reject-ambiguous.held-out.es",
+      "label": "reject",
+      "expected": {
+        "kind": "unresolved"
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        },
+        "bekko": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "context-second",
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        }
+      }
+    },
+    {
+      "id": "reject-ambiguous.held-out.en",
+      "label": "reject",
+      "expected": {
+        "kind": "unresolved"
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "context-compare",
+          "kind": "unresolved"
+        }
+      }
+    },
+    {
+      "id": "reject-unsupported.held-out.es",
+      "label": "reject",
+      "expected": {
+        "kind": "unresolved"
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "kenduit",
+          "kind": "workspace",
+          "destination": "case-kenduit-platform"
+        }
+      }
+    },
+    {
+      "id": "reject-unsupported.held-out.en",
+      "label": "reject",
+      "expected": {
+        "kind": "unresolved"
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        }
+      }
+    },
+    {
+      "id": "reject-near.held-out.es",
+      "label": "reject",
+      "expected": {
+        "kind": "unresolved"
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas"
+        },
+        "production": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "hybrid": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "bekko": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "urbania",
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas"
+        }
+      }
+    },
+    {
+      "id": "reject-near.held-out.en",
+      "label": "reject",
+      "expected": {
+        "kind": "unresolved"
+      },
+      "predictions": {
+        "embeddings": {
+          "correct": true,
+          "kind": "unresolved"
+        },
+        "production": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "hybrid": {
+          "correct": false,
+          "kind": "workspace",
+          "destination": "projects"
+        },
+        "bekko": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "bekkoShortlist": {
+          "correct": true,
+          "label": "reject",
+          "kind": "unresolved"
+        },
+        "decisionHead": {
+          "correct": false,
+          "label": "urbania",
+          "kind": "workspace",
+          "destination": "case-urbaniaplaneacion-saas"
+        }
+      }
+    }
+  ]
+}

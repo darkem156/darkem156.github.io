@@ -1,0 +1,28 @@
+.qwen-lab {
+  position: fixed;
+  z-index: 40;
+  inset: auto auto calc(4.3rem + env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px));
+  width: min(350px, calc(100vw - 24px));
+  max-height: 50dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid #726481;
+  border-top: 2px solid #ccfa84;
+  border-radius: 9px;
+  padding: .65rem .8rem;
+  background: #201a2c;
+  color: #f1eaf6;
+  box-shadow: 0 12px 32px #120b1fbb;
+  font: 540 .84rem/1.35 system-ui, sans-serif;
+}
+.qwen-lab header, .qwen-lab dl > div, .qwen-lab-actions { display: flex; align-items: center; justify-content: space-between; gap: .4rem; }
+.qwen-lab header button, .qwen-lab-actions button { color: #e0d4ef; border: 1px solid #726481; border-radius: 5px; padding: .32rem .48rem; background: #2a2336; min-height: 34px; font: inherit; }
+.qwen-lab button:hover { border-color: #ccfa84; }
+.qwen-lab button:disabled { opacity: .55; }
+.qwen-lab p, .qwen-lab dl { margin: .4rem 0; }
+.qwen-lab dt { color: #d6c8df; }
+.qwen-lab dd { margin: 0; font-family: ui-monospace, monospace; font-size: .78rem; }
+.qwen-lab dl > div { padding-block: .18rem; border-bottom: 1px solid #554760; }
+.qwen-lab-status { color: #ccfa84; }
+.qwen-lab-error { color: #ffb8ac; overflow-wrap: anywhere; }
+.qwen-lab-actions { margin-top: .55rem; flex-wrap: wrap; }

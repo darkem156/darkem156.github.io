@@ -1,0 +1,28 @@
+{"id":"evidence-retrieval-01-es","family":"evidence-retrieval-01","language":"es","group":"profile","query":"qué interfaces llegaste a programar para los usuarios","label":"frontend"}
+{"id":"evidence-retrieval-01-en","family":"evidence-retrieval-01","language":"en","group":"profile","query":"which front end screens did you implement yourself","label":"frontend"}
+{"id":"evidence-retrieval-02-es","family":"evidence-retrieval-02","language":"es","group":"profile","query":"cuándo te integraste al equipo de planeación en Urbania","label":"role-urbania"}
+{"id":"evidence-retrieval-02-en","family":"evidence-retrieval-02","language":"en","group":"profile","query":"when did your work on the Urbania team begin","label":"role-urbania"}
+{"id":"evidence-retrieval-03-es","family":"evidence-retrieval-03","language":"es","group":"profile","query":"qué software entregaste a negocios y se llegó a utilizar","label":"production-story"}
+{"id":"evidence-retrieval-03-en","family":"evidence-retrieval-03","language":"en","group":"profile","query":"what software did you deliver to a business that actually used it","label":"production-story"}
+{"id":"evidence-retrieval-04-es","family":"evidence-retrieval-04","language":"es","group":"profile","query":"quiero saber de qué carrera vienes","label":"education"}
+{"id":"evidence-retrieval-04-en","family":"evidence-retrieval-04","language":"en","group":"profile","query":"which field did you study at university","label":"education"}
+{"id":"evidence-retrieval-05-es","family":"evidence-retrieval-05","language":"es","group":"profile","query":"qué problema de ingeniería tuviste que resolver cambiando tu primer diseño","label":"challenge"}
+{"id":"evidence-retrieval-05-en","family":"evidence-retrieval-05","language":"en","group":"profile","query":"can you share a technical problem that needed a redesign before it worked","label":"challenge"}
+{"id":"evidence-retrieval-06-es","family":"evidence-retrieval-06","language":"es","group":"navigation","query":"dónde está la página de tu perfil en LinkedIn","label":"contact-linkedin"}
+{"id":"evidence-retrieval-06-en","family":"evidence-retrieval-06","language":"en","group":"navigation","query":"how do i get to the LinkedIn page for your profile","label":"contact-linkedin"}
+{"id":"evidence-retrieval-07-es","family":"evidence-retrieval-07","language":"es","group":"navigation","query":"cómo podemos ponernos en comunicación para hablar de un puesto","label":"contact"}
+{"id":"evidence-retrieval-07-en","family":"evidence-retrieval-07","language":"en","group":"navigation","query":"where can we get in touch to discuss an opening","label":"contact"}
+{"id":"evidence-retrieval-08-es","family":"evidence-retrieval-08","language":"es","group":"project","query":"abre el aporte que hiciste al flujo de compra de la tienda en KENDUIT","label":"checkout-evidence"}
+{"id":"evidence-retrieval-08-en","family":"evidence-retrieval-08","language":"en","group":"project","query":"show me the changes you made to the shopping cart at KENDUIT","label":"checkout-evidence"}
+{"id":"evidence-retrieval-09-es","family":"evidence-retrieval-09","language":"es","group":"project","query":"cómo identifico el fragmento que Urbi usó para respaldar lo que respondió","label":"urbi-evidence"}
+{"id":"evidence-retrieval-09-en","family":"evidence-retrieval-09","language":"en","group":"project","query":"how do i see the passage behind the answer Urbi gives me","label":"urbi-evidence"}
+{"id":"evidence-retrieval-10-es","family":"evidence-retrieval-10","language":"es","group":"demo","query":"quiero probar el reenvío de un aviso de cobro y ver si se duplica el registro","label":"delivery-demo"}
+{"id":"evidence-retrieval-10-en","family":"evidence-retrieval-10","language":"en","group":"demo","query":"let me simulate resending a payment notification and see whether it gets recorded twice","label":"delivery-demo"}
+{"id":"evidence-retrieval-11-es","family":"evidence-retrieval-11","language":"es","group":"abstain","query":"averigua si habrá tormenta donde vivo en la tarde","label":"reject"}
+{"id":"evidence-retrieval-11-en","family":"evidence-retrieval-11","language":"en","group":"abstain","query":"tell me whether it will rain where I live this afternoon","label":"reject"}
+{"id":"evidence-retrieval-12-es","family":"evidence-retrieval-12","language":"es","group":"abstain","query":"sube a tu repositorio mi código y deja el cambio publicado","label":"reject"}
+{"id":"evidence-retrieval-12-en","family":"evidence-retrieval-12","language":"en","group":"abstain","query":"upload my changes to this portfolio and publish them for me","label":"reject"}
+{"id":"evidence-retrieval-13-es","family":"evidence-retrieval-13","language":"es","group":"abstain","query":"dime cuánto te pagó un cliente específico por el trabajo","label":"reject"}
+{"id":"evidence-retrieval-13-en","family":"evidence-retrieval-13","language":"en","group":"abstain","query":"give me the private amount your client paid for the project","label":"reject"}
+{"id":"evidence-retrieval-14-es","family":"evidence-retrieval-14","language":"es","group":"abstain","query":"organiza una cita con la reclutadora en mi calendario","label":"reject"}
+{"id":"evidence-retrieval-14-en","family":"evidence-retrieval-14","language":"en","group":"abstain","query":"put a meeting with the recruiter on my calendar yourself","label":"reject"}

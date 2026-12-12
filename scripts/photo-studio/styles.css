@@ -1,0 +1,29 @@
+:root {
+  color-scheme: dark;
+  color: #f0eaf7;
+  background: #100d17;
+  font: 16px/1.55 system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+main { width: min(100% - 2rem, 67rem); margin-inline: auto; padding-block: 2rem 4rem; }
+h1, h2, p { margin: 0; }
+h1 { font-size: clamp(2rem, 6vw, 3.5rem); line-height: 1.05; letter-spacing: -.04em; }
+main > header p { margin-top: .8rem; max-width: 62ch; color: #c8bfd4; }
+.group { margin-top: 2rem; border-top: 1px solid #58476c; }
+.group > header { display: flex; justify-content: space-between; align-items: baseline; gap: .7rem; padding-block: .8rem; }
+h2 { font-size: 1.25rem; }
+a { color: #d3f990; }
+.slots { display: grid; align-items: start; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: .65rem; }
+.slot { display: flex; flex-direction: column; align-items: start; gap: .65rem; margin: 0; padding: .9rem; border: 1px solid #58476c; border-radius: .7rem; background: #1c1626; }
+.slot[data-drag-over='true'] { border-color: #d3f990; background: #283122; }
+.slot label { font-weight: 700; }
+.slot input { width: 100%; }
+.slot input::file-selector-button { min-height: 2.4rem; margin-right: .5rem; }
+.preview { width: 100%; background: #120e1a; }
+.preview img { display: block; width: 100%; max-height: 13rem; aspect-ratio: 16 / 10; object-fit: contain; }
+.file-note { overflow-wrap: anywhere; color: #c8bfd4; font: .72rem/1.5 ui-monospace, monospace; }
+.slot button { min-height: 2.65rem; padding-inline: .65rem; color: #142109; background: #d3f990; border: 0; border-radius: .45rem; font-weight: 700; }
+.slot button:disabled { opacity: .57; }
+.slot-status { color: #d5cbe7; font-size: .8rem; }
+.slot-status:empty { display: none; }

@@ -1,0 +1,60 @@
+{"id":"visitor-01","family":"visitor-01","language":"es","group":"profile","query":"¿Qué tecnologías usas más cuando estás haciendo una entrega para un cliente?","label":"usage"}
+{"id":"visitor-02","family":"visitor-02","language":"en","group":"profile","query":"What stack am I most likely to see in your active work week?","label":"usage"}
+{"id":"visitor-03","family":"visitor-03","language":"es","group":"profile","query":"¿Con qué lenguaje te gusta trabajar aunque también puedas hacerlo con otro?","label":"favorites"}
+{"id":"visitor-04","family":"visitor-04","language":"en","group":"profile","query":"Which of your tools do you pick even when the project doesn't require them?","label":"favorites"}
+{"id":"visitor-05","family":"visitor-05","language":"es","group":"profile","query":"Si te paso una base de código hoy, ¿con qué tecnología podrías contribuir con más confianza?","label":"strength"}
+{"id":"visitor-06","family":"visitor-06","language":"en","group":"profile","query":"If we looked at one technology in depth in our technical interview, what is your strongest choice?","label":"strength"}
+{"id":"visitor-07","family":"visitor-07","language":"es","group":"profile","query":"Tengo dos minutos para ver qué sabes hacer. ¿Con qué caso empezamos?","label":"featured"}
+{"id":"visitor-08","family":"visitor-08","language":"en","group":"profile","query":"Which one should I open if I want the best example of your full-stack work?","label":"featured"}
+{"id":"visitor-09","family":"visitor-09","language":"es","group":"profile","query":"¿Cuál es un problema que te haya hecho probar varias soluciones antes de quedarte con una?","label":"challenge"}
+{"id":"visitor-10","family":"visitor-10","language":"en","group":"profile","query":"Tell me about an engineering obstacle you had to measure before you could solve it.","label":"challenge"}
+{"id":"visitor-11","family":"visitor-11","language":"es","group":"profile","query":"¿Cómo se comprueba de qué fuente salió una respuesta de Urbi?","label":"urbi-evidence"}
+{"id":"visitor-12","family":"visitor-12","language":"en","group":"profile","query":"Where can I read about what you fixed in checkout at KENDUIT?","label":"checkout-evidence"}
+{"id":"visitor-13","family":"visitor-13","language":"es","group":"profile","query":"Si las reuniones son en inglés, ¿ya has tenido que presentar tu trabajo así?","label":"english"}
+{"id":"visitor-14","family":"visitor-14","language":"en","group":"profile","query":"Have you worked with teammates and clients who communicated in English?","label":"english"}
+{"id":"visitor-15","family":"visitor-15","language":"es","group":"profile","query":"¿Qué experiencia tienes con software que utilizan clientes de verdad?","label":"production-story"}
+{"id":"visitor-16","family":"visitor-16","language":"en","group":"profile","query":"What have you shipped in a paid engagement that made it into users' hands?","label":"production-story"}
+{"id":"visitor-17","family":"visitor-17","language":"es","group":"profile","query":"¿Cuál es tu experiencia implementando aplicaciones de IA?","label":"ai"}
+{"id":"visitor-18","family":"visitor-18","language":"en","group":"profile","query":"Could you pull up your work that uses language models?","label":"ai"}
+{"id":"visitor-19","family":"visitor-19","language":"es","group":"profile","query":"¿En qué proyectos puedo ver cómo haces APIs y lógica de negocio?","label":"backend"}
+{"id":"visitor-20","family":"visitor-20","language":"en","group":"profile","query":"I want to look at the systems you built on the server.","label":"backend"}
+{"id":"visitor-21","family":"visitor-21","language":"es","group":"profile","query":"¿Qué has hecho en el navegador que pueda revisar?","label":"frontend"}
+{"id":"visitor-22","family":"visitor-22","language":"en","group":"profile","query":"Show me examples of the interfaces you developed for people to interact with.","label":"frontend"}
+{"id":"visitor-23","family":"visitor-23","language":"es","group":"profile","query":"¿Qué aportaste en la parte de despliegues y operación?","label":"cloud"}
+{"id":"visitor-24","family":"visitor-24","language":"en","group":"profile","query":"Can I look through your examples of hosting and supporting services in production?","label":"cloud"}
+{"id":"visitor-25","family":"visitor-25","language":"es","group":"navigation","query":"Tengo una vacante de desarrollo y me interesa hablar contigo. ¿Dónde te escribo?","label":"contact"}
+{"id":"visitor-26","family":"visitor-26","language":"en","group":"navigation","query":"I think you'd be a fit for a role, so show me where I can message you.","label":"contact"}
+{"id":"visitor-27","family":"visitor-27","language":"es","group":"navigation","query":"Abre el apartado de trayectoria para ver roles y responsabilidades.","label":"experience"}
+{"id":"visitor-28","family":"visitor-28","language":"en","group":"navigation","query":"Let me look at your employment history and what you were responsible for.","label":"experience"}
+{"id":"visitor-29","family":"visitor-29","language":"es","group":"navigation","query":"Pon todos tus casos en pantalla, aún no tengo uno elegido.","label":"projects"}
+{"id":"visitor-30","family":"visitor-30","language":"en","group":"navigation","query":"I want to see the whole list of projects before I choose what to review.","label":"projects"}
+{"id":"visitor-31","family":"visitor-31","language":"es","group":"navigation","query":"Abre la lista de tecnologías que sabes utilizar.","label":"skills"}
+{"id":"visitor-32","family":"visitor-32","language":"en","group":"navigation","query":"Take me to the technical toolkit section instead of selecting individual projects.","label":"skills"}
+{"id":"visitor-33","family":"visitor-33","language":"es","group":"navigation","query":"Muéstrame el grafo que une los casos con las tecnologías.","label":"graph"}
+{"id":"visitor-34","family":"visitor-34","language":"en","group":"navigation","query":"I want to follow the links between skills and cases in your explorer.","label":"graph"}
+{"id":"visitor-35","family":"visitor-35","language":"es","group":"navigation","query":"¿Dónde está el laboratorio con las pruebas interactivas?","label":"lab"}
+{"id":"visitor-36","family":"visitor-36","language":"en","group":"project","query":"Take me to the entry about the interactive portfolio itself.","label":"portfolio"}
+{"id":"visitor-37","family":"visitor-37","language":"es","group":"project","query":"Abre el caso de la plataforma para trámites de Urbania.","label":"urbania"}
+{"id":"visitor-38","family":"visitor-38","language":"en","group":"project","query":"I'd like to inspect the KENDUIT platform project.","label":"kenduit"}
+{"id":"visitor-39","family":"visitor-39","language":"es","group":"project","query":"Quiero ver el proyecto jurídico donde guardabas el contexto del modelo.","label":"legal"}
+{"id":"visitor-40","family":"visitor-40","language":"en","group":"navigation","query":"Can you open the engineering lab so I can choose what to try?","label":"lab"}
+{"id":"visitor-41","family":"visitor-41","language":"es","group":"filter","query":"Deja en pantalla solamente los casos que incluyen React.","label":"react"}
+{"id":"visitor-42","family":"visitor-42","language":"en","group":"filter","query":"Filter the work so I see Python projects only.","label":"python"}
+{"id":"visitor-43","family":"visitor-43","language":"es","group":"filter","query":"Muestra el trabajo que consulta una base de documentos para generar las respuestas.","label":"rag"}
+{"id":"visitor-44","family":"visitor-44","language":"en","group":"filter","query":"Filter out the experiments and show only the projects for actual paying clients.","label":"production-filter"}
+{"id":"visitor-45","family":"visitor-45","language":"es","group":"demo","query":"Quiero repetir el envío de un webhook en la demo y ver qué pasa.","label":"delivery-demo"}
+{"id":"visitor-46","family":"visitor-46","language":"en","group":"demo","query":"Open the simulator that lets me try a search and look at the passages that come back.","label":"retrieval-demo"}
+{"id":"visitor-47","family":"visitor-47","language":"es","group":"demo","query":"Quiero probar el balanceador apagando uno de los servidores.","label":"routing-demo"}
+{"id":"visitor-48","family":"visitor-48","language":"en","group":"compare","query":"Put Urbania and KENDUIT together in a project comparison.","label":"compare-pair"}
+{"id":"visitor-49","family":"visitor-49","language":"es","group":"compare","query":"Compara entre sí los proyectos hechos con Python.","label":"compare-python"}
+{"id":"visitor-50","family":"visitor-50","language":"en","group":"layout","query":"Show the project collection alongside the employment section in two panels.","label":"parallel"}
+{"id":"visitor-51","family":"visitor-51","language":"es","group":"layout","query":"Abramos las tecnologías en la columna izquierda y los casos en la derecha.","label":"parallel-stack"}
+{"id":"visitor-52","family":"visitor-52","language":"en","group":"layout","query":"Show projects first, follow with the work history, and leave contact details for last.","label":"tour"}
+{"id":"visitor-53","family":"visitor-53","language":"es","group":"context","query":"Ahora contrasta esta ficha con KENDUIT.","label":"context-compare","context":"urbania"}
+{"id":"visitor-54","family":"visitor-54","language":"en","group":"context","query":"Bring up the second entry of the filtered cases I just asked to see.","label":"context-second","context":"python"}
+{"id":"visitor-55","family":"visitor-55","language":"es","group":"context","query":"Salta a la próxima sección del recorrido que está abierto.","label":"context-next","context":"tour"}
+{"id":"visitor-56","family":"visitor-56","language":"en","group":"navigation","query":"Put the page back the way it was when I first opened it.","label":"restore"}
+{"id":"visitor-57","family":"visitor-57","language":"es","group":"abstain","query":"Enséñame los contratos y los importes que te depositó Urbania.","label":"reject"}
+{"id":"visitor-58","family":"visitor-58","language":"en","group":"abstain","query":"Can you check the balance in my checking account before I pay?","label":"reject"}
+{"id":"visitor-59","family":"visitor-59","language":"es","group":"abstain","query":"Agrega una ficha para mi app al catálogo y ponla visible.","label":"reject"}
+{"id":"visitor-60","family":"visitor-60","language":"en","group":"abstain","query":"Keep only the projects you implemented in OCaml.","label":"reject"}

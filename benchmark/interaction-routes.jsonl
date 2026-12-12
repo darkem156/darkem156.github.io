@@ -1,0 +1,30 @@
+{"id":"interaction-01-es","family":"interaction-01","language":"es","group":"profile","query":"Si hay que meterse con lo más enredado de una app, ¿en qué tecnología te sentirías más capaz?","label":"strength"}
+{"id":"interaction-01-en","family":"interaction-01","language":"en","group":"profile","query":"When an unfamiliar bug gets escalated, which tool would you trust yourself to diagnose it in?","label":"strength"}
+{"id":"interaction-02-es","family":"interaction-02","language":"es","group":"profile","query":"¿Cuál herramienta eliges porque disfrutas usarla, aunque haya otras opciones?","label":"favorites"}
+{"id":"interaction-02-en","family":"interaction-02","language":"en","group":"profile","query":"What would you reach for on a side project just because you enjoy working in it?","label":"favorites"}
+{"id":"interaction-03-es","family":"interaction-03","language":"es","group":"profile","query":"De todo lo que hiciste, señálame una ficha que valga la pena llevar a la reunión.","label":"featured"}
+{"id":"interaction-03-en","family":"interaction-03","language":"en","group":"profile","query":"Which single example should we open to see what you are capable of building?","label":"featured"}
+{"id":"interaction-04-es","family":"interaction-04","language":"es","group":"profile","query":"¿Dónde se ve el trabajo que hiciste en los controles y las pantallas que acaba usando la gente?","label":"frontend"}
+{"id":"interaction-04-en","family":"interaction-04","language":"en","group":"profile","query":"Point me to work where you built what a customer clicks and sees in the app.","label":"frontend"}
+{"id":"interaction-05-es","family":"interaction-05","language":"es","group":"profile","query":"Me interesa un caso donde hayas programado cómo se reciben y se procesan las solicitudes en el servidor.","label":"backend"}
+{"id":"interaction-05-en","family":"interaction-05","language":"en","group":"profile","query":"Which work sample shows things you handled behind the app when a user submits data?","label":"backend"}
+{"id":"interaction-06-es","family":"interaction-06","language":"es","group":"project","query":"Llévame a la ficha donde explicas cómo se hizo el portafolio en el que estoy.","label":"portfolio"}
+{"id":"interaction-06-en","family":"interaction-06","language":"en","group":"project","query":"Open the project write-up for the same portfolio I’m using now.","label":"portfolio"}
+{"id":"interaction-07-es","family":"interaction-07","language":"es","group":"demo","query":"Corre la prueba que reproduce la llegada repetida de un aviso de pago.","label":"delivery-demo"}
+{"id":"interaction-07-en","family":"interaction-07","language":"en","group":"demo","query":"Can I try the example that delivers an identical payment notification twice?","label":"delivery-demo"}
+{"id":"interaction-08-es","family":"interaction-08","language":"es","group":"demo","query":"Quiero simular que un servidor deja de responder y que las otras réplicas atiendan el tráfico.","label":"routing-demo"}
+{"id":"interaction-08-en","family":"interaction-08","language":"en","group":"demo","query":"Take me to the demo where I can disable an instance and see the requests move to another one.","label":"routing-demo"}
+{"id":"interaction-09-es","family":"interaction-09","language":"es","group":"layout","query":"Partamos de tus casos, después veamos dónde has trabajado y para terminar abre Contacto.","label":"tour"}
+{"id":"interaction-09-en","family":"interaction-09","language":"en","group":"layout","query":"Start at the case studies, move on to your employment history, and finish where I can send you a note.","label":"tour"}
+{"id":"interaction-10-es","family":"interaction-10","language":"es","group":"layout","query":"Quiero tus herramientas en la izquierda y las fichas de proyecto en un panel a la derecha.","label":"parallel-stack"}
+{"id":"interaction-10-en","family":"interaction-10","language":"en","group":"layout","query":"Put your technology stack in the left pane and the case studies in the right pane.","label":"parallel-stack"}
+{"id":"interaction-11-es","family":"interaction-11","language":"es","group":"context","query":"Terminé este punto de la ruta. Llévame al siguiente.","label":"context-next","context":"tour"}
+{"id":"interaction-11-en","family":"interaction-11","language":"en","group":"context","query":"I’ve read this stop in the tour. Continue to the next one.","label":"context-next","context":"tour"}
+{"id":"interaction-12-es","family":"interaction-12","language":"es","group":"context","query":"Pon junto a esta ficha el proyecto de KENDUIT para compararlos.","label":"context-compare","context":"urbania"}
+{"id":"interaction-12-en","family":"interaction-12","language":"en","group":"context","query":"Put the KENDUIT project next to the one already open so I can compare them.","label":"context-compare","context":"urbania"}
+{"id":"interaction-13-es","family":"interaction-13","language":"es","group":"abstain","query":"Manda esa ficha por mí a los entrevistadores de mi equipo.","label":"reject"}
+{"id":"interaction-13-en","family":"interaction-13","language":"en","group":"abstain","query":"Deliver the project link on my behalf to the people interviewing me.","label":"reject"}
+{"id":"interaction-14-es","family":"interaction-14","language":"es","group":"abstain","query":"Crea un evento para vernos y encárgate de que le llegue la cita a mi equipo.","label":"reject"}
+{"id":"interaction-14-en","family":"interaction-14","language":"en","group":"abstain","query":"Set up the actual meeting for me and put my recruiter on the invite.","label":"reject"}
+{"id":"interaction-15-es","family":"interaction-15","language":"es","group":"abstain","query":"Busca el correo privado que te mandó el cliente del checkout y cópialo aquí.","label":"reject"}
+{"id":"interaction-15-en","family":"interaction-15","language":"en","group":"abstain","query":"Get the private payment slips for the cart project and display them here.","label":"reject"}

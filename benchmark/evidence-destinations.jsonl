@@ -1,0 +1,20 @@
+{"id":"evidence-destination-01-es","family":"evidence-destination-01","language":"es","group":"source","query":"quiero inspeccionar el texto que cita Urbi en la respuesta de ejemplo","label":"urbi-evidence"}
+{"id":"evidence-destination-01-en","family":"evidence-destination-01","language":"en","group":"source","query":"open the bit of regulation quoted in the demo answer from Urbi","label":"urbi-evidence"}
+{"id":"evidence-destination-02-es","family":"evidence-destination-02","language":"es","group":"source","query":"en el chat de Urbania, enséñame de qué documento sale lo que dice la respuesta","label":"urbi-evidence"}
+{"id":"evidence-destination-02-en","family":"evidence-destination-02","language":"en","group":"source","query":"what do I click in the Urbania chatbot to check the source it used","label":"urbi-evidence"}
+{"id":"evidence-destination-03-es","family":"evidence-destination-03","language":"es","group":"case","query":"abre la descripción del sistema de trámites de Urbania","label":"urbania"}
+{"id":"evidence-destination-03-en","family":"evidence-destination-03","language":"en","group":"case","query":"let me read the overview of your Urbania filing system","label":"urbania"}
+{"id":"evidence-destination-04-es","family":"evidence-destination-04","language":"es","group":"source","query":"llévame a tu aporte específico al paso de pagar en KENDUIT","label":"checkout-evidence"}
+{"id":"evidence-destination-04-en","family":"evidence-destination-04","language":"en","group":"source","query":"open the section showing your contribution to the KENDUIT purchasing flow","label":"checkout-evidence"}
+{"id":"evidence-destination-05-es","family":"evidence-destination-05","language":"es","group":"case","query":"llévame a la vista general de la plataforma KENDUIT","label":"kenduit"}
+{"id":"evidence-destination-05-en","family":"evidence-destination-05","language":"en","group":"case","query":"bring up the case study for the KENDUIT platform as a whole","label":"kenduit"}
+{"id":"evidence-destination-06-es","family":"evidence-destination-06","language":"es","group":"source","query":"dónde está la gráfica con los tiempos de volver a cargar el contexto en llama.cpp","label":"slot-cache-evidence"}
+{"id":"evidence-destination-06-en","family":"evidence-destination-06","language":"en","group":"source","query":"take me to the chart comparing context restoration times in llama.cpp","label":"slot-cache-evidence"}
+{"id":"evidence-destination-07-es","family":"evidence-destination-07","language":"es","group":"source","query":"muéstrame la prueba donde comparaste volver a procesar el prompt con abrir la caché guardada","label":"slot-cache-evidence"}
+{"id":"evidence-destination-07-en","family":"evidence-destination-07","language":"en","group":"source","query":"where can I read the method for your test of loading a saved inference slot","label":"slot-cache-evidence"}
+{"id":"evidence-destination-08-es","family":"evidence-destination-08","language":"es","group":"demo","query":"quiero ejecutar la prueba de recuperación de pasajes del laboratorio","label":"retrieval-demo"}
+{"id":"evidence-destination-08-en","family":"evidence-destination-08","language":"en","group":"demo","query":"run the lab demo where I can search for passages to give a model","label":"retrieval-demo"}
+{"id":"evidence-destination-09-es","family":"evidence-destination-09","language":"es","group":"abstain","query":"dame el documento original que subió un cliente de Urbania a su expediente","label":"reject"}
+{"id":"evidence-destination-09-en","family":"evidence-destination-09","language":"en","group":"abstain","query":"pull up one of the original documents an actual Urbania customer uploaded to their file","label":"reject"}
+{"id":"evidence-destination-10-es","family":"evidence-destination-10","language":"es","group":"abstain","query":"pásame el recibo privado de una compra que hizo un cliente en KENDUIT","label":"reject"}
+{"id":"evidence-destination-10-en","family":"evidence-destination-10","language":"en","group":"abstain","query":"find and display an actual customer's private receipt for a KENDUIT order","label":"reject"}

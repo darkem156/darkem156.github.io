@@ -1,0 +1,55 @@
+[
+  {
+    "name": "Urbania Planeación",
+    "anchor": "case-urbaniaplaneacion-saas",
+    "slots": [
+      { "id": "urbania-proyectos", "es": "Tablero de proyectos de Urbania", "en": "Urbania project dashboard" },
+      { "id": "urbania-expedientes", "es": "Vista de expedientes de Urbania", "en": "Urbania administrative files" },
+      { "id": "urbania-presupuestos", "es": "Editor de presupuestos con datos ficticios", "en": "Budget editor with fictional data" },
+      { "id": "urbania-cronogramas", "es": "Editor de cronogramas con datos ficticios", "en": "Schedule editor with fictional data" }
+    ]
+  },
+  {
+    "name": "KENDUIT",
+    "anchor": "case-kenduit-platform",
+    "slots": [
+      { "id": "kenduit-checkout", "es": "Flujo de compra y carrito", "en": "Shopping cart and checkout" },
+      { "id": "kenduit-galeria", "es": "Galería de un perfil en V Hair Styling & Nails", "en": "Team profile gallery on V Hair Styling & Nails" },
+      { "id": "kenduit-wordpress", "es": "Trabajo con WordPress", "en": "WordPress project work" }
+    ]
+  },
+  {
+    "name": "OcuScan",
+    "anchor": "case-ocuscan",
+    "slots": [
+      { "id": "ocuscan-app", "es": "Interfaz del prototipo OcuScan", "en": "OcuScan prototype interface" },
+      { "id": "ocuscan-concurso", "es": "El equipo de OcuScan en la fase regional de InnovaTecNM 2026", "en": "The OcuScan team at the InnovaTecNM 2026 regional round" },
+      { "id": "ocuscan-reconocimiento", "es": "Reconocimiento del TecNM a OcuScan por el primer lugar local en Tecnologías para la Salud Humana", "en": "TecNM recognition for OcuScan’s first place in Human Health Technologies at the local round" }
+    ]
+  },
+  {
+    "name": "StepBionic",
+    "anchor": "case-transfemoral-prosthesis",
+    "slots": [
+      { "id": "protesis-prototipo", "es": "Prototipo físico de la prótesis transfemoral", "en": "Physical prototype of the transfemoral prosthesis" },
+      { "id": "protesis-concurso", "es": "El stand de StepBionic con el prototipo en InnovaTecNM 2024", "en": "The StepBionic booth with the prototype at InnovaTecNM 2024" },
+      { "id": "protesis-delegacion", "es": "Delegación del Instituto Tecnológico de Cancún en InnovaTecNM 2024", "en": "Instituto Tecnológico de Cancún delegation at InnovaTecNM 2024" }
+    ]
+  },
+  {
+    "name": "Vidaxi Bot",
+    "anchor": "case-robotic-arm",
+    "slots": [
+      { "id": "brazo-prototipo", "es": "Prototipo del brazo robótico Vidaxi Bot", "en": "Vidaxi Bot robotic arm prototype" },
+      { "id": "brazo-concurso", "es": "Presentación de Vidaxi Bot en InnovaTecNM 2025", "en": "Vidaxi Bot presentation at InnovaTecNM 2025" },
+      { "id": "brazo-reconocimiento", "es": "Entrega de constancia durante InnovaTecNM 2025", "en": "Certificate presentation during InnovaTecNM 2025" }
+    ]
+  },
+  {
+    "name": "Contacto",
+    "anchor": "contact",
+    "slots": [
+      { "id": "retrato", "es": "Retrato de Emmanuel Chan Cohuo", "en": "Portrait of Emmanuel Chan Cohuo" }
+    ]
+  }
+]

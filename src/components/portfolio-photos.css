@@ -1,0 +1,31 @@
+.portfolio-photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: .8rem;
+  padding: var(--case-inset);
+  border-top: 1px solid var(--terminal-rule);
+}
+.portfolio-photos figure {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--terminal-rule);
+  border-radius: 12px;
+  background: #191520;
+}
+.portfolio-photos a { display: block; }
+.portfolio-photos img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background: #100e15;
+}
+.portfolio-photos figcaption {
+  padding: .55rem .7rem;
+  color: var(--terminal-ink);
+  font: 580 .86rem/1.35 var(--face);
+}
+.portfolio-photos.contact-portrait { display: block; padding: 0; border: 0; }
+.contact-portrait figure { width: min(100%, 11rem); }
+.contact-portrait img { aspect-ratio: 4 / 5; object-fit: cover; }

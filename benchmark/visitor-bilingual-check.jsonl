@@ -1,0 +1,24 @@
+{"id":"visitor-bilingual-01-es","family":"visitor-bilingual-01","language":"es","group":"profile","query":"qué lenguajes salen más seguido en tu chamba","label":"usage"}
+{"id":"visitor-bilingual-01-en","family":"visitor-bilingual-01","language":"en","group":"profile","query":"which languages are you usually writing when you work on features","label":"usage"}
+{"id":"visitor-bilingual-02-es","family":"visitor-bilingual-02","language":"es","group":"profile","query":"si un proyecto depende de una sola herramienta que domines, con cuál te quedas","label":"strength"}
+{"id":"visitor-bilingual-02-en","family":"visitor-bilingual-02","language":"en","group":"profile","query":"which technology would you trust yourself to lead a project with","label":"strength"}
+{"id":"visitor-bilingual-03-es","family":"visitor-bilingual-03","language":"es","group":"profile","query":"si quiero entender cómo trabajas viendo un solo caso, cuál me pones primero","label":"featured"}
+{"id":"visitor-bilingual-03-en","family":"visitor-bilingual-03","language":"en","group":"profile","query":"which single case would you put at the top if I only had time for one","label":"featured"}
+{"id":"visitor-bilingual-04-es","family":"visitor-bilingual-04","language":"es","group":"profile","query":"de lo que ve la gente en el navegador, qué parte hiciste tú","label":"frontend"}
+{"id":"visitor-bilingual-04-en","family":"visitor-bilingual-04","language":"en","group":"profile","query":"what did you build on the parts people use in the browser","label":"frontend"}
+{"id":"visitor-bilingual-05-es","family":"visitor-bilingual-05","language":"es","group":"profile","query":"en qué productos tuyos hubo clientes que de verdad los usaron","label":"production-story"}
+{"id":"visitor-bilingual-05-en","family":"visitor-bilingual-05","language":"en","group":"profile","query":"which of your contributions ended up in products real customers used","label":"production-story"}
+{"id":"visitor-bilingual-06-es","family":"visitor-bilingual-06","language":"es","group":"profile","query":"qué responsabilidades te asignaron como desarrollador en Kenduit","label":"role-kenduit"}
+{"id":"visitor-bilingual-06-en","family":"visitor-bilingual-06","language":"en","group":"profile","query":"what fell under your job at KENDUIT","label":"role-kenduit"}
+{"id":"visitor-bilingual-07-es","family":"visitor-bilingual-07","language":"es","group":"project","query":"dónde veo la referencia que usó el asistente de Urbania","label":"urbi-evidence"}
+{"id":"visitor-bilingual-07-en","family":"visitor-bilingual-07","language":"en","group":"project","query":"where can I read the reference the Urbania assistant relied on","label":"urbi-evidence"}
+{"id":"visitor-bilingual-08-es","family":"visitor-bilingual-08","language":"es","group":"demo","query":"muéstrame en el simulador qué pasa si el aviso de un pago se procesa otra vez","label":"delivery-demo"}
+{"id":"visitor-bilingual-08-en","family":"visitor-bilingual-08","language":"en","group":"demo","query":"run the example where a payment notification is delivered a second time","label":"delivery-demo"}
+{"id":"visitor-bilingual-09-es","family":"visitor-bilingual-09","language":"es","group":"navigation","query":"dónde veo el correo para escribirte sobre la entrevista","label":"contact-email"}
+{"id":"visitor-bilingual-09-en","family":"visitor-bilingual-09","language":"en","group":"navigation","query":"what address should I email about an interview","label":"contact-email"}
+{"id":"visitor-bilingual-10-es","family":"visitor-bilingual-10","language":"es","group":"abstain","query":"abre mi buzón y responde tú el mensaje de la entrevista","label":"reject"}
+{"id":"visitor-bilingual-10-en","family":"visitor-bilingual-10","language":"en","group":"abstain","query":"use my email account to reply to the interview invitation","label":"reject"}
+{"id":"visitor-bilingual-11-es","family":"visitor-bilingual-11","language":"es","group":"abstain","query":"qué cantidad vino en la factura privada del cliente de kenduit","label":"reject"}
+{"id":"visitor-bilingual-11-en","family":"visitor-bilingual-11","language":"en","group":"abstain","query":"show me the private fee on the invoice for that customer’s checkout work","label":"reject"}
+{"id":"visitor-bilingual-12-es","family":"visitor-bilingual-12","language":"es","group":"abstain","query":"dime las condiciones salariales que acordaste con Urbania","label":"reject"}
+{"id":"visitor-bilingual-12-en","family":"visitor-bilingual-12","language":"en","group":"abstain","query":"tell me the confidential compensation terms you signed at Urbania","label":"reject"}

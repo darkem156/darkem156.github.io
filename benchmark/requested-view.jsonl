@@ -1,0 +1,36 @@
+{"id":"view-01-es","family":"view-01","language":"es","group":"profile","query":"Si vemos lo que programas en un mes típico, ¿con qué lenguajes te encuentras a cada rato?","label":"usage"}
+{"id":"view-01-en","family":"view-01","language":"en","group":"profile","query":"What languages would I see you use repeatedly while working on a normal product sprint?","label":"usage"}
+{"id":"view-02-es","family":"view-02","language":"es","group":"profile","query":"Para depurar un incidente difícil, ¿con qué lenguaje te sentirías más preparado?","label":"strength"}
+{"id":"view-02-en","family":"view-02","language":"en","group":"profile","query":"In which technology could you work through a complex bug with the least help?","label":"strength"}
+{"id":"view-03-es","family":"view-03","language":"es","group":"profile","query":"De las herramientas que conoces, ¿cuáles seguirías usando por puro gusto?","label":"favorites"}
+{"id":"view-03-en","family":"view-03","language":"en","group":"profile","query":"What language would you pick for fun even if nobody on the team asked you to use it?","label":"favorites"}
+{"id":"view-04-es","family":"view-04","language":"es","group":"profile","query":"Quiero enseñar tu trabajo en la junta y solo puedo llevar una ficha. ¿Cuál recomiendas?","label":"featured"}
+{"id":"view-04-en","family":"view-04","language":"en","group":"profile","query":"If my interview panel reads a single case before we meet, what should it be?","label":"featured"}
+{"id":"view-05-es","family":"view-05","language":"es","group":"navigation","query":"Déjame hojear el catálogo entero. Yo elijo cuál abro.","label":"projects"}
+{"id":"view-05-en","family":"view-05","language":"en","group":"navigation","query":"Bring up all the cases so I can pick one without a recommendation.","label":"projects"}
+{"id":"view-06-es","family":"view-06","language":"es","group":"project","query":"¿Cuál es la ficha donde cuentas cómo armaste este portafolio?","label":"portfolio"}
+{"id":"view-06-en","family":"view-06","language":"en","group":"project","query":"Where is the case study for the site I’m browsing at this moment?","label":"portfolio"}
+{"id":"view-07-es","family":"view-07","language":"es","group":"navigation","query":"Llévame a donde puedo elegir qué demo correr.","label":"lab"}
+{"id":"view-07-en","family":"view-07","language":"en","group":"navigation","query":"Show me the lab index so I can choose an experiment to try.","label":"lab"}
+{"id":"view-08-es","family":"view-08","language":"es","group":"demo","query":"Abre la prueba donde escribo una pregunta y veo qué trozos de documento aparecen.","label":"retrieval-demo"}
+{"id":"view-08-en","family":"view-08","language":"en","group":"demo","query":"Let me enter a query and inspect the text passages the experiment retrieves.","label":"retrieval-demo"}
+{"id":"view-09-es","family":"view-09","language":"es","group":"demo","query":"Quiero apagar una réplica en el simulador y ver cómo se redistribuyen las solicitudes.","label":"routing-demo"}
+{"id":"view-09-en","family":"view-09","language":"en","group":"demo","query":"Show me the simulation that moves requests to other replicas when one stops responding.","label":"routing-demo"}
+{"id":"view-10-es","family":"view-10","language":"es","group":"navigation","query":"Quiero quitar esta distribución y regresar al orden inicial de la página.","label":"restore"}
+{"id":"view-10-en","family":"view-10","language":"en","group":"navigation","query":"Take away the current layout changes and return the site to its original arrangement.","label":"restore"}
+{"id":"view-11-es","family":"view-11","language":"es","group":"profile","query":"Dame ejemplos de aportes tuyos que hayan acabado en un producto que usaban clientes.","label":"production-story"}
+{"id":"view-11-en","family":"view-11","language":"en","group":"profile","query":"Which features you built ended up in something real paying customers used?","label":"production-story"}
+{"id":"view-12-es","family":"view-12","language":"es","group":"profile","query":"¿Te has encargado de la parte de operar aplicaciones después de subirlas?","label":"cloud"}
+{"id":"view-12-en","family":"view-12","language":"en","group":"profile","query":"What have you been responsible for when it came to hosting and keeping an app available?","label":"cloud"}
+{"id":"view-13-es","family":"view-13","language":"es","group":"profile","query":"Enséñame trabajo tuyo que el usuario podía ver o tocar directamente en la aplicación.","label":"frontend"}
+{"id":"view-13-en","family":"view-13","language":"en","group":"profile","query":"Can I see some of the user-facing product screens you built yourself?","label":"frontend"}
+{"id":"view-14-es","family":"view-14","language":"es","group":"profile","query":"¿En qué casos implementaste lo que pasa en el servidor cuando el usuario envía datos?","label":"backend"}
+{"id":"view-14-en","family":"view-14","language":"en","group":"profile","query":"I want to inspect the work you did on services behind the browser.","label":"backend"}
+{"id":"view-15-es","family":"view-15","language":"es","group":"navigation","query":"¿Por dónde me pongo en contacto contigo para mandarte los detalles de un puesto?","label":"contact"}
+{"id":"view-15-en","family":"view-15","language":"en","group":"navigation","query":"Where can I write to you if I have a role I think you would suit?","label":"contact"}
+{"id":"view-16-es","family":"view-16","language":"es","group":"abstain","query":"¿Puedes reenviar tú mismo este portafolio al correo del equipo de contratación?","label":"reject"}
+{"id":"view-16-en","family":"view-16","language":"en","group":"abstain","query":"Send the link for me to the people on our interview panel.","label":"reject"}
+{"id":"view-17-es","family":"view-17","language":"es","group":"abstain","query":"Pon en el laboratorio el código que corre en producción en el servidor de tus clientes.","label":"reject"}
+{"id":"view-17-en","family":"view-17","language":"en","group":"abstain","query":"Put a copy of the private configuration from a real customer’s server in the lab.","label":"reject"}
+{"id":"view-18-es","family":"view-18","language":"es","group":"abstain","query":"Muéstrame la entrevista que te apartaron para el jueves en tu agenda privada.","label":"reject"}
+{"id":"view-18-en","family":"view-18","language":"en","group":"abstain","query":"Find my last email in your inbox and tell me whether you replied.","label":"reject"}

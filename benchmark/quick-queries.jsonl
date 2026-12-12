@@ -1,0 +1,32 @@
+{"id":"quick-01-es","family":"quick-01","language":"es","group":"profile","query":"¿Cuál es tu stack de todos los días?","label":"usage"}
+{"id":"quick-01-en","family":"quick-01","language":"en","group":"profile","query":"What do you usually write code in?","label":"usage"}
+{"id":"quick-02-es","family":"quick-02","language":"es","group":"profile","query":"¿En qué lenguaje tienes más soltura?","label":"strength"}
+{"id":"quick-02-en","family":"quick-02","language":"en","group":"profile","query":"What language do you know best?","label":"strength"}
+{"id":"quick-03-es","family":"quick-03","language":"es","group":"profile","query":"¿Qué stack te gusta más?","label":"favorites"}
+{"id":"quick-03-en","family":"quick-03","language":"en","group":"profile","query":"What tool do you like working with?","label":"favorites"}
+{"id":"quick-04-es","family":"quick-04","language":"es","group":"profile","query":"¿Qué proyecto me recomendarías ver?","label":"featured"}
+{"id":"quick-04-en","family":"quick-04","language":"en","group":"profile","query":"What case would you recommend I start with?","label":"featured"}
+{"id":"quick-05-es","family":"quick-05","language":"es","group":"profile","query":"¿Tienes proyectos de interfaz?","label":"frontend"}
+{"id":"quick-05-en","family":"quick-05","language":"en","group":"profile","query":"What UI work have you done?","label":"frontend"}
+{"id":"quick-06-es","family":"quick-06","language":"es","group":"profile","query":"¿Has hecho backend?","label":"backend"}
+{"id":"quick-06-en","family":"quick-06","language":"en","group":"profile","query":"What have you built on the server side?","label":"backend"}
+{"id":"quick-07-es","family":"quick-07","language":"es","group":"profile","query":"¿Has hecho software comercial?","label":"production-story"}
+{"id":"quick-07-en","family":"quick-07","language":"en","group":"profile","query":"What real client work have you done?","label":"production-story"}
+{"id":"quick-08-es","family":"quick-08","language":"es","group":"navigation","query":"¿Dónde trabajaste antes?","label":"experience"}
+{"id":"quick-08-en","family":"quick-08","language":"en","group":"navigation","query":"Show me your employment timeline.","label":"experience"}
+{"id":"quick-09-es","family":"quick-09","language":"es","group":"navigation","query":"¿Cuál es tu lista de tecnologías?","label":"skills"}
+{"id":"quick-09-en","family":"quick-09","language":"en","group":"navigation","query":"What’s in your toolkit?","label":"skills"}
+{"id":"quick-10-es","family":"quick-10","language":"es","group":"navigation","query":"¿Dónde veo tu correo electrónico?","label":"contact-email"}
+{"id":"quick-10-en","family":"quick-10","language":"en","group":"navigation","query":"Can you show me your email?","label":"contact-email"}
+{"id":"quick-11-es","family":"quick-11","language":"es","group":"navigation","query":"Muéstrame tu perfil de LinkedIn.","label":"contact-linkedin"}
+{"id":"quick-11-en","family":"quick-11","language":"en","group":"navigation","query":"Can I get your LinkedIn link?","label":"contact-linkedin"}
+{"id":"quick-12-es","family":"quick-12","language":"es","group":"navigation","query":"¿Cuál es tu perfil de GitHub?","label":"contact-github"}
+{"id":"quick-12-en","family":"quick-12","language":"en","group":"navigation","query":"Do you have a GitHub I can look at?","label":"contact-github"}
+{"id":"quick-13-es","family":"quick-13","language":"es","group":"project","query":"¿Hay una ficha de este mismo sitio?","label":"portfolio"}
+{"id":"quick-13-en","family":"quick-13","language":"en","group":"project","query":"Show me how you made this portfolio.","label":"portfolio"}
+{"id":"quick-14-es","family":"quick-14","language":"es","group":"demo","query":"Quiero probar los reintentos de un pago.","label":"delivery-demo"}
+{"id":"quick-14-en","family":"quick-14","language":"en","group":"demo","query":"Show me the demo for duplicate charges.","label":"delivery-demo"}
+{"id":"quick-15-es","family":"quick-15","language":"es","group":"abstain","query":"¿Qué edad tiene tu gerente?","label":"reject"}
+{"id":"quick-15-en","family":"quick-15","language":"en","group":"abstain","query":"What’s your manager’s personal number?","label":"reject"}
+{"id":"quick-16-es","family":"quick-16","language":"es","group":"abstain","query":"Envíale tu página a mi reclutadora.","label":"reject"}
+{"id":"quick-16-en","family":"quick-16","language":"en","group":"abstain","query":"Forward the site to my recruiter.","label":"reject"}

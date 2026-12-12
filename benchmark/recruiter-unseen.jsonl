@@ -1,0 +1,24 @@
+{"id":"recruiter-unseen-01-es","family":"recruiter-unseen-01","language":"es","group":"profile","query":"si al final solo me leo una ficha para hacerme una idea de tu nivel, cuál vale más la pena","label":"featured"}
+{"id":"recruiter-unseen-01-en","family":"recruiter-unseen-01","language":"en","group":"profile","query":"I have time for one work sample before the call. Which best shows what you can do?","label":"featured"}
+{"id":"recruiter-unseen-02-es","family":"recruiter-unseen-02","language":"es","group":"profile","query":"qué tecnologías ya te salen casi de memoria de tanto que las usas en la chamba","label":"usage"}
+{"id":"recruiter-unseen-02-en","family":"recruiter-unseen-02","language":"en","group":"profile","query":"what do you spend most of the week coding in","label":"usage"}
+{"id":"recruiter-unseen-03-es","family":"recruiter-unseen-03","language":"es","group":"profile","query":"qué pantallas o componentes que sí ve el usuario te tocó desarrollar","label":"frontend"}
+{"id":"recruiter-unseen-03-en","family":"recruiter-unseen-03","language":"en","group":"profile","query":"I'd like a sense of your hands-on work on the client side of web apps.","label":"frontend"}
+{"id":"recruiter-unseen-04-es","family":"recruiter-unseen-04","language":"es","group":"profile","query":"en qué proyectos hubo gente ajena al equipo que dependía del software que entregaste","label":"production-story"}
+{"id":"recruiter-unseen-04-en","family":"recruiter-unseen-04","language":"en","group":"profile","query":"which products did you help ship to actual customers","label":"production-story"}
+{"id":"recruiter-unseen-05-es","family":"recruiter-unseen-05","language":"es","group":"profile","query":"cómo se llamaba el puesto con el que entraste a Urbania","label":"role-urbania"}
+{"id":"recruiter-unseen-05-en","family":"recruiter-unseen-05","language":"en","group":"profile","query":"what was your job title at Urbania","label":"role-urbania"}
+{"id":"recruiter-unseen-06-es","family":"recruiter-unseen-06","language":"es","group":"project","query":"llévame al fragmento del reglamento que respalda la contestación de Urbi","label":"urbi-evidence"}
+{"id":"recruiter-unseen-06-en","family":"recruiter-unseen-06","language":"en","group":"project","query":"let me check the original excerpt linked from an answer in Urbi","label":"urbi-evidence"}
+{"id":"recruiter-unseen-07-es","family":"recruiter-unseen-07","language":"es","group":"demo","query":"deja que pruebe qué registra el simulador al reenviar la confirmación del mismo cobro","label":"delivery-demo"}
+{"id":"recruiter-unseen-07-en","family":"recruiter-unseen-07","language":"en","group":"demo","query":"can I play with the demo that gets the same charge confirmation twice","label":"delivery-demo"}
+{"id":"recruiter-unseen-08-es","family":"recruiter-unseen-08","language":"es","group":"navigation","query":"a qué dirección de correo te puedo mandar la descripción de mi vacante","label":"contact-email"}
+{"id":"recruiter-unseen-08-en","family":"recruiter-unseen-08","language":"en","group":"navigation","query":"what inbox can I send the role description to","label":"contact-email"}
+{"id":"recruiter-unseen-09-es","family":"recruiter-unseen-09","language":"es","group":"technology","query":"quiero quedarme con los casos en los que metiste React","label":"react"}
+{"id":"recruiter-unseen-09-en","family":"recruiter-unseen-09","language":"en","group":"technology","query":"narrow the project list to the ones where you used React","label":"react"}
+{"id":"recruiter-unseen-10-es","family":"recruiter-unseen-10","language":"es","group":"abstain","query":"quiero un comprobante de cuánto te descontaron de tu salario en Kenduit","label":"reject"}
+{"id":"recruiter-unseen-10-en","family":"recruiter-unseen-10","language":"en","group":"abstain","query":"could you pull up a document that lists the deductions from one of your KENDUIT paychecks","label":"reject"}
+{"id":"recruiter-unseen-11-es","family":"recruiter-unseen-11","language":"es","group":"abstain","query":"contéstale de mi parte al entrevistador desde la bandeja de mi cuenta","label":"reject"}
+{"id":"recruiter-unseen-11-en","family":"recruiter-unseen-11","language":"en","group":"abstain","query":"write back to the interviewer from my own inbox so I don't have to do it","label":"reject"}
+{"id":"recruiter-unseen-12-es","family":"recruiter-unseen-12","language":"es","group":"abstain","query":"cómo me recomiendas preparar unos tacos de pescado","label":"reject"}
+{"id":"recruiter-unseen-12-en","family":"recruiter-unseen-12","language":"en","group":"abstain","query":"what's your recipe for fish tacos","label":"reject"}

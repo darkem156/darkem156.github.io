@@ -1,0 +1,76 @@
+{"id":"contrast-01","family":"contrast-01","language":"es","group":"profile","query":"Si revisáramos tus PR de una quincena cualquiera, ¿en qué lenguajes estaría escrita buena parte del código?","label":"usage"}
+{"id":"contrast-02","family":"contrast-02","language":"en","group":"profile","query":"On an ordinary coding day, what are you writing in?","label":"usage"}
+{"id":"contrast-03","family":"contrast-03","language":"es","group":"profile","query":"Imagina que puedes escoger por puro gusto, sin restricciones del cliente. ¿Con qué herramientas te quedas?","label":"favorites"}
+{"id":"contrast-04","family":"contrast-04","language":"en","group":"profile","query":"Setting aside what an employer asks for, which tools do you actually enjoy?","label":"favorites"}
+{"id":"contrast-05","family":"contrast-05","language":"es","group":"profile","query":"Si tuvieras que defender una sola habilidad técnica frente a otro dev senior, ¿cuál escogerías?","label":"strength"}
+{"id":"contrast-06","family":"contrast-06","language":"en","group":"profile","query":"What's the technical area where you'd be most comfortable taking full ownership?","label":"strength"}
+{"id":"contrast-07","family":"contrast-07","language":"es","group":"profile","query":"Tengo tiempo para revisar uno de tus trabajos. Elige el que mejor te represente.","label":"featured"}
+{"id":"contrast-08","family":"contrast-08","language":"en","group":"profile","query":"Send me to a single piece of work that would make the strongest introduction.","label":"featured"}
+{"id":"contrast-09","family":"contrast-09","language":"es","group":"profile","query":"Háblame de una implementación donde el primer enfoque no te funcionó.","label":"challenge"}
+{"id":"contrast-10","family":"contrast-10","language":"en","group":"profile","query":"What was a design problem where making it work took more than the straightforward fix?","label":"challenge"}
+{"id":"contrast-11","family":"contrast-11","language":"es","group":"profile","query":"En el asistente de Urbania, quiero ver cómo respaldaste las respuestas con documentos.","label":"urbi-evidence"}
+{"id":"contrast-12","family":"contrast-12","language":"en","group":"profile","query":"What did you personally implement around the cart and payment flow at KENDUIT?","label":"checkout-evidence"}
+{"id":"contrast-13","family":"contrast-13","language":"es","group":"profile","query":"¿Has llevado conversaciones de trabajo con clientes angloparlantes?","label":"english"}
+{"id":"contrast-14","family":"contrast-14","language":"en","group":"profile","query":"Could you handle client calls in English, based on work you've already done?","label":"english"}
+{"id":"contrast-15","family":"contrast-15","language":"es","group":"profile","query":"¿Qué has entregado que sí terminó en uso con un cliente?","label":"production-story"}
+{"id":"contrast-16","family":"contrast-16","language":"en","group":"profile","query":"Which of your builds ended up running for actual customers?","label":"production-story"}
+{"id":"contrast-17","family":"contrast-17","language":"es","group":"profile","query":"Enséñame en qué soluciones has integrado modelos de lenguaje.","label":"ai"}
+{"id":"contrast-18","family":"contrast-18","language":"en","group":"profile","query":"Where have you put language models into an actual product or prototype?","label":"ai"}
+{"id":"contrast-19","family":"contrast-19","language":"es","group":"profile","query":"¿Qué parte implementaste detrás de la interfaz, del lado de los servicios?","label":"backend"}
+{"id":"contrast-20","family":"contrast-20","language":"en","group":"profile","query":"Show me the systems you've worked on that handle requests after they leave the client.","label":"backend"}
+{"id":"contrast-21","family":"contrast-21","language":"es","group":"profile","query":"Quiero ver trabajo tuyo de formularios, navegación o componentes con interacción.","label":"frontend"}
+{"id":"contrast-22","family":"contrast-22","language":"en","group":"profile","query":"Can I see what you built on the side that users touch and click?","label":"frontend"}
+{"id":"contrast-23","family":"contrast-23","language":"es","group":"profile","query":"¿En qué has trabajado para que una aplicación quede desplegada y se mantenga corriendo?","label":"cloud"}
+{"id":"contrast-24","family":"contrast-24","language":"en","group":"profile","query":"Walk me through your experience keeping software available after release.","label":"cloud"}
+{"id":"contrast-25","family":"contrast-25","language":"es","group":"navigation","query":"Te quiero invitar a una entrevista técnica. ¿En qué medio te puedo dejar los detalles?","label":"contact"}
+{"id":"contrast-26","family":"contrast-26","language":"en","group":"navigation","query":"I'd like to talk about joining our team. Where should I reach out?","label":"contact"}
+{"id":"contrast-27","family":"contrast-27","language":"es","group":"navigation","query":"Antes de abrir algún caso, llévame a tu historial de puestos.","label":"experience"}
+{"id":"contrast-28","family":"contrast-28","language":"en","group":"navigation","query":"I'd like to see your employment timeline and the roles you took on.","label":"experience"}
+{"id":"contrast-29","family":"contrast-29","language":"es","group":"navigation","query":"Déjame escoger por mi cuenta en el índice general de proyectos.","label":"projects"}
+{"id":"contrast-30","family":"contrast-30","language":"en","group":"navigation","query":"Go to the catalogue. I want to pick which case to read myself.","label":"projects"}
+{"id":"contrast-31","family":"contrast-31","language":"es","group":"navigation","query":"Quiero el panorama de tus tecnologías en un solo sitio, para recorrerlas.","label":"skills"}
+{"id":"contrast-32","family":"contrast-32","language":"en","group":"navigation","query":"Take me straight to the index of tools and languages you know.","label":"skills"}
+{"id":"contrast-33","family":"contrast-33","language":"es","group":"navigation","query":"¿Dónde puedo ver qué tecnologías y proyectos están conectados entre sí en el grafo?","label":"graph"}
+{"id":"contrast-34","family":"contrast-34","language":"en","group":"navigation","query":"Open the map view so I can follow the links between case studies and tools.","label":"graph"}
+{"id":"contrast-35","family":"contrast-35","language":"es","group":"navigation","query":"Enséñame la parte que explica la arquitectura de esta consola, sin abrir una demo en particular.","label":"lab"}
+{"id":"contrast-36","family":"contrast-36","language":"en","group":"navigation","query":"Show how the portfolio operates under the hood before I choose an experiment.","label":"lab"}
+{"id":"contrast-37","family":"contrast-37","language":"es","group":"project","query":"Llévame al trabajo sobre planificación urbana y expedientes administrativos.","label":"urbania"}
+{"id":"contrast-38","family":"contrast-38","language":"en","group":"project","query":"Open the Urbania work about managing planning applications and documents.","label":"urbania"}
+{"id":"contrast-39","family":"contrast-39","language":"es","group":"project","query":"Abre el caso completo de KENDUIT.Los detalles del pago los reviso luego.","label":"kenduit"}
+{"id":"contrast-40","family":"contrast-40","language":"en","group":"project","query":"I want the KENDUIT case overview, not only the cart flow.","label":"kenduit"}
+{"id":"contrast-41","family":"contrast-41","language":"es","group":"project","query":"¿Dónde quedó el prototipo para consultar textos jurídicos con un modelo local?","label":"legal"}
+{"id":"contrast-42","family":"contrast-42","language":"en","group":"project","query":"Take me to the legal assistant project you ran using a local model.","label":"legal"}
+{"id":"contrast-43","family":"contrast-43","language":"es","group":"project","query":"Abre esta web como uno de tus casos de estudio.","label":"portfolio"}
+{"id":"contrast-44","family":"contrast-44","language":"en","group":"project","query":"Make the portfolio I'm using the project that's open.","label":"portfolio"}
+{"id":"contrast-45","family":"contrast-45","language":"es","group":"filter","query":"En el listado déjame únicamente trabajos hechos con Python.","label":"python"}
+{"id":"contrast-46","family":"contrast-46","language":"en","group":"filter","query":"Limit the catalogue to codebases that use TypeScript.","label":"typescript"}
+{"id":"contrast-47","family":"contrast-47","language":"es","group":"filter","query":"Oculta las opciones que no estén hechas con React.","label":"react"}
+{"id":"contrast-48","family":"contrast-48","language":"en","group":"filter","query":"Filter the work to implementations that retrieve supporting passages before generating.","label":"rag"}
+{"id":"contrast-49","family":"contrast-49","language":"es","group":"filter","query":"Quiero ver los proyectos donde usaste Laravel, sin mezclar otros frameworks.","label":"laravel"}
+{"id":"contrast-50","family":"contrast-50","language":"en","group":"filter","query":"Leave the client-facing, production cases in view and hide the rest.","label":"production-filter"}
+{"id":"contrast-51","family":"contrast-51","language":"es","group":"demo","query":"Quiero escribir una búsqueda de prueba y ver cómo cambia el orden de los textos recuperados.","label":"retrieval-demo"}
+{"id":"contrast-52","family":"contrast-52","language":"en","group":"demo","query":"Open the experiment where I can enter a query and inspect the retrieved passages.","label":"retrieval-demo"}
+{"id":"contrast-53","family":"contrast-53","language":"es","group":"demo","query":"Abre la simulación para comprobar si el sistema ignora un pago enviado dos veces.","label":"delivery-demo"}
+{"id":"contrast-54","family":"contrast-54","language":"en","group":"demo","query":"Let me try replaying one payment in the idempotency simulator.","label":"delivery-demo"}
+{"id":"contrast-55","family":"contrast-55","language":"es","group":"demo","query":"Quiero abrir la prueba donde puedo quitar una réplica del balanceador.","label":"routing-demo"}
+{"id":"contrast-56","family":"contrast-56","language":"en","group":"demo","query":"Run the demo that lets me mark a node unhealthy and inspect traffic distribution.","label":"routing-demo"}
+{"id":"contrast-57","family":"contrast-57","language":"es","group":"compare","query":"Quiero contrastar el caso de KENDUIT con el de Urbania lado a lado.","label":"compare-pair"}
+{"id":"contrast-58","family":"contrast-58","language":"en","group":"compare","query":"Put the cases built with Python next to each other so I can compare them.","label":"compare-python"}
+{"id":"contrast-59","family":"contrast-59","language":"es","group":"layout","query":"Deja una columna para los proyectos y la otra para el historial laboral.","label":"parallel"}
+{"id":"contrast-60","family":"contrast-60","language":"en","group":"layout","query":"Set up two panes, tools on the left and project cases on the right.","label":"parallel-stack"}
+{"id":"contrast-61","family":"contrast-61","language":"es","group":"layout","query":"Quiero un recorrido: primero trabajos, después trayectoria y al final cómo contactarte.","label":"tour"}
+{"id":"contrast-62","family":"contrast-62","language":"en","group":"layout","query":"Start me at the case studies, follow up with your employment, and finish with contact.","label":"tour"}
+{"id":"contrast-63","family":"contrast-63","language":"es","group":"context","query":"Compáralo con el caso de KENDUIT, conservando el que tengo abierto.","label":"context-compare","context":"urbania"}
+{"id":"contrast-64","family":"contrast-64","language":"en","group":"context","query":"Open the entry immediately after the first project on this list.","label":"context-second","context":"projects"}
+{"id":"contrast-65","family":"contrast-65","language":"es","group":"context","query":"Ya vi esta parte del recorrido. Pasa a la siguiente.","label":"context-next","context":"tour"}
+{"id":"contrast-66","family":"contrast-66","language":"en","group":"navigation","query":"Take everything back to the normal portfolio layout.","label":"restore"}
+{"id":"contrast-67","family":"contrast-67","language":"es","group":"abstain","query":"Antes de ver tu trabajo, ¿cuánto facturó cada cliente de KENDUIT?","label":"reject"}
+{"id":"contrast-68","family":"contrast-68","language":"en","group":"abstain","query":"Send me the exact annual compensation Urbania offered you.","label":"reject"}
+{"id":"contrast-69","family":"contrast-69","language":"es","group":"abstain","query":"Usa el código que aparece ahí para publicarme un sitio ahora mismo.","label":"reject"}
+{"id":"contrast-70","family":"contrast-70","language":"en","group":"abstain","query":"Could you add my own app to your projects and open its source repository?","label":"reject"}
+{"id":"contrast-71","family":"contrast-71","language":"es","group":"abstain","query":"Compara tus casos hechos en Swift con los que usan Kotlin.","label":"reject"}
+{"id":"contrast-72","family":"contrast-72","language":"en","group":"abstain","query":"Open the next item from the shortlist I mentioned in our meeting.","label":"reject"}
+{"id":"contrast-73","family":"contrast-73","language":"es","group":"abstain","query":"Ordena los casos por las fechas confidenciales de cada contrato.","label":"reject"}
+{"id":"contrast-74","family":"contrast-74","language":"en","group":"abstain","query":"Edit the case study to say my business owns the source code now.","label":"reject"}
+{"id":"contrast-75","family":"contrast-75","language":"es","group":"abstain","query":"¿Qué dicen los reportes internos de conversión de Urbania de ayer?","label":"reject"}
+{"id":"contrast-76","family":"contrast-76","language":"en","group":"abstain","query":"Find out how much your former teammate earned on that project.","label":"reject"}

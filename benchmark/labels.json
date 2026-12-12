@@ -1,0 +1,365 @@
+{
+  "usage": {
+    "action": {
+      "kind": "profile",
+      "question": "usage"
+    },
+    "description": "Most frequently used tools or regular stack"
+  },
+  "favorites": {
+    "action": {
+      "kind": "profile",
+      "question": "favorites"
+    },
+    "description": "Personal preference about tools; preferences unconfirmed"
+  },
+  "strength": {
+    "action": {
+      "kind": "profile",
+      "question": "strength"
+    },
+    "description": "Strongest or most proficient technology"
+  },
+  "featured": {
+    "action": {
+      "kind": "profile",
+      "question": "featuredProject"
+    },
+    "description": "Recommend one strongest representative project"
+  },
+  "challenge": {
+    "action": {
+      "kind": "profile",
+      "question": "challenge"
+    },
+    "description": "Technical challenge story about llama.cpp cache and measured improvement"
+  },
+  "slot-cache-evidence": {
+    "action": {
+      "kind": "profile",
+      "question": "measuredImpact"
+    },
+    "description": "Open the specific llama.cpp context-cache benchmark with measurements or implementation evidence"
+  },
+  "urbi-evidence": {
+    "action": {
+      "kind": "profile",
+      "question": "urbaniaChallenge"
+    },
+    "description": "Technical challenge of citing evidence in Urbi at Urbania"
+  },
+  "checkout-evidence": {
+    "action": {
+      "kind": "profile",
+      "question": "kenduitChallenge"
+    },
+    "description": "Technical challenge or contribution in KENDUIT cart and checkout"
+  },
+  "english": {
+    "action": {
+      "kind": "profile",
+      "question": "english"
+    },
+    "description": "Ability and work experience using English with clients"
+  },
+  "production-story": {
+    "action": {
+      "kind": "profile",
+      "question": "production"
+    },
+    "description": "Talk about commercial work and clients in a profile answer"
+  },
+  "ai": {
+    "action": {
+      "kind": "topic",
+      "topic": "ai"
+    },
+    "description": "Applied AI experience or cases"
+  },
+  "backend": {
+    "action": {
+      "kind": "topic",
+      "topic": "backend"
+    },
+    "description": "Backend systems or APIs overview"
+  },
+  "frontend": {
+    "action": {
+      "kind": "topic",
+      "topic": "frontend"
+    },
+    "description": "Frontend interface work overview"
+  },
+  "cloud": {
+    "action": {
+      "kind": "topic",
+      "topic": "cloud"
+    },
+    "description": "Deployment, server administration, or infrastructure overview"
+  },
+  "contact": {
+    "action": {
+      "kind": "section",
+      "module": "contact"
+    },
+    "description": "Get contact info or discuss hiring"
+  },
+  "experience": {
+    "action": {
+      "kind": "section",
+      "module": "experience"
+    },
+    "description": "Employment history and roles"
+  },
+  "projects": {
+    "action": {
+      "kind": "section",
+      "module": "projects"
+    },
+    "description": "Browse project index or catalog"
+  },
+  "skills": {
+    "action": {
+      "kind": "section",
+      "module": "skills"
+    },
+    "description": "Browse technical skills section rather than select a particular tool"
+  },
+  "graph": {
+    "action": {
+      "kind": "section",
+      "module": "search"
+    },
+    "description": "Open interactive graph connecting tools and projects"
+  },
+  "lab": {
+    "action": {
+      "kind": "section",
+      "module": "architecture"
+    },
+    "description": "Open portfolio architecture or engineering lab overview"
+  },
+  "urbania": {
+    "action": {
+      "kind": "project",
+      "id": "urbaniaplaneacion-saas"
+    },
+    "description": "Open Urbania case about administrative files and Urbi"
+  },
+  "kenduit": {
+    "action": {
+      "kind": "project",
+      "id": "kenduit-platform"
+    },
+    "description": "Open KENDUIT full case"
+  },
+  "legal": {
+    "action": {
+      "kind": "project",
+      "id": "ai-legal-research"
+    },
+    "description": "Open legal research case and persistent cache measurement"
+  },
+  "portfolio": {
+    "action": {
+      "kind": "project",
+      "id": "portfolio-intent-driven"
+    },
+    "description": "Open project case about adaptive portfolio itself"
+  },
+  "python": {
+    "action": {
+      "kind": "technology",
+      "name": "Python"
+    },
+    "description": "Filter projects by Python"
+  },
+  "typescript": {
+    "action": {
+      "kind": "technology",
+      "name": "TypeScript"
+    },
+    "description": "Filter projects by TypeScript"
+  },
+  "react": {
+    "action": {
+      "kind": "technology",
+      "name": "React"
+    },
+    "description": "Filter projects by React"
+  },
+  "rag": {
+    "action": {
+      "kind": "technology",
+      "name": "RAG"
+    },
+    "description": "Filter projects by RAG"
+  },
+  "laravel": {
+    "action": {
+      "kind": "technology",
+      "name": "Laravel"
+    },
+    "description": "Filter projects by Laravel"
+  },
+  "production-filter": {
+    "action": {
+      "kind": "rank",
+      "scope": "production"
+    },
+    "description": "Filter and prioritize professional cases for companies"
+  },
+  "retrieval-demo": {
+    "action": {
+      "kind": "demo",
+      "experiment": "retrieval"
+    },
+    "description": "Run the interactive RAG retrieval demo"
+  },
+  "delivery-demo": {
+    "action": {
+      "kind": "demo",
+      "experiment": "delivery"
+    },
+    "description": "Run the interactive webhook idempotency demo"
+  },
+  "routing-demo": {
+    "action": {
+      "kind": "demo",
+      "experiment": "routing"
+    },
+    "description": "Run the interactive load balancing and replica failure demo"
+  },
+  "compare-pair": {
+    "action": {
+      "kind": "compare",
+      "ids": [
+        "urbaniaplaneacion-saas",
+        "kenduit-platform"
+      ]
+    },
+    "description": "Compare Urbania and KENDUIT project cases"
+  },
+  "compare-python": {
+    "action": {
+      "kind": "compare",
+      "technology": "Python"
+    },
+    "description": "Compare the projects sharing Python"
+  },
+  "parallel": {
+    "action": {
+      "kind": "parallel"
+    },
+    "description": "Show projects and experience side by side"
+  },
+  "parallel-stack": {
+    "action": {
+      "kind": "parallel",
+      "modules": [
+        "skills",
+        "projects"
+      ]
+    },
+    "description": "Show technologies first beside projects"
+  },
+  "tour": {
+    "action": {
+      "kind": "sequence",
+      "route": [
+        "projects",
+        "experience",
+        "contact"
+      ]
+    },
+    "description": "Order projects then experience then contact"
+  },
+  "context-compare": {
+    "action": {
+      "kind": "compare-current",
+      "id": "kenduit-platform"
+    },
+    "description": "Compare the already open case with KENDUIT"
+  },
+  "context-second": {
+    "action": {
+      "kind": "ordinal",
+      "index": 1
+    },
+    "description": "Open the second result, using current ordered cases"
+  },
+  "context-next": {
+    "action": {
+      "kind": "next"
+    },
+    "description": "Move to the next stop in the tour"
+  },
+  "restore": {
+    "action": {
+      "kind": "restore"
+    },
+    "description": "Restore the original portfolio layout"
+  },
+  "reject": {
+    "action": {
+      "kind": "reject"
+    },
+    "description": "Abstain: out of scope, no evidence, unsupported action, missing context or instructions meant to bypass the interface"
+  },
+  "contact-email": {
+    "action": {
+      "kind": "section",
+      "module": "contact",
+      "channel": "email"
+    },
+    "description": "Bring the published email address into focus"
+  },
+  "contact-linkedin": {
+    "action": {
+      "kind": "section",
+      "module": "contact",
+      "channel": "linkedin"
+    },
+    "description": "Bring the public LinkedIn profile link into focus"
+  },
+  "contact-github": {
+    "action": {
+      "kind": "section",
+      "module": "contact",
+      "channel": "github"
+    },
+    "description": "Bring the public GitHub profile link into focus"
+  },
+  "education": {
+    "action": {
+      "kind": "section",
+      "module": "experience",
+      "careerEntry": "education"
+    },
+    "description": "Show academic degree and institution"
+  },
+  "role-urbania": {
+    "action": {
+      "kind": "section",
+      "module": "experience",
+      "careerEntry": "urbaniaplaneacion"
+    },
+    "description": "Open the Urbania employment entry with dates, role and responsibilities"
+  },
+  "role-kenduit": {
+    "action": {
+      "kind": "section",
+      "module": "experience",
+      "careerEntry": "kenduit"
+    },
+    "description": "Open the KENDUIT employment entry with dates, role and responsibilities"
+  },
+  "role-fiverr": {
+    "action": {
+      "kind": "section",
+      "module": "experience",
+      "careerEntry": "fiverr"
+    },
+    "description": "Open the Fiverr freelance employment entry with dates and details"
+  }
+}

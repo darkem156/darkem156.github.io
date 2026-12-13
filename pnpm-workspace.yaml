@@ -1,0 +1,4 @@
+allowBuilds:
+  # The browser build uses WebAssembly and the CPU runtime ships with its npm package.
+  onnxruntime-node: false
+  protobufjs: false
